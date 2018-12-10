@@ -3,43 +3,43 @@ Welcome to the Marconi Protocol Wiki! Here you will find installation guides, ge
 # Getting Started
 
 ### Installation
-1. [Download Binaries](https://github.com/MarconiFoundation/marconi-wiki/wiki/Releases)
-2. [Configure Marconi](https://github.com/MarconiFoundation/marconi-wiki/wiki/Configure-Marconi)
+1. [Download Binaries](https://github.com/MarconiProtocol/wiki/wiki/Releases)
+2. [Configure Marconi](https://github.com/MarconiProtocol/wiki/wiki/Configure-Marconi)
 
-### [Marconi Wallet](https://github.com/MarconiFoundation/marconi-wiki/wiki/Marconi-Wallet)
-* [Create Account](https://github.com/MarconiFoundation/marconi-wiki/wiki/Marconi-Wallet)
+### [Marconi Wallet](https://github.com/MarconiProtocol/wiki/wiki/Marconi-Wallet)
+* [Create Account](https://github.com/MarconiProtocol/wiki/wiki/Marconi-Wallet)
 
-* [Fund Account](https://github.com/MarconiFoundation/marconi-wiki/wiki/Marconi-Wallet)
+* [Fund Account](https://github.com/MarconiProtocol/wiki/wiki/Marconi-Wallet)
 
-* [Check Balance](https://github.com/MarconiFoundation/marconi-wiki/wiki/Marconi-Wallet)
+* [Check Balance](https://github.com/MarconiProtocol/wiki/wiki/Marconi-Wallet)
 
-* [Send Marcos](https://github.com/MarconiFoundation/marconi-wiki/wiki/Marconi-Wallet)
+* [Send Marcos](https://github.com/MarconiProtocol/wiki/wiki/Marconi-Wallet)
 
-### [Network Management](https://github.com/MarconiFoundation/marconi-wiki/wiki/Network-Management)
+### [Network Management](https://github.com/MarconiProtocol/wiki/wiki/Network-Management)
 
-* [Create a Network](https://github.com/MarconiFoundation/marconi-wiki/wiki/Network-Management)
+* [Create a Network](https://github.com/MarconiProtocol/wiki/wiki/Network-Management)
 
-* [Join an Existing Network](https://github.com/MarconiFoundation/marconi-wiki/wiki/Network-Management)
+* [Join an Existing Network](https://github.com/MarconiProtocol/wiki/wiki/Network-Management)
 
-* [Other Helpful Commands](https://github.com/MarconiFoundation/marconi-wiki/wiki/Network-Management)
+* [Other Helpful Commands](https://github.com/MarconiProtocol/wiki/wiki/Network-Management)
 
 ### Sample Use Cases
-* [Connecting Branch Offices](https://github.com/MarconiFoundation/marconi-wiki/wiki/Sample-Use-Case---Connecting-Branch-Offices)
-* [Securing Blockchain Networks](https://github.com/MarconiFoundation/marconi-wiki/wiki/Sample-Use-Case---Securing-Blockchain-Networks)
+* [Connecting Branch Offices](https://github.com/MarconiProtocol/wiki/wiki/Sample-Use-Case---Connecting-Branch-Offices)
+* [Securing Blockchain Networks](https://github.com/MarconiProtocol/wiki/wiki/Sample-Use-Case---Securing-Blockchain-Networks)
 
 # Mining
 Please check back soon for how you can mine Marcos and help secure the network.
 
 # Contributions
-* [How to contribute](https://github.com/MarconiFoundation/marconi-wiki/wiki/Contributions)
+* [How to contribute](https://github.com/MarconiProtocol/wiki/wiki/Contributions)
 
 # Resources
 * [Website](https://marconi.org/)
 * [White Paper](https://docsend.com/view/5zragmb)
 * [Blog](https://medium.com/marconiprotocol)
 * Mailing List
-* [FAQ](https://github.com/MarconiFoundation/marconi-wiki/wiki/FAQ)
-* [Technical Support](https://github.com/MarconiFoundation/marconi-wiki/wiki/Technical-Support)
+* [FAQ](https://github.com/MarconiProtocol/wiki/wiki/FAQ)
+* [Technical Support](https://github.com/MarconiProtocol/wiki/wiki/Technical-Support)
 
 # License
 tbd
