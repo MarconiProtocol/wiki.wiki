@@ -1,0 +1,1 @@
+// All the steps for downloading and setting up mcli

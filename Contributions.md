@@ -1,0 +1,2 @@
+# Contributions
+* How to contribute
