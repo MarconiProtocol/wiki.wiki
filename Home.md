@@ -6,7 +6,7 @@ Welcome to the Marconi Protocol Wiki! Here you will find installation guides, ge
 1. [Download Binaries](https://github.com/MarconiProtocol/wiki/wiki/Releases)
 2. [Configure Marconi](https://github.com/MarconiProtocol/wiki/wiki/Configure-Marconi)
 
-### [Marconi Wallet](https://github.com/MarconiProtocol/wiki/wiki/Marconi-Wallet)
+### Marconi Wallet
 * [Create Account](https://github.com/MarconiProtocol/wiki/wiki/Marconi-Wallet)
 
 * [Fund Account](https://github.com/MarconiProtocol/wiki/wiki/Marconi-Wallet)
