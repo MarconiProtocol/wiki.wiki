@@ -2,18 +2,24 @@ Welcome to the Marconi Protocol Wiki! Here you will find installation guides, ge
 
 # Getting Started
 
-### Installation
-1. [Download Binaries](https://github.com/MarconiProtocol/wiki/wiki/Releases)
-2. [Configure Marconi](https://github.com/MarconiProtocol/wiki/wiki/Configure-Marconi)
+### Introduction
+* [What is Marconi?](https://github.com/MarconiProtocol/wiki/wiki/What_is_Marconi)
+* [Architecture](https://github.com/MarconiProtocol/wiki/wiki/Architecture)
+* [Marcos (Marconi tokens)](https://github.com/MarconiProtocol/wiki/wiki/Marcos)
+* [Testnet](https://github.com/MarconiProtocol/wiki/wiki/Testnet)
+* [Upcoming Releases](https://github.com/MarconiProtocol/wiki/wiki/UpcomingReleases)
 
-### Marconi Wallet
+
+### Installation
+* [Download Binaries](https://github.com/MarconiProtocol/wiki/wiki/Releases)
+* [Configure Marconi](https://github.com/MarconiProtocol/wiki/wiki/Configure-Marconi)
+
+### Account Management
 * [Create Account](https://github.com/MarconiProtocol/wiki/wiki/Marconi-Wallet)
 
 * [Fund Account](https://github.com/MarconiProtocol/wiki/wiki/Marconi-Wallet)
 
-* [Check Balance](https://github.com/MarconiProtocol/wiki/wiki/Marconi-Wallet)
-
-* [Send Marcos](https://github.com/MarconiProtocol/wiki/wiki/Marconi-Wallet)
+* [Other Helpful Commands](https://github.com/MarconiProtocol/wiki/wiki/Marconi-Wallet)
 
 ### [Network Management](https://github.com/MarconiProtocol/wiki/wiki/Network-Management)
 
@@ -22,6 +28,9 @@ Welcome to the Marconi Protocol Wiki! Here you will find installation guides, ge
 * [Join an Existing Network](https://github.com/MarconiProtocol/wiki/wiki/Network-Management)
 
 * [Other Helpful Commands](https://github.com/MarconiProtocol/wiki/wiki/Network-Management)
+
+# Smart Packet Contracts
+* Create a Network Filter
 
 ### Sample Use Cases
 * [Connecting Branch Offices](https://github.com/MarconiProtocol/wiki/wiki/Sample-Use-Case---Connecting-Branch-Offices)
@@ -41,5 +50,3 @@ Please check back soon for how you can mine Marcos and help secure the network.
 * [FAQ](https://github.com/MarconiProtocol/wiki/wiki/FAQ)
 * [Technical Support](https://github.com/MarconiProtocol/wiki/wiki/Technical-Support)
 
-# License
-tbd
