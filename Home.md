@@ -8,7 +8,7 @@ Here are several primers to get you going:
 # Getting Started
 
 ### Introduction
-* [What is Marconi?](https://github.com/MarconiProtocol/wiki/wiki/Introduction)
+* [What is Marconi?](https://github.com/MarconiProtocol/wiki/wiki/Introduction#what-is-marconi)
 * [Architecture](https://github.com/MarconiProtocol/wiki/wiki/Introduction#architecture)
 * [Marcos (Marconi tokens)](https://github.com/MarconiProtocol/wiki/wiki/Introduction#marcos-marconi-tokens)
 * [Testnet](https://github.com/MarconiProtocol/wiki/wiki/Introduction#testnet)
