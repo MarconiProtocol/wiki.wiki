@@ -37,7 +37,7 @@ $ meth
 $ get_balance 0x62cB8831CD8ed1b96020FD39bf9adDEB9c012C07
 ```
 
-## Fund Account
+## Sending Marcos
 
 `Usage: send_transaction <0xYOUR_ADDRESS> <0xTARGET_ADDRESS> <AMOUNT_IN_MARCOS> <GAS_LIMIT> <GAS_PRICE>`
 
@@ -81,4 +81,11 @@ meth $
 ```
 
 ## Help
-Hitting the Tab key will display a list of available commands and how to use them. 
+Hitting the Tab key will display a list of available commands and how to use them.
+
+#Funding an Account
+Certain network actions such as creating a new network will require Marcos. Developers can request Marcos in a Testnet wallet by emailing testnet@marconi.org.   
+
+It may take up to 24 hours before Marcos are deposited. If you haven't received any Marcos after 24 hours please reach out to an admin on <Telegram>.
+
+ 
