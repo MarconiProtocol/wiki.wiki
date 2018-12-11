@@ -35,7 +35,7 @@ Welcome to the Marconi Protocol Wiki! Here you will find installation guides, ge
 Coming Soon
 
 # Contributions
-* [How to contribute](https://github.com/MarconiProtocol/wiki/wiki/How-to-Contribute)
+* [How to Contribute](https://github.com/MarconiProtocol/wiki/wiki/How-to-Contribute)
 
 # Resources
 * [Website](https://marconi.org/)
