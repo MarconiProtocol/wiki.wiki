@@ -21,50 +21,53 @@ Please confirm the password:
 0x51Cf1a31fD3A81412F16562067Cf6FB64DfB3B90
 ```
 
-_Do not forget your password as there is no way to recover a lost password. _
+_Do not forget your password as there is no way to recover a lost password._
 
 Once you have confirmed your password the mcli will display the pub key hash for the account. Please note this down for your records.
 
 
 ## Check Balance
 
-Usage: get_balance <0xYOUR_ADDRESS>
+`Usage: get_balance <0xYOUR_ADDRESS>`
 
 Example
+```
 $ ./mcli -console
 $ meth
 $ get_balance 0x62cB8831CD8ed1b96020FD39bf9adDEB9c012C07
+```
 
+## Sending Marcos
 
-**Sending Marcos**
-
-Usage: send_transaction <0xYOUR_ADDRESS> <0xTARGET_ADDRESS> <AMOUNT_IN_MARCOS> <GAS_LIMIT> <GAS_PRICE>
+`Usage: send_transaction <0xYOUR_ADDRESS> <0xTARGET_ADDRESS> <AMOUNT_IN_MARCOS> <GAS_LIMIT> <GAS_PRICE>`
 
 Example
-
+```
 $ ./mcli -console
 $ meth
 $ send_transaction 0x62cB8831CD8ed1b96020FD39bf9adDEB9c012C07 0x4e5e2dee662f1be960afe1c1162db4a36c14fe39 100 2100 41
+```
 
 For the Testnet you can go <here> to request Marcos for exploring the Marconi Protocol. More details about how to mine Marcos will be available closer to the Mainnet launch.
 
-**Transaction Receipts**
+## Transaction Receipts
 
-Usage: get_transaction_receipt <0xTRANSACTION_HASH>
+`Usage: get_transaction_receipt <0xTRANSACTION_HASH>`
 
 Example
 
+```
 $ ./mcli -console
 $ meth
 $ get_transaction_receipt 0x4e5e2dee662f1be960afe1c1162db4a36c14fe39e
+```
 
+## Exporting Keys
 
-**Exporting Keys**
-
-Usage: key export_gmrckey <0xYOUR_ADDRESS> <GO-MARCONI_DATA_DIR_PATH>
+`Usage: key export_gmrckey <0xYOUR_ADDRESS> <GO-MARCONI_DATA_DIR_PATH>`
 
 Example
-
+```
 $ ./mcli -console
 $ meth
 meth $ key export_mpkey 0x51Cf1a31fD3A81412F16562067Cf6FB64DfB3B90
@@ -72,9 +75,7 @@ Please enter your account password:
 ****
 Marconi Keys successfully exported, please check your accounts directory
 meth $
+```
 
-
-**Help**
+## Help
 Hitting the Tab key will display a list of available commands and how to use them. 
-
-
