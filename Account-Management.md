@@ -62,9 +62,6 @@ $ meth
 $ get_transaction_receipt 0x4e5e2dee662f1be960afe1c1162db4a36c14fe39e
 ```
 
-## Other Helpful Commands
-You may find these additional commands helpful.
-
 ## Exporting Keys
 
 `Usage: key export_gmrckey <0xYOUR_ADDRESS> <GO-MARCONI_DATA_DIR_PATH>`
