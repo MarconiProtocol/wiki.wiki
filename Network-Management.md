@@ -2,7 +2,7 @@
 
 With Marconi it's simple to create a flat network across your nodes without requiring any additional bridges, routers or switches. 
 
-**Step X - Procuring Machines**
+## Step X - Procuring Machines
 
 To start you'll need a few nodes to connect. Each of these should be running Cent OS 7 or Ubuntu 16. (Debian 9 support will be coming in the near future). If you don't have any local machines that you'd like to connect, you can always provision machines via your favorite cloud provider. AWS and OVH have both been fully tested with Marconi.
 
@@ -25,7 +25,7 @@ Node A - 54.144.214.201
 Node B - 54.144.214.202
 Node C - 54.144.214.203
 
-**Step X - Setup Marconi**
+## Step X - Setup Marconi
 On each machine you'll first need to <download> the latest Marconi binaries. 
 
 One Node A go through the full <setup instructions>.
