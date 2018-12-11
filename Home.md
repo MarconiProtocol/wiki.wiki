@@ -29,7 +29,7 @@ Welcome to the Marconi Protocol Wiki! Here you will find installation guides, ge
 ### Sample Use Cases
 * [Securing Blockchain Networks](https://github.com/MarconiProtocol/wiki/wiki/Sample-Use-Cases#securing-blockchain-deployments)
 * [Connecting Branch Offices](https://github.com/MarconiProtocol/wiki/wiki/Sample-Use-Cases#connecting-branch-offices)
-* [Network Access Controls](https://github.com/MarconiProtocol/wiki/wiki/Sample-Use-Cases#network-access-controls)
+* [Network Access Control](https://github.com/MarconiProtocol/wiki/wiki/Sample-Use-Cases#network-access-controls)
 
 # Mining
 Coming Soon
