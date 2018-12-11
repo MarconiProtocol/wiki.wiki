@@ -17,7 +17,7 @@ Please confirm the password:
 ************
 0x51Cf1a31fD3A81412F16562067Cf6FB64DfB3B90
 
-Do not forget your password as there is no way to recover a lost password. 
+_Do not forget your password as there is no way to recover a lost password. _
 
 Once you have confirmed your password the mcli will display the pub key hash for the account. Please note this down for your records.
 
