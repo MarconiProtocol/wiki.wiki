@@ -16,7 +16,7 @@ Welcome to the Marconi Protocol Wiki! Here you will find installation guides, ge
 ### Account Management
 * [Create Account](https://github.com/MarconiProtocol/wiki/wiki/Account-Management)
 * [Fund Account](https://github.com/MarconiProtocol/wiki/wiki/Account-Management#fund-account)
-* [Other Helpful Commands](https://github.com/MarconiProtocol/wiki/wiki/Account-Management#other-helpful-commands)
+* [Other Helpful Commands](https://github.com/MarconiProtocol/wiki/wiki/Account-Management)
 
 ### Network Management
 * [Create a Network](https://github.com/MarconiProtocol/wiki/wiki/Network-Management)
