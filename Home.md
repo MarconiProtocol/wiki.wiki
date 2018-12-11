@@ -10,8 +10,8 @@ Welcome to the Marconi Protocol Wiki! Here you will find installation guides, ge
 * [Upcoming Releases](https://github.com/MarconiProtocol/wiki/wiki/Introduction#upcoming-releases)
 
 ### Installation
-* [Download Binaries](https://github.com/MarconiProtocol/wiki/wiki/Installation)
-* [Configure Marconi](https://github.com/MarconiProtocol/wiki/wiki/Installation)
+* [Download Binaries](https://github.com/MarconiProtocol/wiki/wiki/Releases)
+* [Configure Marconi](https://github.com/MarconiProtocol/wiki/wiki/Configure-Marconi)
 
 ### Account Management
 * [Create Account](https://github.com/MarconiProtocol/wiki/wiki/Account-Management)
