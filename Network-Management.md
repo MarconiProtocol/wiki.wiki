@@ -4,8 +4,7 @@ With Marconi it's simple to create a flat network across your nodes without requ
 
 **Step X - Procuring Machines**
 
-To start you'll need a few nodes to connect. Each of these should be running Cent OS 5 or Ubuntu 16. If you don't have any local machines that you'd like to connect, you can always provision machines via your favorite cloud provider. AWS and OVH have both been fully tested with Marconi.
-
+To start you'll need a few nodes to connect. Each of these should be running Cent OS 7 or Ubuntu 16. (Debian 9 support will be coming in the near future). If you don't have any local machines that you'd like to connect, you can always provision machines via your favorite cloud provider. AWS and OVH have both been fully tested with Marconi.
 
 **Creating OVH Instances**
 We recommend using OVH as it is a cheaper alternative to AWS, but still offers a lot of functionality that works well with Marconi. If you want to experiment with a network where each node has a publicly facing external IP then you'll also want to use OVH.
