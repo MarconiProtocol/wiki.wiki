@@ -27,9 +27,9 @@ Welcome to the Marconi Protocol Wiki! Here you will find installation guides, ge
 * Create a Network Filter
 
 ### Sample Use Cases
-* [Securing Blockchain Networks](https://github.com/MarconiProtocol/wiki/wiki/Sample-Use-Case---Securing-Blockchain-Networks)
-* [Connect Branch Offices](https://github.com/MarconiProtocol/wiki/wiki/Sample-Use-Case---Connecting-Branch-Offices)
-* [Network Access Controls](https://github.com/MarconiProtocol/wiki/wiki/Sample-Use-Case---Connecting-Branch-Offices)
+* [Securing Blockchain Networks](https://github.com/MarconiProtocol/wiki/wiki/Sample-Use-Case)
+* [Connect Branch Offices](https://github.com/MarconiProtocol/wiki/wiki/Sample-Use-Case)
+* [Network Access Controls](https://github.com/MarconiProtocol/wiki/wiki/Sample-Use-Case)
 
 # Mining
 Coming Soon
