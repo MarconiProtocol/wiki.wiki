@@ -17,10 +17,12 @@ This technology unlocks numerous use cases for smart decentralized networking ap
 
 _**Global Chain**_. The global blockchain serves as a distributed database ledger which is shared by all nodes in a network. This global chain facilities the creation of new networks and the management of nodes on that network. It also houses protocol components such as smart contracts for facilitating network functionality like DHCP.
 
-These components are the building blocks that underpin the Marconi Network. Additional details can be found in the <white paper>.
+These components are the building blocks that underpin the Marconi Network. Additional details can be found in the [white paper.](https://docsend.com/view/5zragmb).
 
 ## Architecture
 Marconi is composed of four key components. 
+
+INSERT IMAGE HERE
 
 _**Marconi Command-line Interface (mcli)**_
 The mcli provides a simple interface to all of the Marconi components. It allows the user to run commands and interact with the Marconi Network. It is also responsible for ensuring all of the required packages are downloaded/updated and any configurations are executed as needed.
