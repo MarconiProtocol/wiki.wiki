@@ -3,11 +3,11 @@ Welcome to the Marconi Protocol Wiki! Here you will find installation guides, ge
 # Getting Started
 
 ### Introduction
-* [What is Marconi?](https://github.com/MarconiProtocol/wiki/wiki/What_is_Marconi)
-* [Architecture](https://github.com/MarconiProtocol/wiki/wiki/Architecture)
-* [Marcos (Marconi tokens)](https://github.com/MarconiProtocol/wiki/wiki/Marcos)
-* [Testnet](https://github.com/MarconiProtocol/wiki/wiki/Testnet)
-* [Upcoming Releases](https://github.com/MarconiProtocol/wiki/wiki/UpcomingReleases)
+* [What is Marconi?](https://github.com/MarconiProtocol/wiki/wiki/Introduction)
+* [Architecture](https://github.com/MarconiProtocol/wiki/wiki/Introduction)
+* [Marcos (Marconi tokens)](https://github.com/MarconiProtocol/wiki/wiki/Introduction)
+* [Testnet](https://github.com/MarconiProtocol/wiki/wiki/Introduction)
+* [Upcoming Releases](https://github.com/MarconiProtocol/wiki/wiki/Introduction)
 
 ### Installation
 * [Download Binaries](https://github.com/MarconiProtocol/wiki/wiki/Releases)
