@@ -9,7 +9,6 @@ Welcome to the Marconi Protocol Wiki! Here you will find installation guides, ge
 * [Testnet](https://github.com/MarconiProtocol/wiki/wiki/Testnet)
 * [Upcoming Releases](https://github.com/MarconiProtocol/wiki/wiki/UpcomingReleases)
 
-
 ### Installation
 * [Download Binaries](https://github.com/MarconiProtocol/wiki/wiki/Releases)
 * [Configure Marconi](https://github.com/MarconiProtocol/wiki/wiki/Configure-Marconi)
@@ -29,7 +28,7 @@ Welcome to the Marconi Protocol Wiki! Here you will find installation guides, ge
 
 * [Other Helpful Commands](https://github.com/MarconiProtocol/wiki/wiki/Network-Management)
 
-# Smart Packet Contracts
+### Smart Packet Contracts
 * Create a Network Filter
 
 ### Sample Use Cases
