@@ -19,7 +19,7 @@ Here are several primers to get you going:
 * [Setup Instructions](https://github.com/MarconiProtocol/wiki/wiki/Setup-Instructions)
 
 ### Account Management
-* [Create Account](https://github.com/MarconiProtocol/wiki/wiki/Account-Management)
+* [Create Account](https://github.com/MarconiProtocol/wiki/wiki/Account-Management#creating-a-new-account)
 * [Fund Account](https://github.com/MarconiProtocol/wiki/wiki/Account-Management#fund-account)
 * [Other Helpful Commands](https://github.com/MarconiProtocol/wiki/wiki/Account-Management)
 
