@@ -27,11 +27,12 @@ Welcome to the Marconi Protocol Wiki! Here you will find installation guides, ge
 * Create a Network Filter
 
 ### Sample Use Cases
-* [Connecting Branch Offices](https://github.com/MarconiProtocol/wiki/wiki/Sample-Use-Case---Connecting-Branch-Offices)
 * [Securing Blockchain Networks](https://github.com/MarconiProtocol/wiki/wiki/Sample-Use-Case---Securing-Blockchain-Networks)
+* [Connect Branch Offices](https://github.com/MarconiProtocol/wiki/wiki/Sample-Use-Case---Connecting-Branch-Offices)
+* [Network Access Controls](https://github.com/MarconiProtocol/wiki/wiki/Sample-Use-Case---Connecting-Branch-Offices)
 
 # Mining
-Please check back soon for how you can mine Marcos and help secure the network.
+Coming Soon
 
 # Contributions
 * [How to contribute](https://github.com/MarconiProtocol/wiki/wiki/Contributions)
