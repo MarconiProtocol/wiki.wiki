@@ -1,6 +1,6 @@
 Welcome to the Marconi Protocol Wiki! Here you will find installation guides, general project information and (in the future) information on how to contribute to the project.
 
-We've prepared several primers to get you going:
+Here are several primers to get you going:
 * [Architecture Intro](https://github.com/MarconiProtocol/wiki/wiki/Architecture-Overview)
 * [Developer Intro](https://github.com/MarconiProtocol/wiki/wiki/Developer-Overview)
 * [Network Admins Intro](https://github.com/MarconiProtocol/wiki/wiki/Network-Admin-Overview)
