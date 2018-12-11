@@ -37,7 +37,7 @@ $ meth
 $ get_balance 0x62cB8831CD8ed1b96020FD39bf9adDEB9c012C07
 ```
 
-## Funding An Account
+## Fund Account
 
 `Usage: send_transaction <0xYOUR_ADDRESS> <0xTARGET_ADDRESS> <AMOUNT_IN_MARCOS> <GAS_LIMIT> <GAS_PRICE>`
 
