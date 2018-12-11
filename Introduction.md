@@ -3,7 +3,7 @@ Blockchain technology has often been proposed as a solution to the problems inhe
 
 Marconi is a networking and blockchain protocol that allows smart contracts for network packets and is designed to meet these challenges. The protocol has been designed down to layer 2 of the OSI model and works with wired and wireless standards. You can read the <white paper> to learn more about systems and methods for processing network packets using smart contracts, forming secure mesh networks with decentralized traffic auditing and metering, virtualizing and binding OSI layer 2 connections, ranking peer nodes, and performing decentralized distributed network routing.
 
-## Protocol Overview
+**Protocol Overview**
 
 Marconi Protocol facilitates secure network communication, flexible network infrastructure, and the formation of mesh networks. The supporting technology can be broken down into
 three major components which we’ll summarize here but cover in greater detail in our whitepaper.
@@ -18,3 +18,55 @@ This technology unlocks numerous use cases for smart decentralized networking ap
 _**Global Chain**_. The global blockchain serves as a distributed database ledger which is shared by all nodes in a network. This global chain facilities the creation of new networks and the management of nodes on that network. It also houses protocol components such as smart contracts for facilitating network functionality like DHCP.
 
 These components are the building blocks that underpin the Marconi Network. Additional details can be found in the <white paper>.
+
+## Architecture
+Marconi is composed of four key components. 
+
+_Marconi Command-line Interface (mcli)_
+The mcli provides a simple interface to all of the Marconi components. It allows the user to run commands and interact with the Marconi Network. It is also responsible for ensuring all of the required packages are downloaded/updated and any configurations are executed as needed.
+
+_Middleware_
+The middleware bridges go-marconi and marconid. It does this by exposing a JSON RPC API which allows other processes to interact with go-marconi and marconid. 
+
+The middleware component is composed of three main pieces:
+
+A daemon that periodically fetches data from the blockchain
+An interface that allows the middleware to interact with the blockchain
+A http interface to interface with the middleware
+
+
+_Go-Marconi_
+This is the Marconi fork of go-ethereum. go-marconi finds peers through the go-marconi bootnodes and connects itself to others on the network to sync blocks from the Global Chain. Changes have been made to support the CryptoNight Variant 2 (aka CryptoNight v8) hashing algorithm.
+
+_Marconid_
+The Marconi Daemon creates and manages mPipe connections between nodes. This includes interfacing with the operating system’s networking functionality, establishing peer connections, and handling packet authentication, encryption and decryption. Marconid also contains a processor that executes smart packet contracts.
+
+
+## Marcos (Marconi Tokens)
+The marco is the token that powers the Marconi Network. These tokens can be consumed as fuel for administering networks and running smart contracts. Mining nodes receive marcos when confirming blocks. In a future release when individual nodes can share their network bandwidth Marcos will be the primary token for facilitating the bandwidth exchange marketplace.
+
+Marco is the primary denomination
+XXX is small denomination of Marco and 
+1 Marco =  10^18 XXX
+
+
+## Testnet
+
+The Developer Testnet vX.X was released in December 2018.  The Developer Testnet Network includes a complete blockchain release with the Marconi Client (mcli), MarconiD, Middleware, and Go-Marconi. The test net provides developers the tools to solve numerous use cases and we are excited by what the community will use the technology for. To help with better how the tech can be used we have documented a few examples scenarios with steps by step deployment details including:
+
+Securing Blockchain Networks
+Connect Branch Locations
+Network Access Controls
+
+Additional use cases will be documented and added over the coming weeks including:
+
+Cross Cloud Migration
+TCP and UDP Load Balancer
+
+Suggest a use case by emailing testnet@marconi.org
+
+
+## Upcoming Releases
+
+The next major release will the Marconi Mainnet, which we anticipate in 2019. The main net will be a further refined version of the features introduced in the developer testnet including additional automation steps to simplify deployment, increase support for additional use cases such as Cross Cloud Migration and Load Balancers and the roll out of mining for our global chain
+
