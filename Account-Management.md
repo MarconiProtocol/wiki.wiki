@@ -83,7 +83,7 @@ meth $
 ## Help
 Hitting the Tab key will display a list of available commands and how to use them.
 
-#Funding an Account
+# Funding an Account
 Certain network actions such as creating a new network will require Marcos. Developers can request Marcos in a Testnet wallet by emailing testnet@marconi.org.   
 
 It may take up to 24 hours before Marcos are deposited. If you haven't received any Marcos after 24 hours please reach out to an admin on <Telegram>.
