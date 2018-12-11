@@ -3,18 +3,21 @@
 If you lose the password used to secure your account, you will not be able to access that account. It is not possible to access your account without a password and there is no way to recover a lost password.
 
 ## Prerequisites
-Download the latest release and follow the installation instructions.
+Download the [latest release](https://github.com/MarconiProtocol/wiki/wiki/Releases) and [configure Marconi](https://github.com/MarconiProtocol/wiki/wiki/Configure-Marconi)
 
 ## Creating a new account
 
-$ ./mcli -console
-$ meth
-meth $ account create
-Please enter a password for this account:
-************
-Please confirm the password:
-************
-0x51Cf1a31fD3A81412F16562067Cf6FB64DfB3B90
+`Usage: get_balance <0xYOUR_ADDRESS>`
+
+Example
+`$ ./mcli -console`
+`$ meth`
+`meth $ account create`
+`Please enter a password for this account:`
+`************`
+`Please confirm the password:`
+`************`
+`0x51Cf1a31fD3A81412F16562067Cf6FB64DfB3B90`
 
 _Do not forget your password as there is no way to recover a lost password. _
 
