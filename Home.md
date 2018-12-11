@@ -19,8 +19,7 @@ Welcome to the Marconi Protocol Wiki! Here you will find installation guides, ge
 * [Other Helpful Commands](https://github.com/MarconiProtocol/wiki/wiki/Account-Management)
 
 ### Network Management
-* [Create a Network](https://github.com/MarconiProtocol/wiki/wiki/Network-Management)
-* [Join an Existing Network](https://github.com/MarconiProtocol/wiki/wiki/Network-Management)
+* [Create a Network](https://github.com/MarconiProtocol/wiki/wiki/Create-A-Network)
 * [Other Helpful Commands](https://github.com/MarconiProtocol/wiki/wiki/Network-Management)
 
 ### Smart Packet Contracts
