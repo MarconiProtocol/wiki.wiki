@@ -23,7 +23,7 @@ Welcome to the Marconi Protocol Wiki! Here you will find installation guides, ge
 * [Other Helpful Commands](https://github.com/MarconiProtocol/wiki/wiki/Network-Management)
 
 ### Smart Packet Contracts
-* Create a Network Filter
+* [Create a Network Filter](https://github.com/MarconiProtocol/wiki/wiki/Create-A-Network-Filter)
 
 ### Sample Use Cases
 * [Securing Blockchain Networks](https://github.com/MarconiProtocol/wiki/wiki/Sample-Use-Cases#securing-blockchain-deployments)
