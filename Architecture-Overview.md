@@ -44,5 +44,7 @@ The middleware component is composed of three main pieces:
 * A http interface to interface with the middleware
 
 
+***
+
 
 For more information please refer to the [whitepaper](https://docsend.com/view/5zragmb) or [wiki](https://github.com/MarconiProtocol/wiki/wiki)
