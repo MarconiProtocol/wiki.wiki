@@ -25,6 +25,8 @@ These components are the building blocks that underpin the Marconi Network. Addi
 # Product Architecture
 Marconi is composed of four key components. 
 
+![Marconi Product Architecture](https://s3.us-east-2.amazonaws.com/marconi-files/github-assets/marconi_binary_components.png)
+
 ### Marconi Command-line Interface (mcli)
 The mcli provides a simple interface to all of the Marconi components. It allows the user to run commands and interact with the Marconi Network. It is also responsible for ensuring all of the required packages are downloaded/updated and any configurations are executed as needed.
 
