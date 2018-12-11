@@ -7,7 +7,7 @@ Marconi is a networking and blockchain protocol that allows smart contracts for 
 
 Marconi Protocol facilitates secure network communication, flexible network infrastructure, and the formation of mesh networks. The supporting technology can be broken down into three major components which we’ll summarize here but cover in greater detail in the [whitepaper](https://docsend.com/view/5zragmb).
 
-###Marconi Pipe
+### Marconi Pipe
 Marconi Pipes provide a secure communication channel for transporting network
 traffic between peers. The pipes are established all the way down to layer 2 of the OSI model and provide encryption, routing, and processing capabilities. Marconi Pipe works with wired standards to allow the Marconi Protocol to be used as an overlay on existing internet infrastructure. There is also an extension called Marconi Link which is being design to work with wireless standards such as Bluetooth, Wi-Fi, and the U-NII radio band to power scalable mesh networks, both public and private.
 
@@ -17,7 +17,6 @@ This technology unlocks numerous use cases for smart decentralized networking ap
 
 
 ###Global Chain
-
 The global blockchain serves as a distributed database ledger which is shared by all nodes in a network. This global chain facilities the creation of new networks and the management of nodes on that network. It also houses protocol components such as smart contracts for facilitating network functionality like DHCP.
 
 
