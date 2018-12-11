@@ -9,7 +9,7 @@ $ sudo chown $USER /opt/marconid
 $ sudo chgrp $USER /opt/marconid
 ```
 
-Downloaded the <latest release>.
+Downloaded the [latest release](https://github.com/MarconiProtocol/wiki/wiki/Releases).
 
 `$ wget <binary_url_from_releases_page>`
 
