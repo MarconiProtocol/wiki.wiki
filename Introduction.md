@@ -22,10 +22,10 @@ These components are the building blocks that underpin the Marconi Network. Addi
 ## Architecture
 Marconi is composed of four key components. 
 
-_Marconi Command-line Interface (mcli)_
+_**Marconi Command-line Interface (mcli)**_
 The mcli provides a simple interface to all of the Marconi components. It allows the user to run commands and interact with the Marconi Network. It is also responsible for ensuring all of the required packages are downloaded/updated and any configurations are executed as needed.
 
-_Middleware_
+**_Middleware_**
 The middleware bridges go-marconi and marconid. It does this by exposing a JSON RPC API which allows other processes to interact with go-marconi and marconid. 
 
 The middleware component is composed of three main pieces:
@@ -35,10 +35,10 @@ An interface that allows the middleware to interact with the blockchain
 A http interface to interface with the middleware
 
 
-_Go-Marconi_
+_**Go-Marconi**_
 This is the Marconi fork of go-ethereum. go-marconi finds peers through the go-marconi bootnodes and connects itself to others on the network to sync blocks from the Global Chain. Changes have been made to support the CryptoNight Variant 2 (aka CryptoNight v8) hashing algorithm.
 
-_Marconid_
+**_Marconid_**
 The Marconi Daemon creates and manages mPipe connections between nodes. This includes interfacing with the operating system’s networking functionality, establishing peer connections, and handling packet authentication, encryption and decryption. Marconid also contains a processor that executes smart packet contracts.
 
 
@@ -54,14 +54,14 @@ XXX is small denomination of Marco and
 
 The Developer Testnet vX.X was released in December 2018.  The Developer Testnet Network includes a complete blockchain release with the Marconi Client (mcli), MarconiD, Middleware, and Go-Marconi. The test net provides developers the tools to solve numerous use cases and we are excited by what the community will use the technology for. To help with better how the tech can be used we have documented a few examples scenarios with steps by step deployment details including:
 
-Securing Blockchain Networks
-Connect Branch Locations
-Network Access Controls
+* Securing Blockchain Networks
+* Connect Branch Locations
+* Network Access Controls
 
 Additional use cases will be documented and added over the coming weeks including:
 
-Cross Cloud Migration
-TCP and UDP Load Balancer
+* Cross Cloud Migration
+* TCP and UDP Load Balancer
 
 Suggest a use case by emailing testnet@marconi.org
 
