@@ -10,7 +10,7 @@ Here are several primers to get you going:
 ### Introduction
 * [What is Marconi?](https://github.com/MarconiProtocol/wiki/wiki/Introduction)
 * [Architecture](https://github.com/MarconiProtocol/wiki/wiki/Introduction#architecture)
-* [Marcos (Marconi tokens)](https://github.com/MarconiProtocol/wiki/wiki/Introduction#marcos)
+* [Marcos (Marconi tokens)](https://github.com/MarconiProtocol/wiki/wiki/Introduction#marcos-marconi-tokens)
 * [Testnet](https://github.com/MarconiProtocol/wiki/wiki/Introduction#testnet)
 * [Upcoming Releases](https://github.com/MarconiProtocol/wiki/wiki/Introduction#upcoming-releases)
 
