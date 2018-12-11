@@ -14,18 +14,13 @@ Welcome to the Marconi Protocol Wiki! Here you will find installation guides, ge
 * [Configure Marconi](https://github.com/MarconiProtocol/wiki/wiki/Configure-Marconi)
 
 ### Account Management
-* [Create Account](https://github.com/MarconiProtocol/wiki/wiki/Marconi-Wallet)
+* [Create Account](https://github.com/MarconiProtocol/wiki/wiki/Account-Management)
+* [Fund Account](https://github.com/MarconiProtocol/wiki/wiki/Account-Management)
+* [Other Helpful Commands](https://github.com/MarconiProtocol/wiki/wiki/Account-Management)
 
-* [Fund Account](https://github.com/MarconiProtocol/wiki/wiki/Marconi-Wallet)
-
-* [Other Helpful Commands](https://github.com/MarconiProtocol/wiki/wiki/Marconi-Wallet)
-
-### [Network Management](https://github.com/MarconiProtocol/wiki/wiki/Network-Management)
-
+### Network Management
 * [Create a Network](https://github.com/MarconiProtocol/wiki/wiki/Network-Management)
-
 * [Join an Existing Network](https://github.com/MarconiProtocol/wiki/wiki/Network-Management)
-
 * [Other Helpful Commands](https://github.com/MarconiProtocol/wiki/wiki/Network-Management)
 
 ### Smart Packet Contracts
