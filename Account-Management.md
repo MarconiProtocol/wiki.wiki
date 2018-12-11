@@ -5,8 +5,7 @@ If you lose the password used to secure your account, you will not be able to ac
 ## Prerequisites
 Download the latest release and follow the installation instructions.
 
-
-**Creating a new account**
+## Creating a new account
 
 $ ./mcli -console
 $ meth
@@ -22,7 +21,7 @@ _Do not forget your password as there is no way to recover a lost password. _
 Once you have confirmed your password the mcli will display the pub key hash for the account. Please note this down for your records.
 
 
-**Check Balance**
+## Check Balance
 
 Usage: get_balance <0xYOUR_ADDRESS>
 
