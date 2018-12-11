@@ -6,7 +6,7 @@ Marconi is a networking and blockchain protocol that allows smart contracts for 
 ### Protocol Overview
 
 Marconi Protocol facilitates secure network communication, flexible network infrastructure, and the formation of mesh networks. The supporting technology can be broken down into
-three major components which we’ll summarize here but cover in greater detail in our whitepaper.
+three major components which we’ll summarize here but cover in greater detail in our white paper.
 
 
 _**Marconi Pipe**_. Marconi Pipes provide a secure communication channel for transporting network
