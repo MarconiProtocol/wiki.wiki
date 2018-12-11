@@ -35,11 +35,11 @@ Here are several primers to get you going:
 * [Connecting Branch Offices](https://github.com/MarconiProtocol/wiki/wiki/Sample-Use-Cases#connecting-branch-offices)
 * [Network Access Control](https://github.com/MarconiProtocol/wiki/wiki/Sample-Use-Cases#network-access-control)
 
+### Contributions
+* [How to Contribute](https://github.com/MarconiProtocol/wiki/wiki/How-to-Contribute)
+
 # Mining
 Coming Soon
-
-# Contributions
-* [How to Contribute](https://github.com/MarconiProtocol/wiki/wiki/How-to-Contribute)
 
 # Resources
 * [Website](https://marconi.org/)
