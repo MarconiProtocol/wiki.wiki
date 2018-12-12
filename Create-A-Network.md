@@ -24,7 +24,7 @@ FILL ME IN
 ## Step 1 - Setup Marconi
 For this guide let's assume you have **Node A**, **Node B** and **Node C** and wish to connect them using Marconi.
 
-Run through the **[setup instructions](https://github.com/MarconiProtocol/wiki/wiki/Setup-Instructions)** on each node. (You'll only need Marcos on Node A which we will use to manage the network.)
+Run through the **[setup instructions](https://github.com/MarconiProtocol/wiki/wiki/Setup-Instructions)** on each node. (You'll only need Marcos on **Node A** which we will use to manage the network.)
 
 Make note of the pubKeyHash for each node since you'll be referencing that later.
 
