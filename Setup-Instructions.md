@@ -38,36 +38,25 @@ Generate a key pair for the account
 ```
 $ key generate_mpkey 0x51Cf1a31fD3A81412F16562067Cf6FB64DfB3B90
 ```
+
 Make the newly generated active
 
 ```
 $ key use_mpkey 0x51Cf1a31fD3A81412F16562067Cf6FB64DfB3B90
 ```
 
-## Step 3 - Update Config Files
+## Step 3 - Run Components With New Account
 
-Exit mcli and update the meth_conf.json file to replace the "UserAddress" value with your pub key hash from "account create"
+Exit mcli and re-launch mcli to run all the necessary components with the newly specified account
 
 ```
 $ exit
-$ vim marconi_middleware/config/meth_conf.json
-```
-
-```
-{
-  "UserAddress": "**0x51Cf1a31fD3A81412F16562067Cf6FB64DfB3B90**",
-  "NetworkManagerSCAddress": "0xd6dc547679ed7090f3651088aff7917914b7ec72",
-  "RPC_Host": "http://localhost",
-  "RPC_Port": 10004,
-  "DataDir": "",
-  "DefaultGas": 3000000
-}
 ```
 
 Run mcli again and you're good to go. Note that run_middleware can take up to 15 seconds to run.
 
 ```
-$ ./mcli -console
+$ sudo ./mcli -console
 $ process
 $ run_meth
 $ run_middleware
