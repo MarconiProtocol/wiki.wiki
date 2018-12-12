@@ -22,7 +22,7 @@ FILL ME IN
 
 
 ## Step 1 - Setup Marconi
-For this guide let's assume you have Node A, Node B and Node C and wish to connect them using Marconi.
+For this guide let's assume you have **Node A**, **Node B** and **Node C** and wish to connect them using Marconi.
 
 Run through the [setup instructions](https://github.com/MarconiProtocol/wiki/wiki/Setup-Instructions) on each node. (You'll only need Marcos on Node A which we will use to manage the network.)
 
@@ -53,7 +53,7 @@ This will output a network address. Make note of it since Nodes B and C will nee
 
 ## Step 3 - Add Nodes To The Network
 
-On Node A add the pubKeyHash's that were created on each node in Step 1
+On **Node A** add the pubKeyHash's that were created on each node in Step 1
 
 ```
 $ peers add <pubKeyHash from node A>
@@ -69,7 +69,7 @@ $ peers add_relation <pubKeyHash from node B> <pubKeyHash from node C>
 $ peers add_relation <pubKeyHash from node C> <pubKeyHash from node A>
 ```
 
-Using the network address created during Step 2 go to both Node B and Node C and join the network
+Using the network address created during Step 2 go to both **Node B** and **Node C** and join the network
 
 ```
 $ sudo ./mcli
