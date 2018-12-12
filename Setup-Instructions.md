@@ -1,4 +1,4 @@
-## Step 1 - Software Install
+## Step 1 - Install Software
 
 Create the directories for the Marconi components
 
