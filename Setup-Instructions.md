@@ -11,7 +11,7 @@ $ sudo chgrp $USER /opt/marconid
 
 Downloaded the binaries. The URL is available on the [releases page](https://github.com/MarconiProtocol/wiki/wiki/Releases).
 
-`$ wget <url_from_releases_page>`
+`$ wget https://download.marconi.org/deployment/components/mcli/0.1.703/mcli.tar.gz`
 
 Untar the tar ball
 
