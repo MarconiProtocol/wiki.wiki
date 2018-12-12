@@ -9,7 +9,7 @@ $ sudo chown $USER /opt/marconid
 $ sudo chgrp $USER /opt/marconid
 ```
 
-Downloaded the binaries. (The URL is available on the [releases page](https://github.com/MarconiProtocol/wiki/wiki/Releases).)
+Downloaded the binaries. (The URL is also available on the [releases page](https://github.com/MarconiProtocol/wiki/wiki/Releases).)
 
 `$ wget https://download.marconi.org/deployment/components/mcli/0.1.703/mcli.tar.gz`
 
