@@ -3,10 +3,7 @@
 Create the directories for the Marconi components
 
 ```
-$ sudo mkdir /opt/marconid
-$ cd /opt/marconid
-$ sudo chown $USER /opt/marconid
-$ sudo chgrp $USER /opt/marconid
+$ sudo mkdir /opt/marconid && cd /opt/marconid && sudo chown $USER /opt/marconid && sudo chgrp $USER /opt/marconid
 ```
 
 Downloaded the binaries. (The URL is also available on the [releases page](https://github.com/MarconiProtocol/wiki/wiki/Releases).)
