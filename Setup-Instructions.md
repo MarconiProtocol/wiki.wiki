@@ -1,4 +1,4 @@
-## Step 1 - Prep Your System
+## Step 1 - Software Install
 
 Create the directories for the Marconi components
 
