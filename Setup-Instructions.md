@@ -31,7 +31,7 @@ $ meth
 $ account create
 ```
 
-It's important to not forget the password used to create your account as this cannot be recovered. Note the pub key hash as it is your unique identifier and will be referenced later.
+It's important to remember the password used to create your account since cannot be recovered if forgotten. Note the pub key hash as it is your unique identifier and will be referenced later.
 
 Generate a key pair for the account
 
@@ -39,21 +39,21 @@ Generate a key pair for the account
 $ key generate_mpkey 0x51Cf1a31fD3A81412F16562067Cf6FB64DfB3B90
 ```
 
-Make the newly generated active
+Associate the generated key pair with this machine
 
 ```
 $ key use_mpkey 0x51Cf1a31fD3A81412F16562067Cf6FB64DfB3B90
 ```
 
-## Step 3 - Run Components With New Account
-
-Exit mcli and re-launch mcli to run all the necessary components with the newly specified account
+Exit mcli
 
 ```
 $ exit
 ```
 
-Run mcli again and you're good to go. Note that run_middleware can take up to 15 seconds to run.
+## Step 3 - Run Components With New Account
+
+Re-launch mcli and start the Marconi components using the new account and node identifier. Note that `run_middleware` can take up to 15 seconds to run.
 
 ```
 $ sudo ./mcli -console
