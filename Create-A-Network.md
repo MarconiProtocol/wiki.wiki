@@ -2,109 +2,86 @@
 
 With Marconi it's simple to create a flat network across your nodes without requiring any additional bridges, routers or switches. 
 
-## Step X - Procuring Machines
+## Step 0 - Procuring Machines
 
 To start you'll need a few nodes to connect. Each of these should be running Cent OS 7 or Ubuntu 16. (Debian 9 support will be coming in the near future). If you don't have any local machines that you'd like to connect, you can always provision machines via your favorite cloud provider. AWS and OVH have both been fully tested with Marconi.
 
-**Creating OVH Instances**
+### Creating OVH Instances
 We recommend using OVH as it is a cheaper alternative to AWS, but still offers a lot of functionality that works well with Marconi. If you want to experiment with a network where each node has a publicly facing external IP then you'll also want to use OVH.
 
 To setup an OVH instance just follow these steps:
 FILL ME IN
 
 
-**Creating AWS Instances**
+### Creating AWS Instances
 Many people like using AWS because of the extensive suite of products & services that are offered or because they are already setup with AWS. Marconi also works great with AWS, but only with internal Amazon IP addresses. Marconi support for external facing public IPs will be coming shortly.
 
 To setup an AWS instance just follow these steps:
 FILL ME IN
 
-For this guide let's assume you've created three nodes with the following IP addresses:
 
-Node A - 54.144.214.201
-
-Node B - 54.144.214.202
-
-Node C - 54.144.214.203
 
 ## Step 1 - Setup Marconi
-Run through the [setup instructions](https://github.com/MarconiProtocol/wiki/wiki/Setup-Instructions) on each node.
+For this guide let's assume you have Node A, Node B and Node C and wish to connect them using Marconi.
+
+Run through the [setup instructions](https://github.com/MarconiProtocol/wiki/wiki/Setup-Instructions) on each node. (You'll only need Marcos on Node A which we will use to manage the network.)
+
+Make note of the mpkey for each node since you'll be referencing that later.
 
 ## Step 2 - Create A Network
 
-Ensure that there are funds on Node A (you can [request funds](https://github.com/MarconiProtocol/wiki/wiki/Account-Management#fund-account) for the testnet). 
-
-On Node A create a network
-
+On Node A get the pub key hash for the account that was created previously
 ```
 $ sudo ./mcli -console
 $ meth
 $ account list
+```
+Use that pub key hash to create a network
+```
+$ account unlock
 $ root
 $ mnet
 $ network create
+$ network use
 ```
 
-Note the network contract address that's output by "network create". 
+Make note of the network address since Nodes B and C will need to join this network later.
 
-Add the pub key hash for each key pair generated previously
+## Step 3 - Add Nodes To The Network
 
-`$ add_peer <0xNETWORK_CONTRACT_ADDRESS>  <PEER_PUB_KEY_HASH>`
-
-Create an mPipe between the nodes in your network
-
-`$ add_peer_relation <0xNETWORK_CONTRACT_ADDRESS>  <PEER_PUB_KEY_HASH>  <OTHER_PEER_PUB_KEY_HASH>`
-
-
-## Step X - Setup Local key Pair
-
-Exit from the mcli and then setup a local key pair for use. It doesn't matter which key goes to which node as long as no two nodes share the same set of keys.
+On Node A add the mpkeys that were created on each node in Step 1 to your newly created network
 
 ```
-$ exit
-$ mv accounts/GMrc_Account_key-<pub key hash>_mpkeys/mpkey<keyID>* etc/marconid/keys
+$ peers add <mpkey from node A>
+$ peers add <mpkey from node B>
+$ peers add <mpkey from node C>
 ```
 
-Rename the keys:
+Create an mPipe between any two nodes that you want to communicate
 
 ```
-$ mv mpkey<key id> mpkey
-$ mv mpkey<key id>.pub mpkey.pub
+$ peers add_relation <mpkey from node A> <mpkey from node B>
+$ peers add_relation <mpkey from node B> <mpkey from node C>
+$ peers add_relation <mpkey from node C> <mpkey from node A>
 ```
 
-Start marconid so that it starts using the new key pair
+Using the network address created during Step 2 go to both Node B and Node C and join the network
 
 ```
-$ cd /opt/marconid/
-$ ./mcli
+$ sudo ./mcli
+$ mnet
+$ network join <network address>
 ```
 
-## Step X - Setup Remote Key Pair
-
-You'll need to securely transfer one pair of keys to each node in the network. There are multiple ways to do this and we'll use scp here.
-
-`$ scp accounts/GMrc_Account_key-<pub key hash>_mpkeys/mpkey<id>* <username>@<IP address for other node>:/opt/marconid/etc/marconid/keys`
-
-On the target machine rename the keys:
-
-```
-$ cd /opt/marconid/etc/marconid/keys/
-$ mv mpkey<key id> mpkey
-$ mv mpkey<key id>.pub mpkey.pub
-```
-
-Start marconid so that it starts using the new key pair
-
-```
-$ cd /opt/marconid/
-$ ./mcli
-```
-
-## Step X - Verify Connection
+## Step 4 - Verify Connection
 
 Each machine now has an internal Marconi IP
 
 $ ifconfig
 
-Look for the mtap interface where the IP address starts with X.X.X.X
+Look for the mtap interface named `mb##` (where ## can be any two digits) and note the IP address.
+
+From each of the Nodes you can now ping the Marconi IP for each of the other nodes.
+
+`$ ping <IP address>`
 
