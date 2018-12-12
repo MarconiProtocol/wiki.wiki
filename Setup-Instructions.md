@@ -1,5 +1,7 @@
 ## Step 1 - Prep Your System
 
+Create the directories for the Marconi components
+
 ```
 $ sudo mkdir /opt/marconid
 $ cd /opt/marconid
