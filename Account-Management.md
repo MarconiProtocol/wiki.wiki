@@ -81,7 +81,7 @@ meth $
 Hitting the Tab key will display a list of available commands and how to use them.
 
 # Fund Account
-Certain network actions such as creating a new network will require Marcos. Developers can request Marcos in a Testnet wallet by emailing testnet@marconi.org.   
+Certain network actions such as creating a new network will require Marcos. Developers can request Marcos in a Testnet wallet by emailing their account address to testnet@marconi.org.  (If you don't know your account address, run the account list command.)
 
 It may take up to 24 hours before Marcos are deposited. If you haven't received any Marcos after 24 hours please reach out to an admin on - insert Telegram info.
 
