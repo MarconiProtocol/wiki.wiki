@@ -46,7 +46,7 @@ $ account unlock <ACCOUNT ADDRESS>
 $ root
 $ mnet
 $ network create
-$ network use
+$ network use <NETWORK CONTRACT ADDRESS>
 ```
 
 This will output a network address. Make note of it since Nodes B and C will need to join this network later.
