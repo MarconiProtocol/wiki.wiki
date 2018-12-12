@@ -17,7 +17,7 @@ Untar the tar ball
 
 `$ tar -zxvf mcli.tar.gz`
 
-Download all of the required components. You'll be presented with several end user licenses that you can agree or disagree with at the risk of the software not working properly.
+Run mcli in download mode to get all of the required components. You'll be presented with several end user licenses that you can agree or disagree with at the risk of the software not working properly.
 
 `$ ./mcli --mode=download`
 
