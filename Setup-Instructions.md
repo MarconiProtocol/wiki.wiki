@@ -66,6 +66,6 @@ $ run_middleware
 $ run_marconid
 ```
 
-You can now follow this guide for [creating your first network](https://github.com/MarconiProtocol/wiki/wiki/Account-Management#creating-a-new-account)
+You can now perform network actions like [creating a network](https://github.com/MarconiProtocol/wiki/wiki/Account-Management#creating-a-new-account).
 
 Note that Network management actions will require Marconi tokens (marcos) to complete. If you're using the testnet you can [request that marcos be sent to your account](https://github.com/MarconiProtocol/wiki/wiki/Account-Management#fund-account). 
