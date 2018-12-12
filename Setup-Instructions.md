@@ -1,7 +1,5 @@
 ## Step 1 - Prep Your System
 
-Prep your system
-
 ```
 $ sudo mkdir /opt/marconid
 $ cd /opt/marconid
