@@ -26,44 +26,47 @@ For this guide let's assume you have Node A, Node B and Node C and wish to conne
 
 Run through the [setup instructions](https://github.com/MarconiProtocol/wiki/wiki/Setup-Instructions) on each node. (You'll only need Marcos on Node A which we will use to manage the network.)
 
-Make note of the node identifier for each node since you'll be referencing that later.
+Make note of the pubKeyHash for each node since you'll be referencing that later.
 
 ## Step 2 - Create A Network
 
-On Node A get the account id
+On Node A get the account address
 ```
 $ sudo ./mcli -console
 $ meth
 $ account list
 ```
 
-Unlock that account Use that mpkey to create a network
+This will display a list of all the available accounts.
+
+Unlock that account and then create a network
+
 ```
-$ account unlock
+$ account unlock <ACCOUNT ADDRESS>
 $ root
 $ mnet
 $ network create
 $ network use
 ```
 
-Make note of the network address since Nodes B and C will need to join this network later.
+This will output a network address. Make note of it since Nodes B and C will need to join this network later.
 
 ## Step 3 - Add Nodes To The Network
 
-On Node A add the mpkeys that were created on each node in Step 1 to your newly created network
+On Node A add the pubKeyHash's that were created on each node in Step 1
 
 ```
-$ peers add <mpkey from node A>
-$ peers add <mpkey from node B>
-$ peers add <mpkey from node C>
+$ peers add <pubKeyHash from node A>
+$ peers add <pubKeyHash from node B>
+$ peers add <pubKeyHash from node C>
 ```
 
 Create an mPipe between any two nodes that you want to communicate
 
 ```
-$ peers add_relation <mpkey from node A> <mpkey from node B>
-$ peers add_relation <mpkey from node B> <mpkey from node C>
-$ peers add_relation <mpkey from node C> <mpkey from node A>
+$ peers add_relation <pubKeyHash from node A> <pubKeyHash from node B>
+$ peers add_relation <pubKeyHash from node B> <pubKeyHash from node C>
+$ peers add_relation <pubKeyHash from node C> <pubKeyHash from node A>
 ```
 
 Using the network address created during Step 2 go to both Node B and Node C and join the network
