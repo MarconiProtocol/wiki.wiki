@@ -22,40 +22,24 @@ FILL ME IN
 For this guide let's assume you've created three nodes with the following IP addresses:
 
 Node A - 54.144.214.201
+
 Node B - 54.144.214.202
+
 Node C - 54.144.214.203
 
 ## Step 1 - Setup Marconi
-On each machine you'll first need to <download> the latest Marconi binaries. 
+Run through the [setup instructions](https://github.com/MarconiProtocol/wiki/wiki/Setup-Instructions) on each node.
 
-One Node A go through the full <setup instructions>.
+## Step 2 - Create A Network
 
-On Node's B & C, since they're all part of the same network, it's only necessary to go through Step 1 of the <setup instruction> and part of Step 2. On Node's B & C it's not necessary to create a new account. If you opt to use the same account that was created on Node A you can simply update the UserAddress key in Node B & C's meth_config.json file.
+Ensure that there are funds on Node A (you can [request funds](https://github.com/MarconiProtocol/wiki/wiki/Account-Management#fund-account) for the testnet). 
 
-## Step 2 - Generate Key Pairs
-
-On one machine use the cmli to create a set of public and private keys for each machine that will be a part of the network. Since we have two nodes we'll need two sets of keys.
+On Node A create a network
 
 ```
-$ ./mcli -console
+$ sudo ./mcli -console
 $ meth
-$ key
-$ generate_mpkey <your pub key hash>
-```
-
-Note the pub key hashes that are generated each time
-
-## Step X - Export Key Pairs
-
-`$ export_mpkey <your pub key hash>`
-
-This will export all mpkeys associated with this account to accounts/GMrc_Account_key-<pub key hash>_mpkeys/
-
-## Step X - Create the Network
-
-Go back to the main menu and then create a network
-
-```
+$ account list
 $ root
 $ mnet
 $ network create
