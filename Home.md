@@ -15,8 +15,8 @@ Here are several primers to get you going:
 * [Upcoming Releases](https://github.com/MarconiProtocol/wiki/wiki/Introduction#upcoming-releases)
 
 ### Installation
-* [Download Binaries](https://github.com/MarconiProtocol/wiki/wiki/Releases)
 * [Setup Instructions](https://github.com/MarconiProtocol/wiki/wiki/Setup-Instructions)
+* [Releases](https://github.com/MarconiProtocol/wiki/wiki/Releases)
 
 ### Account Management
 * [Create Account](https://github.com/MarconiProtocol/wiki/wiki/Account-Management#creating-a-new-account)
