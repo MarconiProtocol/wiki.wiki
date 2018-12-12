@@ -9,9 +9,9 @@ $ sudo chown $USER /opt/marconid
 $ sudo chgrp $USER /opt/marconid
 ```
 
-Downloaded the [latest release](https://github.com/MarconiProtocol/wiki/wiki/Releases).
+Downloaded the binaries. The URL is available on the [releases page](https://github.com/MarconiProtocol/wiki/wiki/Releases).
 
-`$ wget <binary_url_from_releases_page>`
+`$ wget <url_from_releases_page>`
 
 Untar the tar ball
 
@@ -21,10 +21,6 @@ Download all of the required components. You'll be presented with several end us
 
 `$ ./mcli --mode=download`
 
-Initialize the genesis block
-
-`$ meth/geth --datadir /opt/marconid/etc/meth/datadir init meth/genesis.json`
-
 ## Step 2 - Create Account & Key Pairs
 
 Launch mcli and create your first account
@@ -32,21 +28,21 @@ Launch mcli and create your first account
 ```
 $ ./mcli -console
 $ meth
-meth $ account create
+$ account create
 ```
 
 It's important to not forget the password used to create your account as this cannot be recovered. Note the pub key hash as it is your unique identifier and will be referenced later.
-
-Export the keystore file.
-
-`meth $ key export_gmrckey 0x51Cf1a31fD3A81412F16562067Cf6FB64DfB3B90 etc/meth/datadir`
 
 Generate a key pair for the account
 
 ```
 $ key generate_mpkey 0x51Cf1a31fD3A81412F16562067Cf6FB64DfB3B90
 ```
+Make the newly generated active
 
+```
+$ key use_mpkey 0x51Cf1a31fD3A81412F16562067Cf6FB64DfB3B90
+```
 
 ## Step 3 - Update Config Files
 
@@ -66,12 +62,6 @@ $ vim marconi_middleware/config/meth_conf.json
   "DataDir": "",
   "DefaultGas": 3000000
 }
-```
-
-Copy the exported key pair into the keys directory so it can be used by this node
-
-```
-$ cp /opt/marconid/accounts/GMrc_Account_Key-51cf1a31fd3a81412f16562067cf6fb64dfb3b90_mpkeys/mpkey0 /opt/marconid/etc/marconid/keys/mpkey
 ```
 
 Run mcli again and you're good to go. Note that run_middleware can take up to 15 seconds to run.
