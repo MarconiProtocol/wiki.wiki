@@ -39,7 +39,7 @@ $ account list
 
 This will display a list of all the available accounts.
 
-Unlock that account and then create a network
+Unlock that account and then create a network. Note that the account will automatically re-lock after 5 minutes.
 
 ```
 $ account unlock <ACCOUNT ADDRESS>
