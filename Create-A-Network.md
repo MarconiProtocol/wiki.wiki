@@ -2,7 +2,7 @@
 
 With Marconi it's simple to create a flat network across your nodes without requiring any additional bridges, routers or switches. 
 
-## Step 0 - Procuring Machines
+## Step 0 - Procure Machines
 
 To start you'll need a few nodes to connect. Each of these should be running Cent OS 7 or Ubuntu 16. (Debian 9 support will be coming in the near future). If you don't have any local machines that you'd like to connect, you can always provision machines via your favorite cloud provider. AWS and OVH have both been fully tested with Marconi.
 
@@ -26,17 +26,18 @@ For this guide let's assume you have Node A, Node B and Node C and wish to conne
 
 Run through the [setup instructions](https://github.com/MarconiProtocol/wiki/wiki/Setup-Instructions) on each node. (You'll only need Marcos on Node A which we will use to manage the network.)
 
-Make note of the mpkey for each node since you'll be referencing that later.
+Make note of the node identifier for each node since you'll be referencing that later.
 
 ## Step 2 - Create A Network
 
-On Node A get the pub key hash for the account that was created previously
+On Node A get the account id
 ```
 $ sudo ./mcli -console
 $ meth
 $ account list
 ```
-Use that pub key hash to create a network
+
+Unlock that account Use that mpkey to create a network
 ```
 $ account unlock
 $ root
