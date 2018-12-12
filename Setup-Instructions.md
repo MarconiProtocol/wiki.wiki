@@ -21,7 +21,7 @@ Run mcli in download mode to get all of the required components. You'll be prese
 
 `$ ./mcli --mode=download`
 
-## Step 2 - Create Account & Key Pairs
+## Step 2 - Create Account & Node ID
 
 Launch mcli and create your first account
 
@@ -30,19 +30,22 @@ $ ./mcli -console
 $ meth
 $ account create
 ```
+This will display your account address
 
-It's important to remember the password used to create your account since cannot be recovered if forgotten. Note the pub key hash as it is your unique identifier and will be referenced later.
+_It's important to remember the password used to create your account since cannot be recovered if forgotten._
 
-Generate a key pair for the account
-
-```
-$ key generate_mpkey 0x51Cf1a31fD3A81412F16562067Cf6FB64DfB3B90
-```
-
-Associate the generated key pair with this machine
+Generate a set of public and private keys for a node.
 
 ```
-$ key use_mpkey 0x51Cf1a31fD3A81412F16562067Cf6FB64DfB3B90
+$ key generate_mpkey <ACCOUNT ADDRESS>
+```
+
+This will output the pubKeyHash for public key.
+
+Use the newly generated keys.
+
+```
+$ key use_mpkey <ACCOUNT ADDRESS>
 ```
 
 Exit mcli
