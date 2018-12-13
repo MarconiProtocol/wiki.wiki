@@ -87,6 +87,8 @@ $ run_middleware
 $ run_marconid
 ```
 
+After a few seconds all of the mPipes will be established across the nodes.
+
 ## Step 5 - Verify Connection
 
 In a _separate SSH session_ connect to **Node A** and check for the internal Marconi IP
