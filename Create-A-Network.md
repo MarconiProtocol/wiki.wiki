@@ -46,10 +46,17 @@ $ account unlock <ACCOUNT ADDRESS>
 $ root
 $ mnet
 $ network create
+```
+_Creating a network requires a block confirmation and can sometimes take over a minute._
+
+This will output a network address. Make note of it since **Node B** and **Node C** will need to join this network later.
+
+Activate that network for this node
+
+```
 $ network use <NETWORK CONTRACT ADDRESS>
 ```
 
-This will output a network address. Make note of it since Nodes B and C will need to join this network later.
 
 ## Step 3 - Add Nodes To The Network
 
@@ -79,13 +86,13 @@ $ network join <network address>
 
 ## Step 4 - Verify Connection
 
-In a **separate SSH session** connect to **Node A** and check for the internal Marconi IP
+In a _separate SSH session_ connect to **Node A** and check for the internal Marconi IP
 
 `$ ifconfig`
 
 Look for the interface named `mb##` (where ## can be any two digits) and note the IP address.
 
-In a **separate SSH session** connect to **Node B** and ping internal Marconi IP for **Node A**
+In a _separate SSH session_ connect to **Node B** and ping internal Marconi IP for **Node A**
 
 `$ ping <IP address>`
 
