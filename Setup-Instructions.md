@@ -37,7 +37,7 @@ Generate a set of public and private keys for a node.
 $ key generate_mpkey <ACCOUNT ADDRESS>
 ```
 
-This will output the pubKeyHash for public key.
+This will output the **pubKeyHash** for the public key. Make note of this as it will be used for various tasks like adding a node to a network.
 
 Use the newly generated keys. You'll need to pass your _account address_ for this step.
 
