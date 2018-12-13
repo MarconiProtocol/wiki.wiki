@@ -60,7 +60,7 @@ The Developer Testnet vX.X was released in December 2018.  The Developer Testnet
 * Connect Branch Locations
 * Network Access Controls
 
-Additional use cases will be documented and added over the coming weeks including:
+Additional use cases will be documented and added in the future including:
 
 * Cross Cloud Migration
 * TCP and UDP Load Balancer
