@@ -39,7 +39,7 @@ $ key generate_mpkey <ACCOUNT ADDRESS>
 
 This will output the pubKeyHash for public key.
 
-Use the newly generated keys.
+Use the newly generated keys. You'll need to pass your _account address_ for this step.
 
 ```
 $ key use_mpkey <ACCOUNT ADDRESS>
