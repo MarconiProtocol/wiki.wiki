@@ -76,7 +76,9 @@ $ peers add_relation <pubKeyHash from node B> <pubKeyHash from node C>
 $ peers add_relation <pubKeyHash from node C> <pubKeyHash from node A>
 ```
 
-Using the network address created during Step 2 go to both **Node B** and **Node C** and join the network
+## Step 4 - Join Network
+
+On **Node A**, **Node B** and **Node C** join the new network using the network address from Step 2 
 
 ```
 $ sudo ./mcli -console
@@ -84,7 +86,18 @@ $ mnet
 $ network join <network address>
 ```
 
-## Step 4 - Verify Connection
+On **Node A**, **Node B** and **Node C** and relaunch all of the components
+
+```
+$ exit
+$ sudo ./mcli -console
+$ process
+$ run_meth
+$ run_middleware
+$ run_marconid
+```
+
+## Step 5 - Verify Connection
 
 In a _separate SSH session_ connect to **Node A** and check for the internal Marconi IP
 
