@@ -76,7 +76,7 @@ $ meth
 $ send_transaction 0x62cB8831CD8ed1b96020FD39bf9adDEB9c012C07 0x4e5e2dee662f1be960afe1c1162db4a36c14fe39 100 2100 41
 ```
 
-For the Testnet you can go <here> to request Marcos for exploring the Marconi Protocol. More details about how to mine Marcos will be available closer to the Mainnet launch.
+For the Testnet you can [request Marcos](https://github.com/MarconiProtocol/wiki/wiki/Account-Management#fund-account) to explore the Marconi Protocol. More details about how to mine Marcos will be available closer to the Mainnet launch.
 
 ## Transaction Receipts
 
