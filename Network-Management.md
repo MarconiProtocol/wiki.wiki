@@ -180,7 +180,7 @@ $ peers remove <0xPEER_PUB_KEY_HASH>
 
 ## Delete Network
 
-`Usage: network delete`
+`Usage: network delete <NETWORK_CONTRACT_ADDRESS>`
 
 Deletes a network. Note that the network needs to be specified first using the "network use" command
 
@@ -188,8 +188,7 @@ _Example:_
 ```
 $ .mcli -console
 $ mnet 
-$ network use 0x<NETWORK_CONTRACT_ADDRESS>
-$ network delete
+$ network delete 0xa660fF4B0be3669B926a2FC160C114CE7a5C4664
 ```
 
 
