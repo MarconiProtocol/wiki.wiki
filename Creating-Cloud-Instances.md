@@ -4,27 +4,21 @@ When [creating a new network](https://github.com/MarconiProtocol/wiki/wiki/Creat
 We recommend using OVH as it is a cheaper alternative to AWS, but still offers a lot of functionality that works well with Marconi. If you want to experiment with a network where each node has a publicly facing external IP then you'll also want to use OVH.
 
 ### How to create an OVH instance
-If you’ve never used OVH before, check out their [getting started guide](https://docs.ovh.com/gb/en/public-cloud/getting_started_with_public_cloud_logging_in_and_creating_a_project/) and walk through [creating an instance](https://docs.ovh.com/gb/en/public-cloud/create_an_instance_in_your_ovh_customer_account/) and [logging in](https://docs.ovh.com/gb/en/public-cloud/first-login/).
+1. Log into the OVH control panel. Check out the [OVH getting started guide](https://docs.ovh.com/gb/en/public-cloud/getting_started_with_public_cloud_logging_in_and_creating_a_project/) if you've never created an OVH account before.
 
-The basic steps are:
+2. Add a Server. This can be a Cloud or Dedicated server. Check out the [creating an instance guide](https://docs.ovh.com/gb/en/public-cloud/create_an_instance_in_your_ovh_customer_account/) if needed.
 
-1. Log into the OVH control panel.
+3. Configure the Server
+    1. Choose Ubuntu 16.04 as the unix distribution
+    2. Choose any region you like
+    3. Any set of specs will be sufficient
 
-2. Choose "Ubuntu 16.04" as the operating system. You can use any region or combination of regions. We happened to pick Canada for both machines. The lowest specs also work fine, which at the time of writing were 2 GB ram for each machine, priced at $3.50 per month which can be billed hourly.
+4. Log in to the machine. Check out the [logging in guide](https://docs.ovh.com/gb/en/public-cloud/first-login/) if needed.
 
-3. Log in to both of the new machines (take advantage of the above guides if necessary).
+5. Repeat Steps 1-4 for all instances you want to be part of the network
 
-4. Make sure the machines can ping one another. If you’re logged in and have forgotten the IP address, a handy command to find it is “ifconfig”.
+6. You can now follow steps on the wiki for [creating a network](https://github.com/MarconiProtocol/wiki/wiki/Create-A-Network)
 
-From machine 1:
-
-$ ping <IP_machine_2>
-
-From machine 2:
-
-$ ping <IP_machine_1>
-
-If the pings worked, then from this point you can follow our <step-by-step guide><link> for creating an mPipe between two machines.
 
 
 # AWS
@@ -39,13 +33,12 @@ Many people like using AWS because of the extensive suite of products & services
     3. Configure Security Group
         1. Click "Create New Security Group"
         2. Name the group "marconi-testnet"
-        3. Set the firewall rules to open the following ports are open:
+        3. Set the firewall rules to open the following ports:
             
-            TCP: 24802, 28902, 10004, 23200, 22 (optional)
+            * TCP: 24802, 28902, 10004, 23200, 22 (optional)
             
-            UDP: 24000-31919
-
-            ![AWS Firewall Rules](https://s3.us-east-2.amazonaws.com/marconi-files/github-assets/cloud-instance-setup/aws_firewall_rules.png)
+            * UDP: 24000-31919
+            * See [security group screenshot](https://s3.us-east-2.amazonaws.com/marconi-files/github-assets/cloud-instance-setup/aws_firewall_rules.png)
     4. Click "Review and Launch" - You can leave everything else as default
 3. Repeat Step 2 for all instances you want to be part of the network
     1. When configuring the security group you can specify the existing "marconi-testnet" group instead of recreating the firewall rule for each instance
