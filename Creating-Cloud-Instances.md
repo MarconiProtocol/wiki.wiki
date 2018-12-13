@@ -11,11 +11,19 @@ FILL ME IN
 Many people like using AWS because of the extensive suite of products & services that are offered or because they are already setup with AWS. Marconi also works great with AWS, but only with internal Amazon IP addresses. Marconi support for external facing public IPs will be coming shortly.
 
 ### How to create a AWS instance
-FILL ME IN
-
-### Notes
-For all the instances change the inboud to allow "All Traffic" for inbound
-In the left side on AWS dashboard - click, instances > scroll to far right, tap security group on the follow screen tap, scroll to the bottom, select Inbound > Edit for type, select all traffic
+1. Navigate to the AWS EC2 Console
+2. Create a new EC2 Instace
+    1. Choose AMI: "Ubuntu Server 16.04" with 64bit-x86 selected
+    2. Choose Instance Type: t2.mirco or larger
+    3. Click "Review and Launch"
+    3. Configure Security Group
+        1. Click "Create New Security Group"
+        2. Name the group "marconi-testnet"
+        3. Set the firewall rules to open following UDP and TCP ports are open (refer to screen shot below)
+    4. Click "Review and Launch" - You can leave everything else as default
+3. Repeat Step 2 for all instances you want to be part of the network
+    1. When configuring the security group you can specify the existing "marconi-testnet" group instead of recreating the firewall rule for each instance
+4. You can now follow steps on the wiki for [creating a network](https://github.com/MarconiProtocol/wiki/wiki/Create-A-Network)
 
 # VULTR
 Many people like using AWS because of the extensive suite of products & services that are offered or because they are already setup with AWS. Marconi also works great with AWS, but only with internal Amazon IP addresses. Marconi support for external facing public IPs will be coming shortly.
