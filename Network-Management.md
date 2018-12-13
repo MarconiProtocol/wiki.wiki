@@ -74,13 +74,42 @@ $ key export_mpkey 0x62cB8831CD8ed1b96020FD39bf9adDEB9c012C07
 
 `Usage: network create`
 
-Create a network and output the network contract address. This action requires marcos and a block confirmation to complete. As such, it can over a minute to complete in some cases.
+Create a network and output the network contract address. This action requires marcos and a block confirmation to complete. As such, it can take over a minute to complete in some cases.
 
 _Example:_
 ```
 $ ./mcli -console
 $ mnet
 $ network create
+```
+
+## Use A Network
+
+`Usage: network use <NETWORK ADDRESS>`
+
+Specify a network for use with future network commands like `peers add` and `peers add_relation`
+
+_Example:_
+```
+$ ./mcli -console
+$ mnet
+$ network use 0xa660fF4B0be3669B926a2FC160C114CE7a5C4664
+Using network contract:
+0xa660fF4B0be3669B926a2FC160C114CE7a5C4664
+```
+
+## Join A Network
+
+`Usage: network join <NETWORK ADDRESS>`
+
+Join the specified network. 
+
+_Example:_
+```
+$ ./mcli -console
+$ mnet
+$ network join 0xa660fF4B0be3669B926a2FC160C114CE7a5C4664
+Successfully updated networkContractAddress in config.yml 0xa660fF4B0be3669B926a2FC160C114CE7a5C4664
 ```
 
 ## Add Network Peers
@@ -163,4 +192,23 @@ $ network use 0x<NETWORK_CONTRACT_ADDRESS>
 $ network delete
 ```
 
+
+## Get Network Info
+
+`Usage: network get_network_info`
+
+Display network info including which peers are in the network and the account address that administers the network.
+
+_Example:_
+```
+$ .mcli -console
+$ mnet 
+$ get_network_info 0xa660fF4B0be3669B926a2FC160C114CE7a5C4664
+Peer Info:
+Network Id                                                              7
+Network Admin                  0x3c5358ebE9c7751fBaedDa74DB47199B3E0D0318
+Peers in the network:
+0                                24c734a2918896697eb3b619ffb1ef18b0c5b5e0
+1                                e44ea866f44181a29825e622832bd1548da4c0c4
+```
 
