@@ -29,7 +29,7 @@ $ account create
 ```
 This will display your account address.
 
-**_WARNING: Remember the password used to create your account since cannot be recovered if forgotten._**
+**_WARNING: Remember the password used to create your account since it cannot be recovered if forgotten._**
 
 Generate a set of public and private keys for a node.
 
