@@ -1,101 +1,147 @@
 The following is a reference guide for all of the commands to manage a network. There is also a walk through to [create your own network](https://github.com/MarconiProtocol/wiki/wiki/Create-A-Network).
 
+# Managing Network Nodes
 
-## generate_mpkey
+## Generate Node Keys
 
 `Usage: generate_mpkey <0xYOUR_ADDRESS>`
 
-Example
+Create a new set of keys to identify a node on the network and output the pubKeyHash (hash of the public key).
+
+_Example:_
 ```
 $ ./mcli -console
 $ meth
 $ key generate_mpkey 0x62cB8831CD8ed1b96020FD39bf9adDEB9c012C07
 ```
 
-This will output the pub key hash for a new set of keys can be used to identify a node on the network. Note that the mpkeys must be exported via export_mpkey before they can be used.
 
+## Use Node Keys
 
-## export_mpkey
+`Usage: use_mpkey <0xYOUR_ADDRESS>`
+
+Bring up a selector where you can choose which set of node keys to use for the current machine.
+
+_Example:_
+```
+$ ./mcli -console
+$ meth
+$ key use_mpkey 0x3c5358ebE9c7751fBaedDa74DB47199B3E0D0318
+Here are the list of keys belonging to the account:
+MPKeys:
+mpkey0         24c734a2918896697eb3b619ffb1ef18b0c5b5e0
+mpkey1         1a77dbc3804c97ed29271856d7e73554fa1835bf
+
+Which key do you wish to use?
+mpkey0
+Please enter your account password: 
+****
+Successfully exported the mpkey: mpkey0 to ./etc/marconid/keys
+```
+
+## List Node Keys
+
+`Usage: key list <ACCOUNT ADDRESS>`
+
+Display all of the node keys associated with an account.
+
+_Example:_
+```
+$ ./mcli -console
+$ meth
+$ meth $ key list_mpkey_hashes 0x3c5358ebE9c7751fBaedDa74DB47199B3E0D0318
+MPKeys:
+mpkey0         24c734a2918896697eb3b619ffb1ef18b0c5b5e0
+mpkey1         1a77dbc3804c97ed29271856d7e73554fa1835bf
+```
+
+## Export Node Keys
 
 `Usage: export_mpkey <0xYOUR_ADDRESS>`
 
-Example
+Export all mpkeys associated with this account to accounts/GMrc_Account_key-<pub key hash>_mpkeys/
+
+_Example:_
 ```
 $ ./mcli -console
 $ meth
 $ key export_mpkey 0x62cB8831CD8ed1b96020FD39bf9adDEB9c012C07
 ```
 
-This will export all mpkeys associated with this account to accounts/GMrc_Account_key-<pub key hash>_mpkeys/
+# Managing a Network
 
 ## Create A Network
 
 `Usage: network create`
 
-Example
+Create a network and output the network contract address. This action requires marcos and a block confirmation to complete. As such, it can over a minute to complete in some cases.
+
+_Example:_
 ```
 $ ./mcli -console
 $ mnet
 $ network create
 ```
-This will output the network contract address for the newly created network. 
 
 ## Add Network Peers
 
 `Usage: add_peer <0xNETWORK_CONTRACT_ADDRESS>  <PEER_PUB_KEY_HASH>`
 
-Example
+Add a node to the network. Note a peer relation must be added via <add_peer_relation> to create an mPipe between the nodes.
+
+_Example:_
 ```
 $ ./mcli -console
 $ mnet
 $ add_peer <0xNETWORK_CONTRACT_ADDRESS>  <PEER_PUB_KEY_HASH>
 ```
 
-This will add another node to the network as a peer. Note that this new node will not establish an mPipe with any other nodes unless a peer relation is added via <add_peer_relation>.
-
 ## Add Peer Relation
 
 `Usage: add_peer_relation <0xNETWORK_CONTRACT_ADDRESS>  <PEER_PUB_KEY_HASH>  <OTHER_PEER_PUB_KEY_HASH>`
 
-Example
+Create an mPipe between two nodes in the network. 
+
+_Example:_
 ```
 $ ./mcli -console
 $ mnet
 $ add_peer_relation <0xNETWORK_CONTRACT_ADDRESS>  <PEER_PUB_KEY_HASH>
 ```
 
-This will establish an mPipe between two nodes in the network. 
-
 ## Get Peer Relations
 
 `Usage: peers get_relations <PUB_KEY_HASH>`
 
+Output info for peers connected to the specified node
+
+_Example:_
 ```
 $ ./mcli -console
 $ mnet
 $ peers get_relations <PUB_KEY_HASH>
 ```
 
-This will output info for peers connected to the specified node
-
-# Get Peer Info
+## Get Peer Info
 
 `Usage: peers get_peer_info <PUB_KEY_HASH>`
 
-Example
+Display info for the specified node
+
+_Example:_
 ```
 $ ./mcli -console
 $ mnet
 $ peers get_peer_info <PUB_KEY_HASH>
 ```
 
-This will output info for the specified node
-
 ## Remove Peer
 
 `Usage: peers remove <0xPEER_PUB_KEY_HASH>`
 
-Example
+Removes a peer from a network. Note the network needs to be specified first using the "network use" command
+
+_Example:_
 ```
 $ ./mcli -console
 $ mnet
@@ -103,13 +149,13 @@ $ network use 0x<NETWORK_CONTRACT_ADDRESS>
 $ peers remove <0xPEER_PUB_KEY_HASH>
 ```
 
-Removes a peer from a network. Note the network needs to be specified first using the "network use" command
-
-# Delete Network
+## Delete Network
 
 `Usage: network delete`
 
-Example
+Deletes a network. Note that the network needs to be specified first using the "network use" command
+
+_Example:_
 ```
 $ .mcli -console
 $ mnet 
@@ -117,4 +163,4 @@ $ network use 0x<NETWORK_CONTRACT_ADDRESS>
 $ network delete
 ```
 
-Deletes a network. Note that the network needs to be specified first using the "network use" command
+
