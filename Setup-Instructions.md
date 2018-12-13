@@ -6,13 +6,9 @@ Create the directories for the Marconi components
 $ sudo mkdir /opt/marconid && cd /opt/marconid && sudo chown $USER /opt/marconid && sudo chgrp $USER /opt/marconid
 ```
 
-Downloaded the binaries. (The URL is also available on the [releases page](https://github.com/MarconiProtocol/wiki/wiki/Releases).)
+Downloaded the binaries and untar them. (The URL is also available on the [releases page](https://github.com/MarconiProtocol/wiki/wiki/Releases).)
 
-`$ wget https://download.marconi.org/deployment/components/mcli/0.1.728/mcli.tar.gz`
-
-Untar the tarfile
-
-`$ tar -zxvf mcli.tar.gz`
+`$ wget https://marconi.download -O mcli.tar.gz && tar -zxvf mcli.tar.gz`
 
 Run mcli in download mode to get all of the required components. You'll be presented with several end user licenses that you can agree or disagree with at the risk of the software not working properly.
 
@@ -27,7 +23,7 @@ $ ./mcli -console
 $ meth
 $ account create
 ```
-This will display your account address. We recommend noting this for your records.
+This will display your account address. Make a note of this as it will be used later for tasks like creating a network.
 
 **_WARNING: Remember the password used to create your account since it cannot be recovered if forgotten._**
 
@@ -37,7 +33,7 @@ Generate a set of public and private keys for a node.
 $ key generate_mpkey <ACCOUNT ADDRESS>
 ```
 
-This will output the **pubKeyHash** for the public key. Make note of this as it will be used for various tasks like adding a node to a network.
+This will output the **pubKeyHash** for the public key. Make note of this as it will be used for tasks like adding a node to a network.
 
 Use the newly generated keys. You'll need to pass your _account address_ for this step.
 
