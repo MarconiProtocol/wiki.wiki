@@ -49,7 +49,7 @@ The marco is the token that powers the Marconi Network. These tokens can be cons
 
 Marco is the primary denomination
 XXX is small denomination of Marco and 
-1 Marco =  10^18 XXX
+1 Marco =  10^18 Gauss
 
 
 ## Testnet
@@ -60,7 +60,7 @@ The Developer Testnet vX.X was released in December 2018.  The Developer Testnet
 * Connect Branch Locations
 * Network Access Controls
 
-Additional use cases will be documented and added in the future including:
+Additional use cases will be documented and added in a upcoming release including:
 
 * Cross Cloud Migration
 * TCP and UDP Load Balancer
