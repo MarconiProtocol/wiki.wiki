@@ -27,7 +27,7 @@ $ ./mcli -console
 $ meth
 $ account create
 ```
-This will display your account address.
+This will display your account address. We recommend noting this for your records.
 
 **_WARNING: Remember the password used to create your account since it cannot be recovered if forgotten._**
 
