@@ -72,20 +72,21 @@ $ peers add_relation <pubKeyHash from node C> <pubKeyHash from node A>
 Using the network address created during Step 2 go to both **Node B** and **Node C** and join the network
 
 ```
-$ sudo ./mcli
+$ sudo ./mcli -console
 $ mnet
 $ network join <network address>
 ```
 
 ## Step 4 - Verify Connection
 
-Each machine now has an internal Marconi IP
+In a **separate SSH session** connect to **Node A** and check for the internal Marconi IP
 
-$ ifconfig
+`$ ifconfig`
 
-Look for the mtap interface named `mb##` (where ## can be any two digits) and note the IP address.
+Look for the interface named `mb##` (where ## can be any two digits) and note the IP address.
 
-From each of the Nodes you can now ping the Marconi IP for each of the other nodes.
+In a **separate SSH session** connect to **Node B** and ping internal Marconi IP for **Node A**
 
 `$ ping <IP address>`
 
+You can repeat this process with **Node C**
