@@ -19,6 +19,24 @@ We recommend using OVH as it is a cheaper alternative to AWS, but still offers a
 
 6. You can now follow steps on the wiki for [creating a network](https://github.com/MarconiProtocol/wiki/wiki/Create-A-Network)
 
+# DigitalOcean
+
+### How to create a DigitalOcean instance
+1. Log into the Digital Ocean control panel. You can [sign up here](https://cloud.digitalocean.com/registrations/new) if you've never created a DigitalOcean account before.
+
+2. We recommend [creating a new project](https://www.digitalocean.com/docs/projects/quickstart/) to organize your resources
+
+3. Click "Get Started with a Droplet" and configure it
+    1. Choose "Ubuntu 16.04 x64" as the distribution
+    2. Any of the Standard Droplet configurations (including the lowest end one) will be sufficient
+    3. Choose any region you like
+    4. Configure a SSH key if you don't want to use login credentials. Login credentials will be emailed to you.
+    5. Specify the number of Droplets that you'd like to create and enter a hostname for each one
+    6. All other settings can use the defaults
+
+4. Use the root password that was sent via email to login to each Droplet and then update the root password when prompted
+
+5. You can now follow steps on the wiki for [creating a network](https://github.com/MarconiProtocol/wiki/wiki/Create-A-Network)
 
 
 # AWS
