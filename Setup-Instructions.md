@@ -10,7 +10,7 @@ Downloaded the binaries. (The URL is also available on the [releases page](https
 
 `$ wget https://download.marconi.org/deployment/components/mcli/0.1.720/mcli.tar.gz`
 
-Untar the tar ball
+Untar the tarfile
 
 `$ tar -zxvf mcli.tar.gz`
 
@@ -27,9 +27,9 @@ $ ./mcli -console
 $ meth
 $ account create
 ```
-This will display your account address
+This will display your account address.
 
-_It's important to remember the password used to create your account since cannot be recovered if forgotten._
+**_WARNING: Remember the password used to create your account since cannot be recovered if forgotten._**
 
 Generate a set of public and private keys for a node.
 
