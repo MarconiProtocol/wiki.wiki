@@ -7,7 +7,9 @@ Download the [latest release](https://github.com/MarconiProtocol/wiki/wiki/Relea
 
 ## Creating a new account
 
-`Usage: get_balance <0xYOUR_ADDRESS>`
+`Usage: account create`
+
+Create an account that you can use to hold marcos and manage networks. _Do not forget your password as there is no way to recover a lost password._
 
 Example
 ```
@@ -21,10 +23,36 @@ Please confirm the password:
 0x51Cf1a31fD3A81412F16562067Cf6FB64DfB3B90
 ```
 
-_Do not forget your password as there is no way to recover a lost password._
+## Unlocking a new account
 
-Once you have confirmed your password the mcli will display the pub key hash for the account. Please note this down for your records.
+`Usage: account unlock <ACCOUNT ADDRESS>`
 
+Unlock an account so that it can be used for various actions such as creating a network.
+
+Example
+```
+$ ./mcli -console
+$ meth
+$ account unlock 0x3c5358ebE9c7751fBaedDa74DB47199B3E0D0318
+Please enter your account password: 
+****
+Account unlocked: true
+```
+
+## Listing all accounts
+
+`Usage: account list`
+
+List all of the accounts that are on the current machine
+
+Example
+```
+$ ./mcli -console
+$ meth
+$ account list
+Accounts:
+0                              0x3c5358ebe9c7751fbaedda74db47199b3e0d0318
+```
 
 ## Check Balance
 
@@ -76,9 +104,6 @@ Please enter your account password:
 Marconi Keys successfully exported, please check your accounts directory
 meth $
 ```
-
-## Help
-Hitting the Tab key will display a list of available commands and how to use them.
 
 # Fund Account
 Certain network actions such as creating a new network will require Marcos. Developers can request Marcos in a Testnet wallet by emailing their **account address** to testnet@marconi.org.  
