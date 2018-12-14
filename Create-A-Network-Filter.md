@@ -1,11 +1,3 @@
-# Intro
-
-With smart packet contracts, developers have the ability to run smart contracts against network packets to do smart routing and packet processing. The Marconi Network provides a platform where developers can create decentralized networking applications using smart packet contracts.
-
-In the initial release smart packet contracts use off-chain stand-alone golang plugins, which provide support for packet filters that can intelligently block or allow individual network packets. These filters enable developers to create applications such as intelligent Firewalls for securing network traffic. In the future, applications will be stored on side chains and written in Marconi Script, a Turing-complete language which has access to network packets and compiles down to bytecode.
-
-Going forward, additional APIs will be released for increased functionality like packet inspection which can enable other applications like intrusion detection and prevention systems (IDS/IPS), anti-malware and anti-virus protection. 
-
 # Writing a SPC
 To write a smart packet contract using the filter API, developers simply need to implement the filter interface:
 
