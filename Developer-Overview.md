@@ -7,14 +7,14 @@ Marconi is a networking and blockchain protocol that allows smart contracts for 
 
 # Overview
 
-Network packets can be routed and processed using smart contracts. This technology unlocks numerous use cases for smart decentralized networking applications such as anti-phishing and anti-malware protection, intrusion detection and prevention systems, and distributed virtual private networks.
+Network packets can be routed and processed using smart packet contracts. This technology unlocks numerous use cases for smart decentralized networking applications such as anti-phishing and anti-malware protection, intrusion detection and prevention systems, and distributed virtual private networks.
 
-In the initial release smart packet contracts use off-chain stand-alone golang plugins, which provide support for packet filters that can intelligently block or allow individual network packets. These filters enable developers to create applications such as intelligent Firewalls for securing network traffic.  In the future, applications will be stored on side chains and written in Marconi Script, a Turing-complete language which has access to network packets and compiles down to bytecode.
+Smart Packet Contract data will be stored in mesh chains as described in the [white paper](https://docsend.com/view/5zragmb) to help offload data from the global chain. While mesh chains are under development, a preview of Smart Packet Contracts is being made available now so developers can start experimenting with networking applications. In this preview version the smart packet contracts are stored locally off-chain as stand-alone goloang plugins to avoid polluting the global chain. These smart packet contracts still provide powerful networking features like support for packet filters that can intelligently block or allow individual network packets. These filters enable developers to create applications such as intelligent Firewalls for securing network traffic. 
 
-Going forward, additional APIs will be released for increased functionality like deep packet inspection which can enable other applications like intrusion detection and prevention systems (IDS/IPS), anti-malware and anti-virus protection.
+In the future, additional APIs will be released for increased functionality like packet inspection which can enable other applications like intrusion detection and prevention systems (IDS/IPS). 
 
-# Writing A Marconi Plugin
+# Writing A Marconi Network Filter
 
-To create a Marconi plugin developers simply need to define an object which implements the Filter interface. Developers define an Execute method which is invoked for every network packet going through the smart contract processor. This interface allows developers to process individual packets based on attributes such as  header content and then return a response which drops or allows each packet. For clarity an accompanying message can also be associated with each response.
+To create a Marconi Network Filter today developers simply need to define an object which implements the Filter interface. Developers define an Execute method which is invoked for every network packet going through the smart contract processor. This interface allows developers to process individual packets based on attributes such as  header content and then return a response which drops or allows each packet. For clarity an accompanying message can also be associated with each response.
 
 Please contact testnet@marconi.org for SDK access and additional details info including sample code.
