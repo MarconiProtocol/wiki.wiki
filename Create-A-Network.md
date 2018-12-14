@@ -32,7 +32,7 @@ This will display a list of all the available accounts.
 Unlock that account and then create a network. _The account will automatically re-lock after five minutes._
 
 ```
-$ account unlock <ACCOUNT ADDRESS>
+$ account unlock <0x_ACCOUNT_ADDRESS>
 $ root
 $ mnet
 $ network create
@@ -44,7 +44,7 @@ This will output a network address. Make note of it since **Node B** and **Node 
 Activate that network for this node
 
 ```
-$ network use <NETWORK CONTRACT ADDRESS>
+$ network use <0x_NETWORK_ADDRESS>
 ```
 
 
@@ -53,17 +53,17 @@ $ network use <NETWORK CONTRACT ADDRESS>
 On **Node A** add the pubKeyHash's that were created on each node in Step 1. _Reminder: pubKeyHashes always start with "Px"._
 
 ```
-$ peers add <Px pubKeyHash from node A>
-$ peers add <Px pubKeyHash from node B>
-$ peers add <Px pubKeyHash from node C>
+$ peers add <Px_PUBKEYHASH_FOR_NODE_A>
+$ peers add <Px_PUBKEYHASH_FOR_NODE_B>
+$ peers add <Px_PUBKEYHASH_FOR_NODE_C>
 ```
 
 Create an mPipe between any two nodes that you want to communicate
 
 ```
-$ peers add_relation <Px pubKeyHash from node A> <Px pubKeyHash from node B>
-$ peers add_relation <Px pubKeyHash from node B> <Px pubKeyHash from node C>
-$ peers add_relation <Px pubKeyHash from node C> <Px pubKeyHash from node A>
+$ peers add_relation <Px_PUBKEYHASH_FOR_NODE_A> <Px_PUBKEYHASH_FOR_NODE_B>
+$ peers add_relation <Px_PUBKEYHASH_FOR_NODE_B> <Px_PUBKEYHASH_FOR_NODE_C>
+$ peers add_relation <Px_PUBKEYHASH_FOR_NODE_C> <Px_PUBKEYHASH_FOR_NODE_A>
 ```
 
 ## Step 4 - Join Network
@@ -73,7 +73,7 @@ On **Node A**, **Node B** and **Node C** join the new network using the network 
 ```
 $ sudo ./mcli -console
 $ mnet
-$ network join <network address>
+$ network join <0x_NETWORK_ADDRESS>
 ```
 
 On **Node A**, **Node B** and **Node C** and relaunch all of the components
