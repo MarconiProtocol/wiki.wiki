@@ -1,5 +1,5 @@
 
-Most questions can be answered by browsing through our wiki.  Below are a few frequently asked questions; if you can’t find the information you need, please contact us.
+Most questions can be answered by browsing through our wiki.  Below are a few frequently asked questions; if you can’t find the information you need, please [contact us](mailto:testnet@marconi.org).
 
 # General
 ### When will you be releasing Main net?
