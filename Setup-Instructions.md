@@ -30,15 +30,15 @@ This will display your account address. Make a note of this as it will be used l
 Generate a set of public and private keys for a node.
 
 ```
-$ key generate_mpkey <ACCOUNT ADDRESS>
+$ key generate_mpkey <0x_ACCOUNT_ADDRESS>
 ```
 
-This will output the **pubKeyHash** for the public key. Make note of this as it will be used for tasks like adding a node to a network.
+This will output the **pubKeyHash** for the public key. Note that pubKeyHashes always start with "Px" to help differentiate them from account addresses and network addresses. Make note of this as it will be used for tasks like adding a node to a network. 
 
 Use the newly generated keys. You'll need to pass your _account address_ for this step.
 
 ```
-$ key use_mpkey <ACCOUNT ADDRESS>
+$ key use_mpkey <0x_ACCOUNT_ADDRESS>
 ```
 
 Exit mcli
