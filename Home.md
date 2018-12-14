@@ -28,7 +28,7 @@ Here are several primers to get you going:
 * [Other Helpful Commands](https://github.com/MarconiProtocol/wiki/wiki/Network-Management)
 
 ### Smart Packet Contracts
-* [Create a Network Filter](https://github.com/MarconiProtocol/wiki/wiki/Create-A-Network-Filter)
+* [Using a Network Filter](https://github.com/MarconiProtocol/wiki/wiki/Using-Network-Filters)
 
 ### Sample Use Cases
 * [Securing Blockchain Networks](https://github.com/MarconiProtocol/wiki/wiki/Sample-Use-Cases#securing-blockchain-deployments)
