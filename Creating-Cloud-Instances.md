@@ -53,7 +53,7 @@ Many people like using AWS because of the extensive suite of products & services
         2. Name the group "marconi-testnet"
         3. Set the firewall rules to open the following ports:
             
-            * TCP: 24802, 28902, 10004, 23200, 24000-31919, 22 (optional)
+            * TCP: 24802, 28902, 10004, 23200, 24000-31919, 22
             
             * UDP: 24000-31919
             * See [security group screenshot](https://s3.us-east-2.amazonaws.com/marconi-files/github-assets/cloud-instance-setup/aws_firewall_rules.png)
