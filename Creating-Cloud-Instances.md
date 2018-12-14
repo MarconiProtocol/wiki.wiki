@@ -110,6 +110,56 @@ Many people like using AWS because of the extensive suite of products & services
 9. Repeat steps 2-9 for any new instances you want to create
 10. You can now follow steps on the wiki for [creating a network](https://github.com/MarconiProtocol/wiki/wiki/Create-A-Network)
 
+# Kubernetes
+
+### How to create Kubernetes containers
+
+The following steps will use Google K8s to create three servers for testing. Adjust the steps as needed.m
+
+1. Install Google SDK https://cloud.google.com/sdk/install
+2. Run `gcloud components install kubectl`
+3. Using your Google Cloud account
+    1. Run `gcloud auth login`
+    2. Run the following where XXXX is your google project ID `gcloud config set project XXXX`
+    3. Run `gcloud config set compute/zone us-central1-b`
+    4. Run `gcloud container clusters create marconi-cluster --num-nodes=3`
+4. Build the image
+    1. Create a Dockerfile as:
+        ```
+        FROM ubuntu:16.04
+
+        RUN apt-get update && apt-get install -y openssh-server
+        RUN mkdir /var/run/sshd
+        RUN echo 'root:password' | chpasswd
+        RUN sed -i 's/PermitRootLogin prohibit-password/PermitRootLogin yes/' /etc/ssh/sshd_config
+        # SSH login fix. Otherwise user is kicked off after login
+        RUN sed 's@session\s*required\s*pam_loginuid.so@session optional pam_loginuid.so@g' -i /etc/pam.d/sshd
+        ENV NOTVISIBLE "in users profile"
+        RUN echo "export VISIBLE=now" >> /etc/profile
+        EXPOSE 22
+        CMD ["/usr/sbin/sshd", "-D"]
+        ```
+
+    2. Run `export PROJECT_ID="$(gcloud config get-value project -q)"`
+    3. Run `docker build -t gcr.io/${PROJECT_ID}/ubuntu:v1 .`
+    4. Run `docker push gcr.io/${PROJECT_ID}/ubuntu:v1`
+5. Create the k8s instances
+    1. Run `kubectl run server --image=gcr.io/${PROJECT_ID}/ubuntup:v1 --port 22`
+    2. Run `kubectl scale deployment server --replicas=3`
+    3. Run `kubectl get pods` to see something like:
+        ```
+        NAME                         READY     STATUS    RESTARTS   AGE
+        server-574c7ff6b-44l4n       1/1       Running   0          9s
+        server-574c7ff6b-6j4b2       1/1       Running   0          9s
+        server-574c7ff6b-lg69c       1/1       Running   0          19s
+        ```
+    4. Forward ports for each server
+        * Run `kubectl port-forward server-574c7ff6b-44l4n 8022:22`
+        * Run `kubectl port-forward server-574c7ff6b-6j4b2 8122:22`
+        * Run `kubectl port-forward server-574c7ff6b-lg69c 8222:22`
+    5. Now, you can use the password "password" to login to each server: `ssh root@localhost -p <PORT_NUMBER>` where <PORT_NUMBER> is 8022, 8122 or 8222
+
+
 
 # VULTR
 Many people like using AWS because of the extensive suite of products & services that are offered or because they are already setup with AWS. Marconi also works great with AWS, but only with internal Amazon IP addresses. Marconi support for external facing public IPs will be coming shortly.
