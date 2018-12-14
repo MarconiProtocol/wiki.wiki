@@ -50,20 +50,20 @@ $ network use <NETWORK CONTRACT ADDRESS>
 
 ## Step 3 - Add Nodes To The Network
 
-On **Node A** add the pubKeyHash's that were created on each node in Step 1
+On **Node A** add the pubKeyHash's that were created on each node in Step 1. _Reminder: pubKeyHashes always start with "Px"._
 
 ```
-$ peers add <pubKeyHash from node A>
-$ peers add <pubKeyHash from node B>
-$ peers add <pubKeyHash from node C>
+$ peers add <Px pubKeyHash from node A>
+$ peers add <Px pubKeyHash from node B>
+$ peers add <Px pubKeyHash from node C>
 ```
 
 Create an mPipe between any two nodes that you want to communicate
 
 ```
-$ peers add_relation <pubKeyHash from node A> <pubKeyHash from node B>
-$ peers add_relation <pubKeyHash from node B> <pubKeyHash from node C>
-$ peers add_relation <pubKeyHash from node C> <pubKeyHash from node A>
+$ peers add_relation <Px pubKeyHash from node A> <Px pubKeyHash from node B>
+$ peers add_relation <Px pubKeyHash from node B> <Px pubKeyHash from node C>
+$ peers add_relation <Px pubKeyHash from node C> <Px pubKeyHash from node A>
 ```
 
 ## Step 4 - Join Network
