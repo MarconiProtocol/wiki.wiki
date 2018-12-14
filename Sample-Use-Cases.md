@@ -14,17 +14,6 @@ A quick check on [BitcoinTalk forums](https://bitcointalk.org/index.php?topic=31
 
 The Marconi Protocol establishes secure connections between all nodes in a network and supports custom filters which can help secure any deployment. With the Marconi Protocol, it's easy to deploy pre-configured filters which serve as a Firewall to block all non-blockchain traffic on your network. That ensures that the only activity happening on your blockchain deployment is the traffic you expect. Any extra ports will be locked down which blocks attackers from accessing your system. With the Marconi Protocol it's also extremely simple to proxy your network traffic to another location to obfuscate your actual location.
 
-### How to Secure Setup
-
-Let's say you have a few nodes operating out of your facility and want to protect it from attackers and metadata leaks using the Marconi Protocol.
-
-**Requirements**
-FILL ME IN
-
-**Steps**
-FILL ME IN
-
-Need more help? Check out the Forum for more tips or reach out on Telegram.
 
 # Connecting Branch Offices
 
@@ -40,16 +29,6 @@ Previously, businesses connected their branch offices with fiber connections, bu
 
 The Marconi Protocol offers a simple, free and open source solution for connecting any number of branch offices. With the Marconi Protocol, each connection is secured with mutating AES keys for extra security and can be configured as a mesh network for greater resiliency in case a hub goes down. All endpoints are secured with XXX-bit certificates instead of usernames & passwords which can be easily cracked. 
 
-### How to Connect
-Let's say you have an office in San Francisco, Seattle and New York and want to connect each one to each other so if one site goes down the other two can still talk to each other. 
-
-**Requirements**
-FILL ME IN
-
-**Steps**
-FILL ME IN
-
-Need more help? Check out the Forum for more tips or reach out on Telegram.
 
 # Network Access Control
 
@@ -67,16 +46,3 @@ A more savvy organization may put all of the secure resources behind a gateway a
 
 The Marconi Protocol offers a simple, free and open source solution for securing any number of protected resources and simultaneously streamlining the off boarding process. With the Marconi Protocol IT admins can easily create a secure gateway that's in front of all protected resources. In order for a user to access the gateway they would need to connect to a private Marconi Network over a secure mPipe which can be easily disabled when the employee leaves. To make this offboarding process as simple as possible Marconi can integrate with existing directory service systems like G-Suite so when a G-Suite account is disabled their Marconi Network access is automatically disabled at the same time which cuts off all access to the secure gateway. Now, there's nothing to forget when offboarding a user. 
 
-### How to Manage
-
-- Install marconi on a secure gateway
-- Configure your firewall or IP whitelists so only that gateway has access
-- Install Marconi on each individual node and create an mpipe
-
-**Requirements**
-FILL ME IN
-
-**Steps**
-FILL ME IN
-
-Need more help? Check out the Forum for more tips or reach out on Telegram.
