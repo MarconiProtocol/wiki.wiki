@@ -31,4 +31,4 @@ Network Filters can be enabled and disabled by toggling the `packetFiltersEnable
 
 # Creating Network Filters
 
-If you've like to create your own Network Filters reach out to testnet@marconi.org for SDK access.
+Please contact testnet@marconi.org for SDK access and additional details info including sample code.
