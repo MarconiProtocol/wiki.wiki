@@ -1,7 +1,91 @@
-### Will the source code be made available at some point?
 
-Yes, stay tuned for updates.
+Most questions can be answered by browsing through our wiki.  Below are a few frequently asked questions; if you can’t find the information you need, please contact us.
 
-### When will you support other platforms such as Mac OS X and Windows?
+# General
+### When will you be releasing Main net?
+We will be launching our Main net in 2019 - sign up for our mailing list to stay up to date
 
-We'll be rolling out support for many additional platforms in 2019.
+### How often will you be releasing updates for test net?
+Information about current and upcoming releases is available here
+
+### Is Marconi Protocol an open source project?
+Source code will be made available in 2019.
+
+### Will you be offering an ICO?
+We have no plans to offer an ICO.
+
+### Are you hiring?
+We are currently hiring for a number of positions; send your resume and cover letter to careers@marconi.org
+
+
+# Account
+### I need to reset my account password
+Unfortunately we do not store any passwords so there’s no way to reset your password. You can create another account and a new password.
+
+### How can I find my account address?
+Run the following:
+```
+$ ./mcli -console
+$ meth
+$ account list
+```
+
+### I can’t access my account or my account is not responsive.
+If you idle for more than 5 minutes, you will automatically be logged out of your account and will need to log back in.
+
+
+# Getting Marcos
+### How do I get Marcos?
+See instructions for funding your account here.
+
+### I was told I should have Marcos but don't see them
+If you've received a confirmation from testnet@marconi.org that you have marcos check your balance using mcli
+```
+$ ./mcli -console
+$ process
+$ run_meth
+$ root
+$ meth
+$ get_balance <ACCOUNT ADDRESS>
+```
+
+If you still don't have any marcos please wait a few minutes and try again. It can sometimes take 10-15 minutes after initiating "run_meth" before you connect to Marconi peers and start syncing blocks.
+If you've waited 15 minutes and still don't see any marcos you can if geth has connected to any marconi peers and is properly syncing blocks
+
+Launch the geth console
+```
+$ cd /opt/marconid
+$ meth/geth attach ./etc/meth/datadir/geth.ipc
+```
+
+Run the following commands
+```
+$ eth.blockNumber
+$ admin.peers
+```
+
+If eth.blockNumber is zero or admin.peers is empty then no blocks have synced. Sometimes it can take 10-15 minutes after initiating the "run_meth" command in mcli before your node connects to peers and syncs blocks.
+
+
+# Platform
+
+### What platforms are currently supported?
+If you are managing your own nodes, they should be running Ubuntu 16.04. (Support for Cent OS 7 and Debian 9 will be coming in the near future). If you don't have any local machines that you'd like to connect, you can always provision machines via your favorite cloud provider.
+
+### When will additional platforms be supported?
+Additional platforms will be supported in 2019.
+
+
+# Protocol
+
+### How can I create my own filters?
+Please request access by emailing testnet @marconi.org
+
+### When will side chains become available
+Side chains will be available in 2019.
+
+### How can I start mining tokens?
+Mining for Marcos (the Marconi token) will be available in 2019.  Details will be posted on Github but sign up for our email to stay updated.
+
+### Why is MarconiD using higher privilege? 
+MarconiD makes use of setuid for higher privileges that is required for networking related tasks. This is similar to other networking applications, such as the ping command
