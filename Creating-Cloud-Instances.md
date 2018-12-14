@@ -157,7 +157,10 @@ The following steps will use Google K8s to create three servers for testing. Adj
         * Run `kubectl port-forward server-574c7ff6b-44l4n 8022:22`
         * Run `kubectl port-forward server-574c7ff6b-6j4b2 8122:22`
         * Run `kubectl port-forward server-574c7ff6b-lg69c 8222:22`
-    5. Now, you can use the password "password" to login to each server: `ssh root@localhost -p <PORT_NUMBER>` where <PORT_NUMBER> is 8022, 8122 or 8222
+    5. Now, you can use the password "password" to login to each server: 
+
+        `ssh root@localhost -p <PORT_NUMBER>` where <PORT_NUMBER> is 8022, 8122 or 8222
+6. You can now follow steps on the wiki for [creating a network](https://github.com/MarconiProtocol/wiki/wiki/Create-A-Network)
 
 
 
