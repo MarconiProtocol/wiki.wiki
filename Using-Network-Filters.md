@@ -10,17 +10,18 @@ In the future, additional APIs will be released for increased functionality like
 
 As part of the preview several different network filters are available now to run on your network. Each one provides different functionality:
 
-### Blockchain Traffic Filter
-Anyone who operates a network of blockchain nodes needs robust security to [ensure that their network isn't compromised](https://github.com/MarconiProtocol/wiki/wiki/Sample-Use-Cases#securing-blockchain-deployments). The Marconi Network Filters stop attacks by ensuring that only blockchain traffic is flowing across a a blockchain network. There are filters for Bitcoin only traffic, Ethereum only traffic and Litecoin only traffic. 
+### Bitcoin Traffic Filter
+Anyone who operates a network of blockchain nodes needs robust security to [ensure that their network isn't compromised](https://github.com/MarconiProtocol/wiki/wiki/Sample-Use-Cases#securing-blockchain-deployments). The Marconi Network Filters stop attacks by ensuring that only blockchain traffic is flowing across a a blockchain network. 
 
 [Download the Bitcoin Network Filter](https://marconi.org)
-[Download the Ethereum Network Filter](https://marconi.org)
-[Download the Litecoin Network Filter](https://marconi.org)
 
-### ICMP Filter
-One of the most common ways that attackers discover potential targets on the internet is to ping IP address after IP address until they get a response. When a machine responds that paints them as a target since if they're responding to ping then other ports may be open as well. The Marconi Network Filter can block all ICMP (ping) requests so that a node is hidden on from networks. 
+### TLS Filter
+Whenever you have a network with any sort of traffic flowing through it you want it to be secure from attacks like snooping, man in the middle attacks, etc. Luckily, there are protocols like SSL TLS that provide secure data encryption for network communication, but earlier versions of these protocols have been compromised and there are now multiple known attacks out in the wild. In 2016, for example, an [exploit called "DROWN" was discovered](https://www.openssl.org/news/secadv/20160301.txt) in SSLv2 which could be used to decrypt traffic where traffic between clients. OpenSSL's recommend solution was to disable SSLv2 in all their SSL/TLS servers. 
 
-[Download the ICMP Network Filter](https://marconi.org)
+Marconi Network Filters can be used to detect what version of TLS traffic is traversing across a network so that the appropriate steps can be taken to subsequently disable the protocol. 
+
+[Download the TLS Filter]()
+
 
 # Using Network Filters
 
@@ -30,4 +31,4 @@ Network Filters can be enabled and disabled by toggling the `packetFiltersEnable
 
 # Creating Network Filters
 
-If you've like to create your own Network Filters refer to [this wiki](https://github.com/MarconiProtocol/wiki/wiki/Create-A-Network-Filter).
+If you've like to create your own Network Filters reach out to testnet@marconi.org for SDK access.
