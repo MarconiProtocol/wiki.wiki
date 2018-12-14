@@ -62,6 +62,55 @@ Many people like using AWS because of the extensive suite of products & services
     1. When configuring the security group you can specify the existing "marconi-testnet" group instead of recreating the firewall rule for each instance
 4. You can now follow steps on the wiki for [creating a network](https://github.com/MarconiProtocol/wiki/wiki/Create-A-Network)
 
+# Google Compute Engine
+
+### How to create a Google Compute instance
+1. Log into [Google Compute Engine](https://console.cloud.google.com/compute)
+
+2. Create a new VM instance
+    1. Select "VM instances" from the left side menu
+    2. Select "Create Instance" on the top bar menu
+    3. Select the desired machine specifications
+    4. Select Ubuntu 16.04 LTS as the "Boot Disk" image
+
+3. Once the VM instance is available, you can access it through the provided browser SSH terminal. After that feel free to create a user and SSH credentials to access the machine
+
+4. (Optional) By default the VMs are assigned an ephemeral external ip address, if you want to setup a static IP you can reserve one. Refer to the [docs here](https://cloud.google.com/compute/docs/ip-addresses/reserve-static-external-ip-address#reserve_new_static).
+
+5. Create a firewall rule to enable traffic to ports:
+    1. Go to https://console.cloud.google.com/networking/firewalls
+    2. Click "create firewall rules"
+        * TCP: 24802, 28902, 10004, 23200, 24000-31919
+        * UDP: 24000-31919
+
+    3. Confirm the firewall rules are applied to your instance
+        * Goto the "VM instances" page
+        * Under the context menu for your instance, select "View Network Details"
+
+6. Repeat steps 2-3(4) for any new instances you want to create
+
+7. You can now follow steps on the wiki for [creating a network](https://github.com/MarconiProtocol/wiki/wiki/Create-A-Network)
+
+# Azure
+
+### How to create an Azure instance
+
+1. Navigate to the Microsoft Azure Portal
+2. Go to the "Virtual Machines" page
+3. Click on the "Add" button
+4. Choose Image: "Ubuntu Server 16.04 LTS"
+5. Choose a VM size: B1ms or higher
+6. Fill in all other sections (Disks, Networking, Management, etc.) as needed. You can use the defaults for everything.
+7. Click "Review + Create"
+8. Once the instance is created and deployed, go to the Network Security Group for the new instance.
+    * Add a new security rule which allow the following ports (inbound and outbound):
+        * TCP: 10004, 23200, 24000-31919, 22
+        * UDP: 24000-31919
+        * See the [security group screenshot](https://s3.us-east-2.amazonaws.com/marconi-files/github-assets/cloud-instance-setup/azure_firewall_rules.png) to confirm your settings.
+9. Repeat steps 2-9 for any new instances you want to create
+10. You can now follow steps on the wiki for [creating a network](https://github.com/MarconiProtocol/wiki/wiki/Create-A-Network)
+
+
 # VULTR
 Many people like using AWS because of the extensive suite of products & services that are offered or because they are already setup with AWS. Marconi also works great with AWS, but only with internal Amazon IP addresses. Marconi support for external facing public IPs will be coming shortly.
 
