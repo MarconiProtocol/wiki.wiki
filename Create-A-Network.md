@@ -87,7 +87,7 @@ $ run_middleware
 $ run_marconid
 ```
 
-After a few seconds all of the mPipes will be established across the nodes.
+It can take up to a minute or two for all of the mPipes to be established across the nodes.
 
 ## Step 5 - Verify Connection
 
