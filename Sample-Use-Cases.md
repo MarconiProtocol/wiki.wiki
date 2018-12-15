@@ -1,3 +1,58 @@
+# Multi-Cloud Infrastructure
+
+### The Problem
+
+
+### How is this solved today?
+
+
+### Connecting with the Marconi Protocol
+
+
+### Steps for Clouds
+
+1. Firewall Setup
+    1. Ensure that the following ports are open on each machine
+        * TCP: 24802, 28902, 10004, 23200, 24000-31919, 22
+        * UDP: 24000-31919
+
+2. Node Setup
+    1. Follow the [setup instructions](https://github.com/MarconiProtocol/wiki/wiki/Setup-Instructions) to install Marconi on each node.
+    2. Make note of the **pubKeyHash** that is created for each node so you can add that to the network in the following steps.
+
+3. Network Setup
+    1. Follow the [Create a Network](https://github.com/MarconiProtocol/wiki/wiki/Create-A-Network) guide to create a network. Reference the **pubKeyHashes** from Step 2 when adding nodes to your new network.
+
+
+# Connecting Branch Offices
+
+### The Problem
+
+Many businesses today operate from multiple locations. These can be retailers, restaurants, or service companies that operate locations in the same market. Corporations, of course, also have multiple locations and it's only becoming more common. With the increase in globalization many companies opt to have local offices to better understand the market. Companies based in major cities opt to open offices in other regions with lower cost of living and less competitive labor markets. The rise of remote workers has also motivated a large shift to a world where there's no longer just one office. With all of the branch offices opening there's a greater need to securely connect them in a way that's easy to manage and can rapidly scale as more branch offices open.
+
+### How is this solved today?
+
+Previously, businesses connected their branch offices with fiber connections, but these are expensive, take months to install and require long term contracts. Today, more and more organizations are taking advantage of the public internet and technologies such as VPN and SD-WAN to connect their branch locations. However, many of these solutions require expensive hardware or licenses to setup and maintain or have so many options that it's possible to inadvertently open a security hole due to a simple misconfiguration.
+
+### Connecting with the Marconi Protocol
+
+The Marconi Protocol offers a simple, free and open source solution for connecting any number of branch offices. With the Marconi Protocol, each connection is secured with mutating AES keys for extra security and can be configured as a mesh network for greater resiliency in case a hub goes down. All endpoints are secured with XXX-bit certificates instead of usernames & passwords which can be easily cracked. 
+
+### Steps for Connecting Nodes
+
+1. Firewall Setup
+    1. Ensure that the following ports are open on each machine
+        * TCP: 24802, 28902, 10004, 23200, 24000-31919, 22
+        * UDP: 24000-31919
+
+2. Node Setup
+    1. Follow the [setup instructions](https://github.com/MarconiProtocol/wiki/wiki/Setup-Instructions) to install Marconi on each node.
+    2. Make note of the **pubKeyHash** that is created for each node so you can add that to the network in the following steps.
+
+3. Network Setup
+    1. Follow the [Create a Network](https://github.com/MarconiProtocol/wiki/wiki/Create-A-Network) guide to create a network. Reference the **pubKeyHashes** from Step 2 when adding nodes to your new network.
+
+
 # Securing Blockchain Deployments
 
 ### The Problem
@@ -14,17 +69,20 @@ A quick check on [BitcoinTalk forums](https://bitcointalk.org/index.php?topic=31
 
 The Marconi Protocol establishes secure connections between all nodes in a network and supports custom filters which can help secure any deployment. With the Marconi Protocol, it's easy to deploy pre-configured filters which serve as a Firewall to block all non-blockchain traffic on your network. That ensures that the only activity happening on your blockchain deployment is the traffic you expect. Any extra ports will be locked down which blocks attackers from accessing your system. With the Marconi Protocol it's also extremely simple to proxy your network traffic to another location to obfuscate your actual location.
 
+### Steps for Securing a Network
 
-# Connecting Branch Offices
+1. Firewall Setup
+    1. Ensure that the following ports are open on each machine
+        * TCP: 24802, 28902, 10004, 23200, 24000-31919, 22
+        * UDP: 24000-31919
 
-### The Problem
+2. Node Setup
+    1. Follow the [setup instructions](https://github.com/MarconiProtocol/wiki/wiki/Setup-Instructions) to install Marconi on each node in your blockchain network.
+    2. Make note of the **pubKeyHash** that is created for each node so you can add that to the network in the following steps.
 
-Many businesses today operate from multiple locations. These can be retailers, restaurants, or service companies that operate locations in the same market. Corporations, of course, also have multiple locations and it's only becoming more common. With the increase in globalization many companies opt to have local offices to better understand the market. Companies based in major cities opt to open offices in other regions with lower cost of living and less competitive labor markets. The rise of remote workers has also motivated a large shift to a world where there's no longer just one office. With all of the branch offices opening there's a greater need to securely connect them in a way that's easy to manage and can rapidly scale as more branch offices open.
+3. Network Setup
+    1. Follow the [Create a Network](https://github.com/MarconiProtocol/wiki/wiki/Create-A-Network) guide to create a network. Reference the **pubKeyHashes** from Step 2 when adding nodes to your new network.
 
-### How is this solved today?
-
-Previously, businesses connected their branch offices with fiber connections, but these are expensive, take months to install and require long term contracts. Today, more and more organizations are taking advantage of the public internet and technologies such as VPN and SD-WAN to connect their branch locations. However, many of these solutions require expensive hardware or licenses to setup and maintain or have so many options that it's possible to inadvertently open a security hole due to a simple misconfiguration.
-
-### Connecting with the Marconi Protocol
-
-The Marconi Protocol offers a simple, free and open source solution for connecting any number of branch offices. With the Marconi Protocol, each connection is secured with mutating AES keys for extra security and can be configured as a mesh network for greater resiliency in case a hub goes down. All endpoints are secured with XXX-bit certificates instead of usernames & passwords which can be easily cracked. 
+4. Network Filter Setup
+    1. Copy the BTC Filter to the `/opt/marconid/bin directory` on every node.
+    2. Enable the network filter by toggling the `packetFiltersEnabled` flag in `/etc/marconi/marconid/config.yml` on each node
