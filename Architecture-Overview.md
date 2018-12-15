@@ -49,4 +49,4 @@ The middleware component is composed of three main pieces:
 ***
 
 
-For more information please refer to the [whitepaper](https://docsend.com/view/5zragmb) or [wiki](https://github.com/MarconiProtocol/wiki/wiki)
+For more information please refer to the [white paper](https://docsend.com/view/5zragmb) or [wiki](https://github.com/MarconiProtocol/wiki/wiki)
