@@ -14,7 +14,7 @@ You can use the following steps to setup Marconi on a machine you'd like to conn
 Create the directories for the Marconi components
 
 ```
-$ sudo mkdir /opt/marconid && cd /opt/marconid && sudo chown $USER /opt/marconid && sudo chgrp $USER /opt/marconid
+$ mkdir /opt/marconid && cd /opt/marconid && sudo chown $USER /opt/marconid && sudo chgrp $USER /opt/marconid
 ```
 
 Downloaded the binaries and untar them. (The URL is also available on the [releases page](https://github.com/MarconiProtocol/wiki/wiki/Releases).)
@@ -65,7 +65,7 @@ $ exit
 Re-launch mcli and start the Marconi components using the new account and node identifier. Note that `run_middleware` can take up to 15 seconds to run.
 
 ```
-$ sudo ./mcli -console
+$ ./mcli -console
 $ process
 $ run_meth
 $ run_middleware
