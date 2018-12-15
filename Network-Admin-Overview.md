@@ -18,7 +18,7 @@ This technology unlocks numerous use cases for smart decentralized networking ap
 
 
 ### Global Chain
-The global blockchain serves as a distributed database ledger which is shared by all nodes in a network. This global chain facilities the creation of new networks and the management of nodes on that network. It also houses protocol components such as smart contracts for facilitating network functionality like DHCP.
+The global blockchain serves as a distributed database ledger which is shared by all nodes in a network. This global chain facilitates the creation of new networks and the management of nodes on that network. It also houses protocol components such as smart contracts for facilitating network functionality like DHCP.
 
 # Getting Started
 Network Admins can follow the <quick start guide> for detailed instructions on how to use Marconi to connect any nodes that they are managing today. Marconi is flexible enough to create traditional hub and spoke topologies along with more robust mesh networks. There are also several step by step guides for additional use cases such as:
