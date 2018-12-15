@@ -1,3 +1,14 @@
+You can use the following steps to setup Marconi on a machine you'd like to connect to a Marconi Network. The machine should be running Ubuntu 16.04 - Cent OS 7 support will be coming in the near future. If you don't have machines that you'd like to connect or if you want some additional test machines the following hosting providers have been tested with Marconi:
+
+* [OVH](https://github.com/MarconiProtocol/wiki/wiki/Creating-Cloud-Instances#ovh)
+* [AWS](https://github.com/MarconiProtocol/wiki/wiki/Creating-Cloud-Instances#aws)
+* [DigitalOcean](https://github.com/MarconiProtocol/wiki/wiki/Creating-Cloud-Instances#digitalocean)
+* [Google Compute Engine](https://github.com/MarconiProtocol/wiki/wiki/Creating-Cloud-Instances#google-compute-engine)
+* [Azure](https://github.com/MarconiProtocol/wiki/wiki/Creating-Cloud-Instances#azure)
+* [Kubernetes](https://github.com/MarconiProtocol/wiki/wiki/Creating-Cloud-Instances#kubernetes)
+* Vultr
+
+
 ## Step 1 - Install Software
 
 Create the directories for the Marconi components
@@ -40,6 +51,8 @@ Use the newly generated keys. You'll need to pass your _account address_ for thi
 ```
 $ key use_mpkey <0x_ACCOUNT_ADDRESS>
 ```
+Type `mpkey0` to select the first **pubKeyHash**.
+
 
 Exit mcli
 
