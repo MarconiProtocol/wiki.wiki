@@ -31,6 +31,7 @@ Here are several primers to get you going:
 * [Using Network Filters](https://github.com/MarconiProtocol/wiki/wiki/Using-Network-Filters)
 
 ### Sample Use Cases
+* [Connecting Hybrid Clouds](https://github.com/MarconiProtocol/wiki/wiki/Sample-Use-Cases#connecting-hybrid-clouds)
 * [Securing Blockchain Networks](https://github.com/MarconiProtocol/wiki/wiki/Sample-Use-Cases#securing-blockchain-deployments)
 * [Connecting Branch Offices](https://github.com/MarconiProtocol/wiki/wiki/Sample-Use-Cases#connecting-branch-offices)
 * [Network Access Control](https://github.com/MarconiProtocol/wiki/wiki/Sample-Use-Cases#network-access-control)
