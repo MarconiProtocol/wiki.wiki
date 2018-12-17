@@ -1,4 +1,4 @@
-# Multi-Cloud Hosting
+# Connecting Hybrid Clouds
 
 ### The Problem
 
