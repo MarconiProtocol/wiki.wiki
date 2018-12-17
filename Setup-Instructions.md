@@ -6,7 +6,7 @@ You can use the following steps to setup Marconi on a machine you'd like to conn
 * [Google Compute Engine](https://github.com/MarconiProtocol/wiki/wiki/Creating-Cloud-Instances#google-compute-engine)
 * [Azure](https://github.com/MarconiProtocol/wiki/wiki/Creating-Cloud-Instances#azure)
 * [Kubernetes](https://github.com/MarconiProtocol/wiki/wiki/Creating-Cloud-Instances#kubernetes)
-* Vultr
+* [Vultr](https://github.com/MarconiProtocol/wiki/wiki/Creating-Cloud-Instances#vultr)
 
 
 ## Step 1 - Install Software
