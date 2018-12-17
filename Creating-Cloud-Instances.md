@@ -168,8 +168,11 @@ The following steps will use Google K8s to create three servers for testing. Adj
 Many people like using AWS because of the extensive suite of products & services that are offered or because they are already setup with AWS. Marconi also works great with AWS, but only with internal Amazon IP addresses. Marconi support for external facing public IPs will be coming shortly.
 
 ### How to create an VULTR instance
-FILL ME IN
-
-### Notes
-* We only support IPV4
-* Min requirement is 1gb of memory
+1. Create and fund an account on https://www.vultr.com. Make sure to verify your email address using the confirmation email they send.
+2. Use this Vultr guide for [creating an ssh key](https://www.vultr.com/docs/how-do-i-generate-ssh-keys)
+3. Create as many cloud instances as needed
+    1. Select Ubuntu 16.04 as the operating system
+    2. Use at least 2 GB of ram per instance
+    3. Any server location is fine
+    4. Configure the SSH key generated in Step 2
+6. You can now follow steps on the wiki for [creating a network](https://github.com/MarconiProtocol/wiki/wiki/Create-A-Network)
