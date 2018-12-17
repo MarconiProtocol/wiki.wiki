@@ -1,27 +1,33 @@
-# Multi-Cloud Infrastructure
+# Multi-Cloud Hosting
 
 ### The Problem
 
+If your organization is using cloud hosted services today, there's a good chance that you're using more than one provider. Sometimes this is because a single cloud provider may not offer all of the products or services that are needed so some mixing and matching is required. In other cases, the motivation is cost driven because not all providers have the same pricing. Other organizations may bring another cloud provider into the fold for redundancy so to reduce their dependence on a single provider. 
+
+No matter the reason that necessitates a hybrid or multi-cloud setup, the networking challenges that are then introduced are almost always the same. Each cloud provider typically has it's own private range of IP addresses so now the services that were once housed within a single data center are dispersed across multiple providers, each with their own IP address range. Not only does this make communication across services much more difficult, but it also complicates network management services like firewalls and load balancing as these systems are usually designed for a much simpler topology where everything can be assumed to be housed in a single network. 
 
 ### How is this solved today?
+Multi-Cloud setups are increasingly popular so people have certainly tried to tackle some of these issues. Typically, teams will try to just leverage their existing network infrastructure for their multi-cloud deployment, but that's unlikely to be successful because the networks just aren't the same. If there are sufficient resources, some teams spin up NAT's or VPNs to try and bridge each network, but that means there's one more service to configure and maintain and yet another point of failure. VPNs in particular don't always scale well depending on how many different cloud providers and regions you're trying to bridge. If your VPN setup funnels all traffic through a single corporate headquarters as many do today, then there could also be extra latency involved as traffic is forced through an extra hop.
 
 
 ### Connecting with the Marconi Protocol
+The Marconi Protocol offers a much simpler solution for bridging cloud providers into a flat mesh network where each node can securely peer with every other node in the network, regardless of where that node lives and which cloud provider is being used. Each Marconi Network has a built in DHCP server which creates a private IP address for each node in the network without requiring any additional setup. Existing network services like firewalls and load balancers no longer require extra configuration to work across different networks. The mesh architecture enables peer to peer connections to minimize latency and all communication is secured through which eliminates the need for a separate VPN. It's now possible possible to create and manage an overlay network that is completely agnostic of the underlying network architecture and all the nuances of the underlying cloud providers' network architecture. 
 
 
-### Steps for Clouds
-
+### Steps for Bridging Cloud Providers
 1. Firewall Setup
-    1. Ensure that the following ports are open on each machine
+    1. Ensure that the following ports are open on each cloud instances
         * TCP: 24802, 28902, 10004, 23200, 24000-31919, 22
         * UDP: 24000-31919
+            * Depending on which cloud provider you're using this may not be necessary. Refer to this [guide](https://github.com/MarconiProtocol/wiki/wiki/Creating-Cloud-Instances#ovh) to lookup the cloud provider that you're using today.
 
 2. Node Setup
-    1. Follow the [setup instructions](https://github.com/MarconiProtocol/wiki/wiki/Setup-Instructions) to install Marconi on each node.
+    1. Follow the [setup instructions](https://github.com/MarconiProtocol/wiki/wiki/Setup-Instructions) to install Marconi on each cloud instance.
     2. Make note of the **pubKeyHash** that is created for each node so you can add that to the network in the following steps.
 
 3. Network Setup
     1. Follow the [Create a Network](https://github.com/MarconiProtocol/wiki/wiki/Create-A-Network) guide to create a network. Reference the **pubKeyHashes** from Step 2 when adding nodes to your new network.
+
 
 
 # Connecting Branch Offices
