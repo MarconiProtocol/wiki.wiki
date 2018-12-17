@@ -175,4 +175,24 @@ Many people like using AWS because of the extensive suite of products & services
     2. Use at least 2 GB of ram per instance
     3. Any server location is fine
     4. Configure the SSH key generated in Step 2
-6. You can now follow steps on the wiki for [creating a network](https://github.com/MarconiProtocol/wiki/wiki/Create-A-Network)
+4. Repeat Step 3 for each instance you'd like to be part of the network
+5. You can now follow steps on the wiki for [creating a network](https://github.com/MarconiProtocol/wiki/wiki/Create-A-Network)
+
+
+# AWS Lightsail
+
+### How to create a Lightsail instance
+1. Navigate to AWS Lightsail console
+2. Create new lightsail instance
+    1. Choose platform: linux/unix
+    2. Select "OS Only" blueprint "Ubuntu 16.04 LTS"
+    3. Use existing or create new SSH key and upload to use with instance.
+    4. Choose instance: $5 plan (1GB ram, 1v cpu, 40GB ssd, 2TB transfer) or higher
+    5. Review and click on "create instance"
+    6. Configure ports to open once the instance is created.
+      1. Click on the newly created instance, and go to its "networking" tab
+      2. Add the following firewall rules to open the required ports and save
+          * TCP: 24802, 28902, 10004, 23200, 24000-31919, 22
+          * UDP: 24000-31919
+3. Repeat Step 2 for all Lightsail instances you want as part of the network.
+4. SSH into the instances using the SSH key specified for the instances with user "ubuntu". You can now follow steps on the wiki for [creating a network](https://github.com/MarconiProtocol/wiki/wiki/Create-A-Network)
