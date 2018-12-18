@@ -21,7 +21,7 @@ Here are several primers to get you going:
 ### Account Management
 * [Create Account](https://github.com/MarconiProtocol/wiki/wiki/Account-Management#creating-a-new-account)
 * [Fund Account](https://github.com/MarconiProtocol/wiki/wiki/Account-Management#fund-account)
-* [Other Helpful Commands](https://github.com/MarconiProtocol/wiki/wiki/Account-Management)
+* [Other Helpful Commands](https://github.com/MarconiProtocol/wiki/wiki/Account-Management#other-helpful-commands)
 
 ### Network Management
 * [Create a Network](https://github.com/MarconiProtocol/wiki/wiki/Create-A-Network)
