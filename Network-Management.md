@@ -1,3 +1,4 @@
+# Other Helpful Commands
 The following is a reference guide for all of the commands to manage a network. There is also a walk through to [create your own network](https://github.com/MarconiProtocol/wiki/wiki/Create-A-Network).
 
 # Managing Network Nodes
