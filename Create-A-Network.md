@@ -25,7 +25,7 @@ Make note of the pubKeyHash for each node since you'll be referencing that later
 
 ## Step 2 - Create A Network
 
-On Node A get the account address
+On **Node A** get the account address
 ```
 $ ./mcli -console
 $ meth
@@ -96,6 +96,8 @@ It can take up to a minute or two for all of the mPipes to be established across
 
 ## Step 5 - Verify Connection
 
+Without any additional hardware the Marconi Protocol created a flat network where each node peers with other nodes regardless of geographic location, cloud provider or underlying hardware (dedicated/cloud/container). Each node has a private IP and can talk to other nodes as if they were sitting next to each other in a data center. Many networking features that are typically blocked by the firewall rules used to secure a node (e.g. ICMP/ping) can run unimpeded on a Marconi Network. See the ping example below:
+
 In a _separate SSH session_ connect to **Node A** and check for the internal Marconi IP
 
 `$ ifconfig`
@@ -106,4 +108,4 @@ In a _separate SSH session_ connect to **Node B** and ping internal Marconi IP f
 
 `$ ping <IP address>`
 
-You can repeat this process with **Node C**
+You can repeat this process with **Node C**.
