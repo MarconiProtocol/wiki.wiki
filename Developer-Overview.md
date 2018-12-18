@@ -15,6 +15,6 @@ In the future, additional APIs will be released for increased functionality like
 
 # Writing A Marconi Network Filter
 
-To create a Marconi Network Filter today, developers simply need to define an object which implements the Filter interface. Developers define an Execute method which is invoked for every network packet going through the smart contract processor. This interface allows developers to process individual packets based on attributes such as  header content and then return a response which drops or allows each packet. For clarity an accompanying message can also be associated with each response.
+To create a Marconi Network Filter, developers simply need to define an object which implements the Filter interface. Developers define an Execute method which is invoked for every network packet going through the smart contract processor. This interface allows developers to process individual packets based on attributes such as  header content and then return a response which drops or allows each packet. For clarity an accompanying message can also be associated with each response.
 
 Please contact testnet@marconi.org for SDK access and additional details including sample code.
