@@ -16,6 +16,8 @@ The Marconi Protocol offers a much simpler software based solution for bridging 
 
 
 ### Steps for Bridging Cloud Providers
+Note that only OpenStack cloud providers are supported for this use case right now. If you're using AWS additional documentation will be released shortly for bridging AWS and other cloud providers.
+
 1. Firewall Setup
     1. Ensure that the following ports are open on each cloud instances
         * TCP: 24802, 28902, 10004, 23200, 24000-31919, 22
