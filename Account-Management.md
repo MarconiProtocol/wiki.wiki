@@ -23,7 +23,7 @@ Please confirm the password:
 0x51Cf1a31fD3A81412F16562067Cf6FB64DfB3B90
 ```
 
-# Other helpful commands
+# Other Helpful Commands
 ## Unlocking a new account
 
 `Usage: account unlock <ACCOUNT ADDRESS>`
