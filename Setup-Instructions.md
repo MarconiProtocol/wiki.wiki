@@ -14,7 +14,7 @@ You can use the following steps to setup Marconi on a machine you'd like to conn
 Create the directories for the Marconi components
 
 ```
-$ sudo mkdir /opt/marconid && cd /opt/marconid && sudo chown $USER /opt/marconid && sudo chgrp $USER /opt/marconid
+$ sudo mkdir /opt/marconid && sudo chown $USER.$USER /opt/marconid && cd /opt/marconid
 ```
 
 Downloaded the binaries and untar them. (The URL is also available on the [releases page](https://github.com/MarconiProtocol/wiki/wiki/Releases).)
