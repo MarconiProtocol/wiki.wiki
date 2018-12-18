@@ -42,7 +42,7 @@ Previously, businesses connected their branch offices with fiber connections, bu
 
 ### Connecting with the Marconi Protocol
 
-The Marconi Protocol offers a simple, free and open source solution for connecting any number of branch offices. With the Marconi Protocol, each connection is secured with mutating AES keys for extra security and can be configured as a mesh network for greater resiliency in case a hub goes down. All endpoints are secured with XXX-bit certificates instead of usernames & passwords which can be easily cracked. 
+The Marconi Protocol offers a simple solution for connecting any number of branch offices. With the Marconi Protocol, each connection is secured with mutating AES keys for extra security and can be configured as a mesh network for greater resiliency in case a hub goes down. All endpoints are secured with 2048 bit RSA keys instead of usernames & passwords which can be easily cracked. 
 
 ### Steps for Connecting Nodes
 
