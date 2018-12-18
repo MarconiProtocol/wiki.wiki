@@ -20,7 +20,7 @@ Create the directories for the Marconi components
 Downloaded the binaries and untar them. (The URL is also available on the [releases page](https://github.com/MarconiProtocol/wiki/wiki/Releases).)
 
 ```console
-# cd /opt/marconi && wget https://marconi.download -O - | tar -xz
+# cd /opt/marconi && curl -L https://marconi.download | tar -xz
 ```
 
 Run mcli in download mode to get all of the required components. You'll be presented with several end user licenses that you can agree or disagree with at the risk of the software not working properly.
