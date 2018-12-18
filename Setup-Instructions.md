@@ -34,7 +34,7 @@ $ ./mcli -console
 $ meth
 $ account create
 ```
-This will display your account address. Make a note of this as it will be used later for tasks like creating a network.
+This will display your account address. Make a note of this as it will be needed for tasks like creating a network.
 
 **_WARNING: Remember the password used to create your account since it cannot be recovered if forgotten._**
 
