@@ -3,7 +3,7 @@
 If you lose the password used to secure your account, you will not be able to access that account. It is not possible to access your account without a password and there is no way to recover a lost password.
 
 ## Prerequisites
-Download the [latest release](https://github.com/MarconiProtocol/wiki/wiki/Releases) and [configure Marconi](https://github.com/MarconiProtocol/wiki/wiki/Configure-Marconi)
+Download the [latest release](https://github.com/MarconiProtocol/wiki/wiki/Releases) and [configure Marconi](https://github.com/MarconiProtocol/wiki/wiki/Setup-Instructions)
 
 ## Creating a new account
 
