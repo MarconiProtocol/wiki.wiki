@@ -26,7 +26,7 @@ The Marconi Protocol offers a much simpler solution for bridging cloud providers
     2. Make note of the **pubKeyHash** that is created for each node so you can add that to the network in the following steps.
 
 3. Network Setup
-    1. Follow the [Create a Network](https://github.com/MarconiProtocol/wiki/wiki/Create-A-Network) guide to create a network. Reference the **pubKeyHashes** from Step 2 when adding nodes to your new network.
+    1. Create a network using [this guide](https://github.com/MarconiProtocol/wiki/wiki/Create-A-Network).  Reference the **pubKeyHashes** from Step 2 when adding nodes to your new network.
 
 
 
@@ -87,7 +87,7 @@ The Marconi Protocol establishes secure connections between all nodes in a netwo
     2. Make note of the **pubKeyHash** that is created for each node so you can add that to the network in the following steps.
 
 3. Network Setup
-    1. Follow the [Create a Network](https://github.com/MarconiProtocol/wiki/wiki/Create-A-Network) guide to create a network. Reference the **pubKeyHashes** from Step 2 when adding nodes to your new network.
+    1. Create a network using [this guide](https://github.com/MarconiProtocol/wiki/wiki/Create-A-Network). Reference the **pubKeyHashes** from Step 2 when adding nodes to your new network.
 
 4. Network Filter Setup
     1. Copy the BTC Filter to the `/opt/marconid/bin directory` on every node.
