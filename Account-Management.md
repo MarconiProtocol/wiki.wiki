@@ -125,6 +125,6 @@ $ meth
 $ get_balance <ACCOUNT ADDRESS>
 ```
 
-It may take up to 24 hours before Marcos are deposited. If you haven't received any Marcos after 24 hours please reach out to an admin on - insert Telegram info.
+It may take up to 24 hours before Marcos are deposited. If you haven't received any Marcos after 24 hours please email us again at testnet@marconi.org.
 
  
