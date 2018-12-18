@@ -8,5 +8,5 @@ Note that Ubuntu 16.04 is the only supported platforms at the moment, but more p
 
 This can be downloaded by running:
 
-`$ wget https://download.marconi.org/deployment/components/mcli/0.1.703/mcli.tar.gz`
+`# wget https://download.marconi.org/deployment/components/mcli/0.1.703/mcli.tar.gz`
 
