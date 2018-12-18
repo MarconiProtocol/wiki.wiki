@@ -4,7 +4,7 @@ With Marconi it's simple to create a flat network across your nodes without requ
 
 ## Step 0 - Procure Machines
 
-To start you'll need a few nodes to connect. Each of these should be running Ubuntu 16.04 - Cent OS 7 support will be coming in the near future. If you don't have any local machines that you'd like to connect, you can always provision machines via your favorite cloud provider. The following have been tested with Marconi:
+To start you'll need a few nodes to connect. Each of these should be running Ubuntu 16.04; Cent OS 7 support will be coming in the near future. If you don't have any local machines that you'd like to connect, you can always provision machines via your favorite cloud provider. The following have been tested with Marconi:
 
 * [OVH](https://github.com/MarconiProtocol/wiki/wiki/Creating-Cloud-Instances#ovh)
 * [Vultr](https://github.com/MarconiProtocol/wiki/wiki/Creating-Cloud-Instances#vultr)
