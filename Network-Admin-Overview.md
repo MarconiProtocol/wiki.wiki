@@ -25,7 +25,7 @@ Network Admins can follow [detailed instructions](https://github.com/MarconiProt
 
 * [Securing Blockchain Networks](https://github.com/MarconiProtocol/wiki/wiki/Sample-Use-Cases#securing-blockchain-deployments)
 * [Connecting Branch Offices](https://github.com/MarconiProtocol/wiki/wiki/Sample-Use-Cases#connecting-branch-offices)
-* [Network Access Control](https://github.com/MarconiProtocol/wiki/wiki/Sample-Use-Cases#network-access-control)
+* [Connecting Hybrid Clouds](https://github.com/MarconiProtocol/wiki/wiki/Sample-Use-Cases#network-access-control)
 
 Additional use cases will be documented and added over the coming weeks including:
 
