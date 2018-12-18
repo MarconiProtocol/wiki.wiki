@@ -69,6 +69,6 @@ Suggest a use case by emailing testnet@marconi.org
 
 
 ## Upcoming Releases
+The next major release will be the Marconi Mainnet, which we anticipate in 2019. The mainnet will be a further refined version of the features introduced in the developer testnet including additional automation steps to simplify deployment, increased support for additional use cases such as Cross Cloud Migration and Load Balancers and the roll out global chain mining. After the Mainnet launch, we'll continue to integrate additional modules that we have outlined before and are under development, such as branch chains.
 
-The next major release will the Marconi Mainnet, which we anticipate in 2019. The main net will be a further refined version of the features introduced in the developer testnet including additional automation steps to simplify deployment, increase support for additional use cases such as Cross Cloud Migration and Load Balancers and the roll out of mining for our global chain
 
