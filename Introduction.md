@@ -47,11 +47,13 @@ The Marconi Daemon creates and manages mPipe connections between nodes. This inc
 ## Marcos (Marconi Tokens)
 The marco is the token that powers the Marconi Network. These tokens can be consumed as fuel for administering networks and running smart contracts. Mining nodes receive marcos when confirming blocks. In a future release when individual nodes can share their network bandwidth Marcos will be the primary token for facilitating the bandwidth exchange marketplace.
 
-Marco is the primary denomination
-XXX is small denomination of Marco and 
+Marco is the primary denomination.
+
+Gauss is small denomination of marco.
+
 1 Marco =  10^18 Gauss
 
-
+
 ## Testnet
 
 The Developer Testnet vX.X was released in December 2018.  The Developer Testnet Network includes a complete blockchain release with the Marconi Client (mcli), MarconiD, Middleware, and Go-Marconi. The test net provides developers the tools to solve numerous use cases and we are excited by what the community will use the technology for. To help with better how the tech can be used we have documented a few examples scenarios with steps by step deployment details including:
