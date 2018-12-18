@@ -58,9 +58,9 @@ Gauss is small denomination of marco.
 
 The Developer Testnet vX.X was released in December 2018.  The Developer Testnet Network includes a complete blockchain release with the Marconi Client (mcli), MarconiD, Middleware, and Go-Marconi. The test net provides developers the tools to solve numerous use cases and we are excited see how the community will use this technology. To help understand how the tech can be used, we have documented a few example scenarios with step by step deployment details including:
 
-* Securing Blockchain Networks
-* Connect Branch Locations
-* Connecting Hybrid Clouds
+* [Securing Blockchain Networks](https://github.com/MarconiProtocol/wiki/wiki/Sample-Use-Cases#securing-blockchain-deployments)
+* [Connecting Branch Offices](https://github.com/MarconiProtocol/wiki/wiki/Sample-Use-Cases#connecting-branch-offices)
+* [Connecting Hybrid Clouds](https://github.com/MarconiProtocol/wiki/wiki/Sample-Use-Cases#network-access-control)
 
 Additional use cases will be documented and added in an upcoming release including:
 
