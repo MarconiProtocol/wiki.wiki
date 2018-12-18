@@ -43,6 +43,9 @@ This is the Marconi fork of go-ethereum. go-marconi finds peers through the go-m
 **_Marconid_**
 The Marconi Daemon creates and manages mPipe connections between nodes. This includes interfacing with the operating system’s networking functionality, establishing peer connections, and handling packet authentication, encryption and decryption. Marconid also contains a processor that executes smart packet contracts.
 
+## Marconi Networks
+With all of the above mentioned components each node in a Marconi network can handle all of the routing necessary to connect to all of its peers without any additional hardware or software. The Smart Packet Contracts provide a platform for developers and network admins to configure and deploy rule sets across the network for how traffic should be routed and processed. This facilitates the the creation of simple, yet robust networks that can do things like [connecting multiple cloud providers](https://github.com/MarconiProtocol/wiki/wiki/Sample-Use-Cases#connecting-hybrid-clouds) and [securing blockchain deployments](https://github.com/MarconiProtocol/wiki/wiki/Sample-Use-Cases#securing-blockchain-deployments). These are just sample use cases and the Marconi Team looks forward to what the rest of the development community comes up with using the Marconi Platform. 
+
 
 ## Marcos (Marconi Tokens)
 The marco is the token that powers the Marconi Network. These tokens can be consumed as fuel for administering networks and running smart contracts. Mining nodes receive marcos when confirming blocks. In a future release when individual nodes can share their network bandwidth Marcos will be the primary token for facilitating the bandwidth exchange marketplace.
