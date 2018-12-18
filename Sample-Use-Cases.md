@@ -2,7 +2,7 @@
 
 ### The Problem
 
-If your organization is using cloud hosted services today, there's a good chance that you're using more than one provider. Sometimes this is because a single cloud provider may not offer all of the products or services that are needed so some mixing and matching is required. In other cases, the motivation is cost driven because not all providers have the same pricing. Other organizations may bring another cloud provider into the fold for redundancy so to reduce their dependence on a single provider. 
+If your organization is using cloud hosted services today, there's a good chance that you're using more than one provider. Sometimes this is because a single cloud provider may not offer all of the products or services that are needed so some mixing and matching is required. In other cases, the motivation is cost driven because not all providers have the same pricing. Other organizations may bring another cloud provider into the fold for redundancy to reduce their dependence on a single provider. 
 
 No matter the reason that necessitates a hybrid or multi-cloud setup, the networking challenges that are then introduced are almost always the same. Each cloud provider typically has it's own private range of IP addresses so now the services that were once housed within a single data center are dispersed across multiple providers, each with their own IP address range. Not only does this make communication across services much more difficult, but it also complicates network management services like firewalls and load balancing as these systems are usually designed for a much simpler topology where everything can be assumed to be housed in a single network. 
 
