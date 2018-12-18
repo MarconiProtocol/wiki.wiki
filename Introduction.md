@@ -10,7 +10,7 @@ three major components which we’ll summarize here but cover in greater detail 
 
 
 _**Marconi Pipe**_. Marconi Pipes provide a secure communication channel for transporting network
-traffic between peers. The pipes are established all the way down to layer 2 of the OSI model and provide encryption, routing, and processing capabilities. Marconi Pipe works with wired standards to allow the Marconi Protocol to be used as an overlay on existing internet infrastructure. There is also an extension called Marconi Link which is being design to work with wireless standards such as Bluetooth, Wi-Fi, and the U-NII radio band to power scalable mesh networks, both public and private.
+traffic between peers. The pipes are established all the way down to layer 2 of the OSI model and provide encryption, routing, and processing capabilities. Marconi Pipe works with wired standards to allow the Marconi Protocol to be used as an overlay on existing internet infrastructure. There is also an extension called Marconi Link which is being designed to work with wireless standards such as Bluetooth, Wi-Fi, and the U-NII radio band to power scalable mesh networks, both public and private.
 
 _**Smart Packet Contracts**_. Network packets can be routed and processed using smart contracts.
 This technology unlocks numerous use cases for smart decentralized networking applications such as anti-phishing and anti-malware protection, intrusion detection and prevention systems, and distributed virtual private networks.
@@ -56,13 +56,13 @@ Gauss is small denomination of marco.
 
 ## Testnet
 
-The Developer Testnet vX.X was released in December 2018.  The Developer Testnet Network includes a complete blockchain release with the Marconi Client (mcli), MarconiD, Middleware, and Go-Marconi. The test net provides developers the tools to solve numerous use cases and we are excited by what the community will use the technology for. To help with better how the tech can be used we have documented a few examples scenarios with steps by step deployment details including:
+The Developer Testnet vX.X was released in December 2018.  The Developer Testnet Network includes a complete blockchain release with the Marconi Client (mcli), MarconiD, Middleware, and Go-Marconi. The test net provides developers the tools to solve numerous use cases and we are excited see how the community will use this technology. To help understand how the tech can be used, we have documented a few example scenarios with step by step deployment details including:
 
 * Securing Blockchain Networks
 * Connect Branch Locations
-* Network Access Controls
+* Connecting Hybrid Clouds
 
-Additional use cases will be documented and added in a upcoming release including:
+Additional use cases will be documented and added in an upcoming release including:
 
 * Cross Cloud Migration
 * TCP and UDP Load Balancer
@@ -71,6 +71,6 @@ Suggest a use case by emailing testnet@marconi.org
 
 
 ## Upcoming Releases
-The next major release will be the Marconi Mainnet, which we anticipate in 2019. The mainnet will be a further refined version of the features introduced in the developer testnet including additional automation steps to simplify deployment, increased support for additional use cases such as Cross Cloud Migration and Load Balancers and the roll out global chain mining. After the Mainnet launch, we'll continue to integrate additional modules that we have outlined before and are under development, such as branch chains.
+The next major release will be the Marconi Mainnet, which we anticipate in 2019. The mainnet will be a further refined version of the features introduced in the developer testnet including additional automation steps to simplify deployment, increased support for additional use cases such as Cross Cloud Migration and Load Balancers and the roll out of global chain mining. After the Mainnet launch, we'll continue to integrate additional modules that we have outlined before and are under development, such as branch chains.
 
 
