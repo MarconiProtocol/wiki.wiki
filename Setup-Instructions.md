@@ -23,7 +23,7 @@ Downloaded the binaries and untar them. (The URL is also available on the [relea
 
 Run mcli in download mode to get all of the required components. You'll be presented with several end user licenses that you can agree or disagree with at the risk of the software not working properly.
 
-`$ ./mcli --mode=download`
+```$ export PATH=$PATH:/opt/marconid/bin && /mcli --mode=download```
 
 ## Step 2 - Create Account & Node ID
 
