@@ -56,7 +56,7 @@ The Marconi Protocol offers a simple, free and open source solution for connecti
     2. Make note of the **pubKeyHash** that is created for each node so you can add that to the network in the following steps.
 
 3. Network Setup
-    1. Follow the [Create a Network](https://github.com/MarconiProtocol/wiki/wiki/Create-A-Network) guide to create a network. Reference the **pubKeyHashes** from Step 2 when adding nodes to your new network.
+    1. Create a network using [this guide](https://github.com/MarconiProtocol/wiki/wiki/Create-A-Network). Reference the **pubKeyHashes** from Step 2 when adding nodes to your new network.
 
 
 # Securing Blockchain Deployments
