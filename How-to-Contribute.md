@@ -1,3 +1,3 @@
 The Core Team is currently working on our Mainnet launch. Following our Mainnet launch, we will be releasing additional functionality covered in the white paper, such as branch chains. In addition, the team is looking forward to releasing source code to the community once we are further in development.
 
-Please stay tuned for more details. In the meantime, feel free to sign up for our <mailing list> for the latest news on protocol development and news about how to contribute to the project.
+Please stay tuned for more details. In the meantime, feel free to sign up for our <mailing list> for the latest news on protocol development and news on how to contribute to the project.
