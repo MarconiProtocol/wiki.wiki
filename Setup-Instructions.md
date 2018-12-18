@@ -13,7 +13,7 @@ You can use the following steps to setup Marconi on a machine you'd like to conn
 
 Create the directories for the Marconi components
 
-```bash
+```console
 # sudo mkdir -p /opt/marconi && sudo chown $USER.$USER /opt/marconi
 ```
 
