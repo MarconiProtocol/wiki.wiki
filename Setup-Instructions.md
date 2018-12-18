@@ -19,7 +19,7 @@ $ sudo mkdir /opt/marconid && sudo chown $USER.$USER /opt/marconid && cd /opt/ma
 
 Downloaded the binaries and untar them. (The URL is also available on the [releases page](https://github.com/MarconiProtocol/wiki/wiki/Releases).)
 
-`$ wget https://marconi.download -O - | tar -xz`
+```$ wget https://marconi.download -O - | tar -xz```
 
 Run mcli in download mode to get all of the required components. You'll be presented with several end user licenses that you can agree or disagree with at the risk of the software not working properly.
 
