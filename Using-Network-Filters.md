@@ -55,7 +55,7 @@ $ exit
 # run_marconid
 ```
 
-If you run into any issues enabling or disabling the filters please see the [FAQ](https://github.com/MarconiProtocol/wiki/wiki/FAQ#protocol)
+If you run into any issues enabling or disabling the filters please see the [FAQ](https://github.com/MarconiProtocol/wiki/wiki/FAQ#network-filters)
 
 # Creating Network Filters
 
