@@ -49,12 +49,12 @@ Many people like using AWS because of the extensive suite of products & services
     2. Choose Instance Type: t2.mirco or larger
     3. Click "Review and Launch"
     3. Configure Security Group
-        1. Click "Create New Security Group"
+        1. Click "Edit security groups"
+        2. Select "Create a new security group"
         2. Name the group "marconi-testnet"
         3. Set the firewall rules to open the following ports:
             
             * TCP: 24802, 28902, 10004, 23200, 24000-31919, 22
-            
             * UDP: 24000-31919
             * See [security group screenshot](https://s3.us-east-2.amazonaws.com/marconi-files/github-assets/cloud-instance-setup/aws_firewall_rules.png)
     4. Click "Review and Launch" - You can leave everything else as default
