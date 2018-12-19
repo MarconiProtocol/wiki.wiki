@@ -25,9 +25,9 @@ Downloaded the binaries and untar them. (The URL is also available on the [relea
 # cd /opt/marconi && curl -L https://marconi.download | tar -xz
 ```
 
-Run mcli in download mode to get all of the required components. You'll be presented with several end user licenses that you can agree or disagree with at the risk of the software not working properly.
+Run mcli in download mode to get all of the required components. 
 
-```console
+```
 # export PATH=$PATH:/opt/marconi/bin && mcli --mode=download
 ```
 
