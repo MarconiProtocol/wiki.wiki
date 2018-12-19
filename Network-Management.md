@@ -11,7 +11,7 @@ Create a new set of keys to identify a node on the network and output the pubKey
 
 _Example:_
 ```
-$ ./mcli -console
+# mcli -console
 $ meth
 $ key generate_mpkey 0x62cB8831CD8ed1b96020FD39bf9adDEB9c012C07
 ```
@@ -25,7 +25,7 @@ Bring up a selector where you can choose which set of node keys to use for the c
 
 _Example:_
 ```
-$ ./mcli -console
+# mcli -console
 $ meth
 $ key use_mpkey 0x3c5358ebE9c7751fBaedDa74DB47199B3E0D0318
 Here are the list of keys belonging to the account:
@@ -48,7 +48,7 @@ Display all of the node keys associated with an account.
 
 _Example:_
 ```
-$ ./mcli -console
+# mcli -console
 $ meth
 $ meth $ key list_mpkey_hashes 0x3c5358ebE9c7751fBaedDa74DB47199B3E0D0318
 MPKeys:
@@ -64,7 +64,7 @@ Export all mpkeys associated with this account to accounts/GMrc_Account_key-<pub
 
 _Example:_
 ```
-$ ./mcli -console
+# mcli -console
 $ meth
 $ key export_mpkey 0x62cB8831CD8ed1b96020FD39bf9adDEB9c012C07
 ```
@@ -79,7 +79,7 @@ Create a network and output the network contract address. This action requires m
 
 _Example:_
 ```
-$ ./mcli -console
+# mcli -console
 $ mnet
 $ network create
 ```
@@ -92,7 +92,7 @@ Specify a network for use with future network commands like `peers add` and `pee
 
 _Example:_
 ```
-$ ./mcli -console
+# mcli -console
 $ mnet
 $ network use 0xa660fF4B0be3669B926a2FC160C114CE7a5C4664
 Using network contract:
@@ -107,7 +107,7 @@ Join the specified network.
 
 _Example:_
 ```
-$ ./mcli -console
+# mcli -console
 $ mnet
 $ network join 0xa660fF4B0be3669B926a2FC160C114CE7a5C4664
 Successfully updated networkContractAddress in config.yml 0xa660fF4B0be3669B926a2FC160C114CE7a5C4664
@@ -121,7 +121,7 @@ Add a node to the network. Note a peer relation must be added via <add_peer_rela
 
 _Example:_
 ```
-$ ./mcli -console
+# mcli -console
 $ mnet
 $ add_peer <0xNETWORK_CONTRACT_ADDRESS>  <PEER_PUB_KEY_HASH>
 ```
@@ -134,7 +134,7 @@ Create an mPipe between two nodes in the network.
 
 _Example:_
 ```
-$ ./mcli -console
+# mcli -console
 $ mnet
 $ add_peer_relation <0xNETWORK_CONTRACT_ADDRESS>  <PEER_PUB_KEY_HASH>
 ```
@@ -147,7 +147,7 @@ Output info for peers connected to the specified node
 
 _Example:_
 ```
-$ ./mcli -console
+# mcli -console
 $ mnet
 $ peers get_relations <PUB_KEY_HASH>
 ```
@@ -160,7 +160,7 @@ Display info for the specified node
 
 _Example:_
 ```
-$ ./mcli -console
+# mcli -console
 $ mnet
 $ peers get_peer_info <PUB_KEY_HASH>
 ```
@@ -173,7 +173,7 @@ Removes a peer from a network. Note the network needs to be specified first usin
 
 _Example:_
 ```
-$ ./mcli -console
+# mcli -console
 $ mnet
 $ network use 0x<NETWORK_CONTRACT_ADDRESS>
 $ peers remove <0xPEER_PUB_KEY_HASH>
@@ -187,7 +187,7 @@ Deletes a network. Note that the network needs to be specified first using the "
 
 _Example:_
 ```
-$ .mcli -console
+# mcli -console
 $ mnet 
 $ network delete 0xa660fF4B0be3669B926a2FC160C114CE7a5C4664
 ```
@@ -201,7 +201,7 @@ Display network info including which peers are in the network and the account ad
 
 _Example:_
 ```
-$ .mcli -console
+# mcli -console
 $ mnet 
 $ get_network_info 0xa660fF4B0be3669B926a2FC160C114CE7a5C4664
 Peer Info:
