@@ -13,13 +13,19 @@ Refer to this wiki for [Setup Instructions](https://github.com/MarconiProtocol/w
 Refer to this wiki on [using network filters](https://github.com/MarconiProtocol/wiki/wiki/Using-Network-Filters)
 
 ### Bitcoin Filter
-* [URL](https://marconi.download)
-* Download Command: `# wget https://marconi.download`
+* http://filters.marconi.download/btc_filter.so
+* Download Command: `# wget http://filters.marconi.download/btc_filter.so`
+* XXMB
+* SHA1 HASH: FILL ME IN
+
+### Ethereum Filter
+* http://filters.marconi.download/eth_filter.so
+* Download Command: `# wget http://filters.marconi.download/eth_ilter.so`
 * XXMB
 * SHA1 HASH: FILL ME IN
 
 ### ICMP Filter
-* [URL](https://marconi.download)
-* Download Command: `# wget https://marconi.download`
+* http://filters.marconi.download/icmp_filter.so
+* Download Command: `# wget http://filters.marconi.download/icmp_filter.so`
 * XXMB
 * SHA1 HASH: FILL ME IN
