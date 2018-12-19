@@ -31,6 +31,12 @@ Run mcli in download mode to get all of the required components.
 # export PATH=$PATH:/opt/marconi/bin && mcli --mode=download
 ```
 
+Configure the setuid bit. See [here](https://github.com/MarconiProtocol/wiki/wiki/FAQ#why-is-marconid-using-higher-privilege) for more information on why this is needed.
+```
+# sudo chown root.root bin/marconid_linux_amd64
+# sudo chmod 4755 bin/marconid_linux_amd64 
+```
+
 ## Step 2 - Create Account & Node ID
 
 Launch mcli and create your first account
