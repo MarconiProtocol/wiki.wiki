@@ -1,4 +1,4 @@
-Note that Ubuntu 16.04 is the only supported platforms at the moment, but more platforms (including Cent OS 7) will be coming in the near future.
+Note that Ubuntu 16.04 is the only supported platform at the moment, but more platforms (including Cent OS 7) will be coming in the near future.
 
 # Testnet Binaries
 
