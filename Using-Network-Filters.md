@@ -23,9 +23,39 @@ One of the most common ways that attackers discover potential targets on the int
 
 # Using Network Filters
 
-Just download the network filter and then place them in the `/opt/marconi/bin directory` on any node. 
+1. Create a filters directory
 
-Network Filters can be enabled and disabled by toggling the `packetFiltersEnabled` flag in `/opt/marconi/etc/marconid/config.yml`
+`# mkdir /opt/marconi/bin/filters`
+
+2. Download the network filter from the [releases page](https://github.com/MarconiProtocol/wiki/wiki/Releases#network-filters) to the filters directory
+
+```
+# cd /opt/marconi/bin/filters
+# wget http://filters.marconi.download/icmp_filter.so
+```
+
+3. Toggle the filters flag
+
+```
+vim /opt/marconi/etc/marconid/config.yml
+```
+
+Change the `packetFiltersEnabled` flag to true
+
+4. Restart mcli
+
+If mcli is running, then exit and restart it.
+
+```
+$ exit
+# mcli -console
+# process
+# run_meth
+# run_middleware
+# run_marconid
+```
+
+If you run into any issues enabling or disabling the filters please see the [FAQ](https://github.com/MarconiProtocol/wiki/wiki/FAQ#protocol)
 
 # Creating Network Filters
 
