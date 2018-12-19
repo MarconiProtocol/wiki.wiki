@@ -46,7 +46,7 @@ Coming Soon..
 * [Website](https://marconi.org/)
 * [White Paper](https://docsend.com/view/5zragmb)
 * [Blog](https://medium.com/marconiprotocol)
-* Mailing List
+* [Mailing List](https://marconi.org/?loadJoinModal=true)
 * [FAQ](https://github.com/MarconiProtocol/wiki/wiki/FAQ)
 * [Technical Support](https://github.com/MarconiProtocol/wiki/wiki/Technical-Support)
 
