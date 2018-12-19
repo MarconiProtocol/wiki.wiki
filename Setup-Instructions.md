@@ -46,7 +46,7 @@ Launch mcli and create your first account
 
 ```
 # mcli -console
-$ meth
+$ gmeth
 $ account create
 ```
 This will display your account address. Make a note of this as it will be needed for tasks like creating a network.
