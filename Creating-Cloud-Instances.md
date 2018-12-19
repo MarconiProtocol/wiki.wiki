@@ -114,7 +114,7 @@ Many people like using AWS because of the extensive suite of products & services
 
 ### How to create Kubernetes containers
 
-The following steps will use Google K8s to create three servers for testing. Adjust the steps as needed.m
+The following steps will use Google K8s to create three servers for testing. Adjust the steps as needed.
 
 1. Install Google SDK https://cloud.google.com/sdk/install
 2. Run `gcloud components install kubectl`
