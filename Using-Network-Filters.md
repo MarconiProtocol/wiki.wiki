@@ -59,4 +59,4 @@ If you run into any issues enabling or disabling the filters please see the [FAQ
 
 # Creating Network Filters
 
-Please contact testnet@marconi.org for SDK access and additional details info including sample code.
+Please contact testnet@marconi.org for SDK access and additional info including sample code.
