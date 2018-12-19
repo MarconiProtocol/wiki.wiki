@@ -121,7 +121,7 @@ Restart mcli
 ```
 # mcli -console
 $ process
-$ run_meth
+$ run_gmeth
 $ run_middleware
 $ run_marconid
 ```
