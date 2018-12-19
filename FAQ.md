@@ -87,6 +87,9 @@ Mining for Marcos (the Marconi token) will be available in 2019.  Details will b
 ### Why is MarconiD using higher privilege? 
 MarconiD makes use of setuid for higher privileges that is required for networking related tasks. This is similar to other networking applications, such as the ping command
 
+### What IP addresses do you use?
+Marconi nodes use the `10.27.16.XXX` range for IP addresses. Please update your network as needed if you use a similar IP range. 
+
 # Network Filters
 
 ### How can I create my own filters?
