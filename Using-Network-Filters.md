@@ -25,7 +25,7 @@ One of the most common ways that attackers discover potential targets on the int
 
 Just download the network filter and then place them in the `/opt/marconi/bin directory` on any node. 
 
-Network Filters can be enabled and disabled by toggling the `packetFiltersEnabled` flag in `/etc/marconi/marconid/config.yml`
+Network Filters can be enabled and disabled by toggling the `packetFiltersEnabled` flag in `/opt/marconi/etc/marconid/config.yml`
 
 # Creating Network Filters
 
