@@ -43,7 +43,7 @@ If you've received a confirmation from testnet@marconi.org that you have marcos 
 ```
 # mcli -console
 $ process
-$ run_meth
+$ run_gmeth
 $ root
 $ meth
 $ get_balance <ACCOUNT ADDRESS>
