@@ -98,6 +98,7 @@ It can take up to a minute or two for all of the mPipes to be established across
 
 Without any additional hardware the Marconi Protocol created a flat network where each node peers with other nodes regardless of geographic location, cloud provider or underlying hardware (dedicated/cloud/container). Each node has a private IP and can talk to other nodes as if they were sitting next to each other in a data center. Many networking features that are typically blocked by the firewall rules used to secure a node (e.g. ICMP/ping) can run unimpeded on a Marconi Network. See the ping example below:
 
+### Ping
 In a _separate SSH session_ connect to **Node A** and check for the internal Marconi IP
 
 `# ifconfig`
@@ -109,3 +110,32 @@ In a _separate SSH session_ connect to **Node B** and ping internal Marconi IP f
 `# ping <IP address>`
 
 You can repeat this process with **Node C**.
+
+### Performance Testing with iperf3
+If you want to go one step further, one tool that we use internally to evaluate network connections is iperf3. With this simple utility you can see performance metrics when sending both TCP and UDP traffic.
+
+In a _separate SSH session_ from where mcli is running on each node
+
+1. Install iperf on **Node A** and **Node B**
+    ```
+    # sudo apt-get update
+    # sudo apt install iperf3
+    ```
+
+2. On **Node A** set it as the iperf3 server
+
+    `# iperf3 -s`
+
+3. On **Node B** send traffic to **Node A** using iperf3
+
+    For testing TCP traffic run
+
+    `# iperf3 -c <NODE_A_MARCONI_IP>`
+
+    For testing UDP traffic run
+
+    `# iperf3 -c <NODE_A_MARCONI_IP> -u`
+
+    When testing UDP traffic it's sometimes helpful ti disable bandwidth limits
+
+    `# iperf3 -c <NODE_A_MARCONI_IP> -u -b 0`
