@@ -103,7 +103,7 @@ In a _separate SSH session_ connect to **Node A** and check for the internal Mar
 
 `# ifconfig`
 
-Look for the interface named "mb42" and note the IP address. Marconi nodes use the `10.27.16.XXX` range for IP addresses. If you see a `10.42.0.XXX` address please wait a little longer as this is just used for startup.
+Look for the interface named "mb42" and note the IP address. Marconi nodes use the `10.27.16.XXX` IP address range. If you see a `10.42.0.XXX` address please wait a little longer as this is just used for startup.
 
 In a _separate SSH session_ connect to **Node B** and ping internal Marconi IP for **Node A**
 
