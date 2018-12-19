@@ -13,7 +13,7 @@ As part of the preview several different network filters are available now to ru
 ### Bitcoin Traffic Filter
 Anyone who operates a network of blockchain nodes needs robust security to [ensure that their network isn't compromised](https://github.com/MarconiProtocol/wiki/wiki/Sample-Use-Cases#securing-blockchain-deployments). The Marconi Network Filters stop attacks by ensuring that only blockchain traffic is flowing across a a blockchain network. 
 
-[Download the Bitcoin Network Filter](https://marconi.org)
+[Download the Bitcoin Traffic Filter](https://github.com/MarconiProtocol/wiki/wiki/Releases#bitcoin-traffic-filter)
 
 ### TLS Filter
 Whenever you have a network with any sort of traffic flowing through it you want it to be secure from attacks like snooping, man in the middle attacks, etc. Luckily, there are protocols like SSL TLS that provide secure data encryption for network communication, but earlier versions of these protocols have been compromised and there are now multiple known attacks out in the wild. In 2016, for example, an [exploit called "DROWN" was discovered](https://www.openssl.org/news/secadv/20160301.txt) in SSLv2 which could be used to decrypt traffic where traffic between clients. OpenSSL's recommend solution was to disable SSLv2 in all their SSL/TLS servers. 
