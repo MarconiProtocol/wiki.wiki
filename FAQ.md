@@ -54,8 +54,8 @@ If you've waited 15 minutes and still don't see any marcos you can if geth has c
 
 Launch the geth console
 ```
-# cd /opt/marconi
-# meth/geth attach ./etc/meth/datadir/geth.ipc
+# export PATH=$PATH:/opt/marconi/bin
+# gmeth attach /opt/marconi/etc/meth/datadir/geth.ipc
 ```
 
 Run the following commands
