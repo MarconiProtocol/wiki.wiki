@@ -5,6 +5,7 @@ Note that Ubuntu 16.04 is the only supported platforms at the moment, but more p
 Refer to this wiki for [Setup Instructions](https://github.com/MarconiProtocol/wiki/wiki/Setup-Instructions)
 
 * [https://marconi.download](https://marconi.download)
+* Download Command: `# wget https://marconi.download`
 * 3.7MB
 * SHA1 Hash: FILL ME IN
 
@@ -12,5 +13,6 @@ Refer to this wiki for [Setup Instructions](https://github.com/MarconiProtocol/w
 Refer to this wiki on [using network filters](https://github.com/MarconiProtocol/wiki/wiki/Using-Network-Filters)
 ### Bitcoin Traffic Filter
 * [URL](https://marconi.download)
+* Download Command: `# wget https://marconi.download`
 * XXMB
 * SHA1 HASH: FILL ME IN
