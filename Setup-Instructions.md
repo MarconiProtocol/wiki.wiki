@@ -82,7 +82,7 @@ Re-launch mcli and start the Marconi components using the new account and node i
 ```
 # mcli -console
 $ process
-$ run_meth
+$ run_gmeth
 $ run_middleware
 $ run_marconid
 ```
