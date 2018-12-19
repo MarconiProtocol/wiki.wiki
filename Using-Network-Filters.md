@@ -50,7 +50,7 @@ If mcli is running, then exit and restart it.
 $ exit
 # mcli -console
 # process
-# run_meth
+# run_gmeth
 # run_middleware
 # run_marconid
 ```

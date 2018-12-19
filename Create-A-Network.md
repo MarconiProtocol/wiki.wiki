@@ -28,7 +28,7 @@ Make note of the pubKeyHash for each node since you'll be referencing that later
 On **Node A** get the account address
 ```
 # mcli -console
-$ meth
+$ gmeth
 $ account list
 ```
 
@@ -38,7 +38,7 @@ Unlock that account and then create a network. _The account will automatically r
 
 ```
 $ account unlock <0x_ACCOUNT_ADDRESS>
-$ root
+$ home
 $ mnet
 $ network create
 ```
@@ -87,7 +87,7 @@ On **Node A**, **Node B** and **Node C** and relaunch all of the components
 $ exit
 # mcli -console
 $ process
-$ run_meth
+$ run_gmeth
 $ run_middleware
 $ run_marconid
 ```

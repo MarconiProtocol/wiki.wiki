@@ -12,7 +12,7 @@ Create a new set of keys to identify a node on the network and output the pubKey
 _Example:_
 ```
 # mcli -console
-$ meth
+$ gmeth
 $ key generate_mpkey 0x62cB8831CD8ed1b96020FD39bf9adDEB9c012C07
 ```
 
@@ -26,7 +26,7 @@ Bring up a selector where you can choose which set of node keys to use for the c
 _Example:_
 ```
 # mcli -console
-$ meth
+$ gmeth
 $ key use_mpkey 0x3c5358ebE9c7751fBaedDa74DB47199B3E0D0318
 Here are the list of keys belonging to the account:
 MPKeys:
@@ -49,8 +49,8 @@ Display all of the node keys associated with an account.
 _Example:_
 ```
 # mcli -console
-$ meth
-$ meth $ key list_mpkey_hashes 0x3c5358ebE9c7751fBaedDa74DB47199B3E0D0318
+$ gmeth
+$ gmeth $ key list_mpkey_hashes 0x3c5358ebE9c7751fBaedDa74DB47199B3E0D0318
 MPKeys:
 mpkey0         24c734a2918896697eb3b619ffb1ef18b0c5b5e0
 mpkey1         1a77dbc3804c97ed29271856d7e73554fa1835bf
@@ -65,7 +65,7 @@ Export all mpkeys associated with this account to accounts/GMrc_Account_key-<pub
 _Example:_
 ```
 # mcli -console
-$ meth
+$ gmeth
 $ key export_mpkey 0x62cB8831CD8ed1b96020FD39bf9adDEB9c012C07
 ```
 
