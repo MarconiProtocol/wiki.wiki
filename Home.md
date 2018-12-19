@@ -40,7 +40,7 @@ Here are several primers to get you going:
 * [How to Contribute](https://github.com/MarconiProtocol/wiki/wiki/How-to-Contribute)
 
 # Mining
-Coming Soon..
+Coming Soon.
 
 # Resources
 * [Website](https://marconi.org/)
