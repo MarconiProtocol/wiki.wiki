@@ -165,7 +165,6 @@ The following steps will use Google K8s to create three servers for testing. Adj
 
 
 # VULTR
-Many people like using AWS because of the extensive suite of products & services that are offered or because they are already setup with AWS. Marconi also works great with AWS, but only with internal Amazon IP addresses. Marconi support for external facing public IPs will be coming shortly.
 
 ### How to create an VULTR instance
 1. Create and fund an account on https://www.vultr.com. Make sure to verify your email address using the confirmation email they send.
