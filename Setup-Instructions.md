@@ -11,7 +11,9 @@ You can use the following steps to setup Marconi on a machine you'd like to conn
 
 ## Step 1 - Install Software
 
-Create the directories for the Marconi components
+Create the directories for the Marconi components. 
+
+_If you use the "root" user to run the following command you'll need to use `sudo` to run `mcli` in subsequent steps._
 
 ```console
 # sudo mkdir -p /opt/marconi && sudo chown $USER.$USER /opt/marconi
