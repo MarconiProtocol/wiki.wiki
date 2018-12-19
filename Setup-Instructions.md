@@ -28,7 +28,8 @@ Downloaded the binaries and untar them. (The URL is also available on the [relea
 Run mcli in download mode to get all of the required components. 
 
 ```
-# export PATH=$PATH:/opt/marconi/bin && mcli --mode=download
+# export PATH=$PATH:/opt/marconi/bin
+# mcli --mode=download
 ```
 
 Configure the setuid bit. See [here](https://github.com/MarconiProtocol/wiki/wiki/FAQ#why-is-marconid-using-higher-privilege) for more information on why this is needed.
