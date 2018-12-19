@@ -93,7 +93,7 @@ MarconiD makes use of setuid for higher privileges that is required for networki
 Please request access by emailing testnet @marconi.org
 
 ### I can't enable/disable the network filters
-In some cases the network state may need some additional cleanup when restarting mcli. If you have toggled the `packetFiltersEnabled` flag in `/opt/marconi/etc/marconid/config.yml` then run the following on each node before restarting `mcli`.
+In some cases the network state may need some additional cleanup when restarting `mcli`. If you have toggled the `packetFiltersEnabled` flag in `/opt/marconi/etc/marconid/config.yml` then run the following on each node before restarting `mcli`.
 
 Quit `mcli`
 ```
