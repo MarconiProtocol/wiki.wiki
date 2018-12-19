@@ -20,7 +20,7 @@ Refer to this wiki on [using network filters](https://github.com/MarconiProtocol
 
 ### Ethereum Filter
 * http://filters.marconi.download/eth_filter.so
-* Download Command: `# wget http://filters.marconi.download/eth_ilter.so`
+* Download Command: `# wget http://filters.marconi.download/eth_filter.so`
 * XXMB
 * SHA1 HASH: FILL ME IN
 
