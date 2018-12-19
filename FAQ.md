@@ -49,7 +49,7 @@ $ meth
 $ get_balance <ACCOUNT ADDRESS>
 ```
 
-If you still don't have any marcos please wait a few minutes and try again. It can sometimes take 10-15 minutes after initiating "run_meth" before you connect to Marconi peers and start syncing blocks.
+If you still don't have any marcos please wait a few minutes and try again. It can sometimes take 10-15 minutes after initiating "run_gmeth" before you connect to Marconi peers and start syncing blocks.
 If you've waited 15 minutes and still don't see any marcos you can if geth has connected to any marconi peers and is properly syncing blocks
 
 Launch the geth console
@@ -64,7 +64,7 @@ Run the following commands
 # admin.peers
 ```
 
-If eth.blockNumber is zero or admin.peers is empty then no blocks have synced. Sometimes it can take 10-15 minutes after initiating the "run_meth" command in mcli before your node connects to peers and syncs blocks.
+If eth.blockNumber is zero or admin.peers is empty then no blocks have synced. Sometimes it can take 10-15 minutes after initiating the "run_gmeth" command in mcli before your node connects to peers and syncs blocks.
 
 
 # Platform
