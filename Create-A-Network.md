@@ -27,7 +27,7 @@ Make note of the pubKeyHash for each node since you'll be referencing that later
 
 On **Node A** get the account address
 ```
-# ./mcli -console
+# mcli -console
 $ meth
 $ account list
 ```
@@ -76,7 +76,7 @@ $ peers add_relation <Px_PUBKEYHASH_FOR_NODE_C> <Px_PUBKEYHASH_FOR_NODE_A>
 On **Node A**, **Node B** and **Node C** join the new network using the network address from Step 2 
 
 ```
-# ./mcli -console
+# mcli -console
 $ mnet
 $ network join <0x_NETWORK_ADDRESS>
 ```
@@ -85,7 +85,7 @@ On **Node A**, **Node B** and **Node C** and relaunch all of the components
 
 ```
 $ exit
-# ./mcli -console
+# mcli -console
 $ process
 $ run_meth
 $ run_middleware
