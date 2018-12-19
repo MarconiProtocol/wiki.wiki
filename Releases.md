@@ -11,7 +11,14 @@ Refer to this wiki for [Setup Instructions](https://github.com/MarconiProtocol/w
 
 # Network Filters
 Refer to this wiki on [using network filters](https://github.com/MarconiProtocol/wiki/wiki/Using-Network-Filters)
-### Bitcoin Traffic Filter
+
+### Bitcoin Filter
+* [URL](https://marconi.download)
+* Download Command: `# wget https://marconi.download`
+* XXMB
+* SHA1 HASH: FILL ME IN
+
+### ICMP Filter
 * [URL](https://marconi.download)
 * Download Command: `# wget https://marconi.download`
 * XXMB
