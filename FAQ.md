@@ -78,9 +78,6 @@ Additional platforms will be supported in 2019.
 
 # Protocol
 
-### How can I create my own filters?
-Please request access by emailing testnet @marconi.org
-
 ### When will side chains become available
 Side chains will be available in 2019.
 
@@ -89,3 +86,40 @@ Mining for Marcos (the Marconi token) will be available in 2019.  Details will b
 
 ### Why is MarconiD using higher privilege? 
 MarconiD makes use of setuid for higher privileges that is required for networking related tasks. This is similar to other networking applications, such as the ping command
+
+# Network Filters
+
+### How can I create my own filters?
+Please request access by emailing testnet @marconi.org
+
+### I can't enable/disable the network filters
+In some cases the network state may need some additional cleanup when restarting mcli. If you have toggled the `packetFiltersEnabled` flag in `/opt/marconi/etc/marconid/config.yml` then run the following on each node before restarting `mcli`.
+
+Quit `mcli`
+```
+$ exit
+```
+
+Install bridge-utils
+
+```
+# sudo apt update
+# sudo apt install bridge-utils
+```
+
+Manually clean up the Marconi bridge
+
+```
+# sudo ifconfig mb42 down
+# sudo brctl delbr mb42
+```
+
+Restart mcli
+```
+# mcli -console
+$ process
+$ run_meth
+$ run_middleware
+$ run_marconid
+```
+The Network Filters should now be enabled/disabled based on the what's deployed in the "filters" directory and the flag in `/opt/marconi/etc/marconid/config.yml`.
