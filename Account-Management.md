@@ -13,7 +13,7 @@ Create an account that you can use to hold marcos and manage networks. _Do not f
 
 Example
 ```
-$ ./mcli -console
+# mcli -console
 $ meth
 meth $ account create
 Please enter a password for this account:
@@ -32,7 +32,7 @@ Unlock an account so that it can be used for various actions such as creating a 
 
 Example
 ```
-$ ./mcli -console
+# mcli -console
 $ meth
 $ account unlock 0x3c5358ebE9c7751fBaedDa74DB47199B3E0D0318
 Please enter your account password: 
@@ -48,7 +48,7 @@ List all of the accounts that are on the current machine
 
 Example
 ```
-$ ./mcli -console
+# mcli -console
 $ meth
 $ account list
 Accounts:
@@ -61,7 +61,7 @@ Accounts:
 
 Example
 ```
-$ ./mcli -console
+# mcli -console
 $ meth
 $ get_balance 0x62cB8831CD8ed1b96020FD39bf9adDEB9c012C07
 ```
@@ -72,7 +72,7 @@ $ get_balance 0x62cB8831CD8ed1b96020FD39bf9adDEB9c012C07
 
 Example
 ```
-$ ./mcli -console
+# mcli -console
 $ meth
 $ send_transaction 0x62cB8831CD8ed1b96020FD39bf9adDEB9c012C07 0x4e5e2dee662f1be960afe1c1162db4a36c14fe39 100 2100 41
 ```
@@ -86,7 +86,7 @@ For the Testnet you can [request Marcos](https://github.com/MarconiProtocol/wiki
 Example
 
 ```
-$ ./mcli -console
+# mcli -console
 $ meth
 $ get_transaction_receipt 0x4e5e2dee662f1be960afe1c1162db4a36c14fe39e
 ```
@@ -97,7 +97,7 @@ $ get_transaction_receipt 0x4e5e2dee662f1be960afe1c1162db4a36c14fe39e
 
 Example
 ```
-$ ./mcli -console
+# mcli -console
 $ meth
 meth $ key export_mpkey 0x51Cf1a31fD3A81412F16562067Cf6FB64DfB3B90
 Please enter your account password:
@@ -112,7 +112,7 @@ Certain network actions such as creating a new network will require Marcos. Deve
 If you don't know your account address, run the following
 
 ```
-$ ./mcli -console
+# mcli -console
 $ meth
 $ account list
 ```
@@ -120,7 +120,7 @@ $ account list
 To verify the balance in your account, run the following
 
 ```
-$ ./mcli -console
+# mcli -console
 $ meth
 $ get_balance <ACCOUNT ADDRESS>
 ```
