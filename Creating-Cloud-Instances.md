@@ -95,7 +95,7 @@ Many people like using AWS because of the extensive suite of products & services
 
 ### How to create an Azure instance
 
-1. Navigate to the Microsoft Azure Portal
+1. Navigate to the [Microsoft Azure Portal](https://portal.azure.com/)
 2. Go to the "Virtual Machines" page
 3. Click on the "Add" button
 4. Choose Image: "Ubuntu Server 16.04 LTS"
