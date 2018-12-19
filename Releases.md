@@ -1,12 +1,16 @@
 Note that Ubuntu 16.04 is the only supported platforms at the moment, but more platforms (including Cent OS 7) will be coming in the near future.
 
-## marconid v0.1
-**Linux**
+# Testnet Binaries
+
+Refer to this wiki for [Setup Instructions](https://github.com/MarconiProtocol/wiki/wiki/Setup-Instructions)
+
 * [https://marconi.download](https://marconi.download)
 * 3.7MB
 * SHA1 Hash: FILL ME IN
 
-This can be downloaded by running:
-
-`# wget https://download.marconi.org/deployment/components/mcli/0.1.703/mcli.tar.gz`
-
+# Network Filters
+Refer to this wiki on [using network filters](https://github.com/MarconiProtocol/wiki/wiki/Using-Network-Filters)
+### Bitcoin Traffic Filter
+* [URL](https://marconi.download)
+* XXMB
+* SHA1 HASH: FILL ME IN
