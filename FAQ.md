@@ -25,7 +25,7 @@ Unfortunately we do not store any passwords so there’s no way to reset your pa
 ### How can I find my account address?
 Run the following:
 ```
-$ ./mcli -console
+# mcli -console
 $ meth
 $ account list
 ```
@@ -41,7 +41,7 @@ See instructions for funding your account here.
 ### I was told I should have Marcos but don't see them
 If you've received a confirmation from testnet@marconi.org that you have marcos check your balance using mcli
 ```
-$ ./mcli -console
+# mcli -console
 $ process
 $ run_meth
 $ root
@@ -54,14 +54,14 @@ If you've waited 15 minutes and still don't see any marcos you can if geth has c
 
 Launch the geth console
 ```
-$ cd /opt/marconid
-$ meth/geth attach ./etc/meth/datadir/geth.ipc
+# cd /opt/marconi
+# meth/geth attach ./etc/meth/datadir/geth.ipc
 ```
 
 Run the following commands
 ```
-$ eth.blockNumber
-$ admin.peers
+# eth.blockNumber
+# admin.peers
 ```
 
 If eth.blockNumber is zero or admin.peers is empty then no blocks have synced. Sometimes it can take 10-15 minutes after initiating the "run_meth" command in mcli before your node connects to peers and syncs blocks.
