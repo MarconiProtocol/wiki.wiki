@@ -13,7 +13,8 @@ You can use the following steps to setup Marconi on a machine you'd like to conn
 
 Create the directories for the Marconi components. 
 
-_If you use the "root" user to run the following command you'll need to use `sudo` to run `mcli` in subsequent steps._
+_We recommend using a non-root user for the following steps. However, if you choose to use the "root" user you'll need to make sure you're always using "root" (or `sudo` with a non-"root" user) for the entire setup process AND every time you run `mcli`._
+
 
 ```console
 # sudo mkdir -p /opt/marconi && sudo chown $USER.$USER /opt/marconi
