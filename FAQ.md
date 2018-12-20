@@ -84,6 +84,8 @@ Side chains will be available in 2019.
 ### How can I start mining tokens?
 Mining for Marcos (the Marconi token) will be available in 2019.  Details will be posted on Github but sign up for our email to stay updated.
 
+Mining is currently disabled in the Testnet binaries.
+
 ### Why is MarconiD using higher privilege? 
 MarconiD makes use of setuid for higher privileges that is required for networking related tasks. This is similar to other networking applications, such as the ping command
 
