@@ -25,7 +25,9 @@ One of the most common ways that attackers discover potential targets on the int
 
 1. Create a filters directory
 
-`# mkdir /opt/marconi/bin/filters`
+```
+# mkdir /opt/marconi/bin/filters
+```
 
 2. Download the network filter from the [releases page](https://github.com/MarconiProtocol/wiki/wiki/Releases#network-filters) to the filters directory
 
