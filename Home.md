@@ -1,4 +1,4 @@
-[Mailing List](https://marconi.org/?loadJoinModal=true)Welcome to the Marconi Protocol Wiki! Here you will find installation guides, general project information and (in the future) information on how to contribute to the project.
+Welcome to the Marconi Protocol Wiki! Here you will find installation guides, general project information and (in the future) information on how to contribute to the project.
 
 Here are several primers to get you going:
 * [Architecture Intro](https://github.com/MarconiProtocol/wiki/wiki/Architecture-Overview)
