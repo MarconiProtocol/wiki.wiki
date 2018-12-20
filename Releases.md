@@ -5,7 +5,7 @@ Note that Ubuntu 16.04 is the only supported platform at the moment, but more pl
 Refer to this wiki for [Setup Instructions](https://github.com/MarconiProtocol/wiki/wiki/Setup-Instructions)
 
 * [https://marconi.download](https://marconi.download)
-* Download Command: `# curl -L https://marconi.download > marconi-testnet.tar`
+* Download Command: `# curl -L https://marconi.download > marconi-testnet.tar.gz`
 * 2.8MB
 * SHA1: d3b33611352ee9068b87ae251840b4a0fe9dcd0d
 * MD5: 8c69b5ef721a014b3a16cc3400e1bfc5
