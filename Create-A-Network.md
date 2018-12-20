@@ -81,7 +81,7 @@ $ mnet
 $ network join <0x_NETWORK_ADDRESS>
 ```
 
-On **Node A**, **Node B** and **Node C** and relaunch all of the components
+On **Node A**, **Node B** and **Node C** exit and relaunch all of the components
 
 ```
 $ exit
