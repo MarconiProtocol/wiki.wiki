@@ -36,7 +36,7 @@ Example
 $ gmeth
 $ account unlock 0x3c5358ebE9c7751fBaedDa74DB47199B3E0D0318
 Please enter your account password: 
-****
+************
 Account unlocked: true
 ```
 
