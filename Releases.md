@@ -7,8 +7,8 @@ Refer to this wiki for [Setup Instructions](https://github.com/MarconiProtocol/w
 * [https://marconi.download](https://marconi.download)
 * Download Command: `# curl -L https://marconi.download > marconi-testnet.tar`
 * 2.8MB
-* SHA1 Hash: d3b33611352ee9068b87ae251840b4a0fe9dcd0d
-* MD5 Hash: 8c69b5ef721a014b3a16cc3400e1bfc5
+* SHA1: d3b33611352ee9068b87ae251840b4a0fe9dcd0d
+* MD5: 8c69b5ef721a014b3a16cc3400e1bfc5
 
 # Network Filters
 Refer to this wiki on [using network filters](https://github.com/MarconiProtocol/wiki/wiki/Using-Network-Filters)
@@ -17,8 +17,8 @@ Refer to this wiki on [using network filters](https://github.com/MarconiProtocol
 * http://filters.marconi.download/btc_filter.so
 * Download Command: `# wget http://filters.marconi.download/btc_filter.so`
 * 6.4MB
-* SHA1 Hash: 7f2cc5f1a633de3f9048d3d38a33edec8d7dd4ad
-* MD5 Hash: b681c235726d6e1b090b681b3149711d
+* SHA1: 7f2cc5f1a633de3f9048d3d38a33edec8d7dd4ad
+* MD5: b681c235726d6e1b090b681b3149711d
 
 ### Ethereum Filter
 * http://filters.marconi.download/eth_filter.so
