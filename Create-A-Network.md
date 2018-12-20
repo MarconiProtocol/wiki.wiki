@@ -136,6 +136,6 @@ In a _separate SSH session_ from where mcli is running on each node
 
     `# iperf3 -c <NODE_A_MARCONI_IP> -u`
 
-    When testing UDP traffic it's sometimes helpful ti disable bandwidth limits
+    When testing UDP traffic it's sometimes helpful to disable bandwidth limits
 
     `# iperf3 -c <NODE_A_MARCONI_IP> -u -b 0`
