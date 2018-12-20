@@ -14,6 +14,7 @@ As part of the preview several different network filters are available now to ru
 Anyone who operates a network of blockchain nodes needs robust security to [ensure that their network isn't compromised](https://github.com/MarconiProtocol/wiki/wiki/Sample-Use-Cases#securing-blockchain-deployments). The Marconi Network Filters stop attacks by ensuring that only blockchain traffic is flowing across a blockchain network. 
 
 [Download the Bitcoin Network Filter](https://github.com/MarconiProtocol/wiki/wiki/Releases#bitcoin-filter)
+[Download the Ethereum Network Filter](https://github.com/MarconiProtocol/wiki/wiki/Releases#ethereum-filter)
 
 ### ICMP Filter
 One of the most common ways that attackers discover potential targets on the internet is to ping IP address after IP address until they get a response. When a machine responds that paints them as a target since if they're responding to ping then other ports may be open as well. The Marconi Network Filter can block all ICMP (ping) requests so that a node is hidden.
