@@ -33,6 +33,10 @@ $ account list
 ### I can’t access my account or my account is not responsive.
 If you idle for more than 5 minutes, you will automatically be logged out of your account and will need to log back in.
 
+### What should I set for the gas price & gas limit when sending a transaction?
+Go to the [Testnet Block Explorer](https://explorer.testnet.marconi.org/home) to view the gas price & limit for the latest block and calculate your settings accordingly.
+
+
 
 # Getting Marcos
 ### How do I get Marcos?
@@ -91,6 +95,9 @@ MarconiD makes use of setuid for higher privileges that is required for networki
 
 ### What IP addresses do you use?
 Marconi nodes use the `10.27.16.XXX` range for IP addresses. Please update your network as needed if you use a similar IP range. 
+
+### What is the bandwidth for a Marconi Pipe (mPipe)?
+mPipe performance should be sufficient for most applications, but is currently maxing out at approximately 40 Mbps on bi-directional communication. This will be improved in a future update.
 
 # Network Filters
 
