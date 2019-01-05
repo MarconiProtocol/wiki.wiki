@@ -82,8 +82,8 @@ Additional platforms will be supported in 2019.
 
 # Protocol
 
-### When will side chains become available
-Side chains will be available in 2019.
+### When will branch chains become available?
+Branch chains will be available in 2019.
 
 ### How can I start mining tokens?
 Mining for Marcos (the Marconi token) will be available in 2019.  Details will be posted on Github but sign up for our email to stay updated.
