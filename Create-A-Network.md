@@ -34,7 +34,7 @@ $ account list
 
 This will display a list of all the available accounts.
 
-Unlock that account and then create a network. _The account will automatically re-lock after five minutes._
+Unlock that account and then create a network. _The account will automatically re-lock after thirty minutes._
 
 ```
 $ account unlock <0x_ACCOUNT_ADDRESS>
