@@ -44,6 +44,7 @@ Coming Soon...
 
 # Resources
 * [Website](https://marconi.org/)
+* [Block Explorer](https://explorer.testnet.marconi.org/)
 * [White Paper](https://docsend.com/view/5zragmb)
 * [Blog](https://medium.com/marconiprotocol)
 * [Mailing List](https://marconi.org/?loadJoinModal=true)
