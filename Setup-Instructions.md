@@ -68,19 +68,12 @@ $ key use_mpkey <0x_ACCOUNT_ADDRESS>
 ```
 Type `mpkey0` to select the first **pubKeyHash**.
 
-
-Exit mcli
-
-```
-$ exit
-```
-
 ## Step 3 - Run Components With New Account
 
-Re-launch mcli and start the Marconi components using the new account and node identifier. Note that `run_middleware` can take up to 15 seconds to run.
+Start the Marconi components using the new account and node identifier. Note that `run_middleware` can take up to 15 seconds to run.
 
 ```
-# mcli -console
+$ home
 $ process
 $ run_gmeth
 $ run_middleware
