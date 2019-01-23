@@ -13,8 +13,6 @@ Kubernetes was developed to abstract away some of the challenges of working with
 ### Connecting with the Marconi Protocol
 The Marconi Protocol offers a much simpler software based solution for bridging cloud providers into a flat network where each node can securely peer with every other node in the network, regardless of geographic location, cloud provider, or even whether it's a shared/dedicated/container instance. It's now possible possible to create and manage an overlay network that is completely agnostic of the underlying network architecture. Additionally, each Marconi Network has a built in DHCP server which creates a private IP address for each node in the network to peer as if they are sitting right next to each other in the same data center. Marconi's support for mesh networking enables peer to peer connections to minimize latency and all communication is secured end to end which eliminates the need for a separate VPN. 
 
-
-
 ### Steps for Bridging Cloud Providers
 Only OpenStack cloud providers are supported for this use case right now. If you're using AWS additional documentation will be released shortly for bridging AWS and other cloud providers.
 
@@ -30,7 +28,6 @@ Only OpenStack cloud providers are supported for this use case right now. If you
 
 3. Network Setup
     1. Create a network using [this guide](https://github.com/MarconiProtocol/wiki/wiki/Create-A-Network).  Reference the **pubKeyHashes** from Step 2 when adding nodes to your new network.
-
 
 
 # Connecting Branch Offices
@@ -95,3 +92,46 @@ The Marconi Protocol establishes secure connections between all nodes in a netwo
 4. Network Filter Setup
     1. Copy the BTC Filter to the `/opt/marconid/bin directory` on every node.
     2. Enable the network filter by toggling the `packetFiltersEnabled` flag in `/etc/marconi/marconid/config.yml` on each node
+
+# Load Balancing
+
+### The Problem
+As businesses scale today it’s not uncommon for high traffic websites to serve hundreds of thousands, or sometimes millions, of simultaneous requests. To meet this demand organizations spin up new servers to provide bandwidth, redundancy and fault tolerance, but which server should respond when a client makes a request? 
+
+The industry standard solution to this challenge is to use load balancers that can listen for client requests and then route them to a pool of servers  where the request can be served quickly and reliably. Unfortunately, the industry standard solution has also been to use hardware load balancers which are expensive and inflexible. If more servers are needed or if an environment changes (a common scenario in today’s fast paced environments) then new hardware usually needs to be purchased.
+
+### How is this solved today?
+Savvy companies today have started shifting to software based load balancers which can address the challenges of elasticity, automation and cost. These new load balancers can be deployed on commodity hardware to reduce costs and built in automation can scale up the number of load balancers as needed. Unfortunately, many of these load balancers still require expensive annual licenses in order to unlock the futures enterprises truly need. Some software based load balancers offered by cloud providers do have lower license / usage fees, but that typically comes at the cost of vendor lock in where you’re required to use their instances for your servers. Many of today's applications that have high demands (e.g. voice & video chat, real time game streaming) also utilize UDP as the communication protocol and some of the top software based load balancers today don't yet support UDP.
+
+### Load Balancing with Marconi
+With the Marconi Protocol organizations can gain many of the benefits of software based load balancers without the expensive per instance licenses or vendor lockin. Marconi’s open source platform can be deployed on any number of systems as needed without any additional costs and the robust development platform means these load balancers can be easily updated with new configuration or functionality as needed. More importantly, a Marconi based load balancer, leverages the built in connectivity & security features so that the upstream servers for the load balancer can live in a multiple data centers or cloud providers without any additional connectivity headaches. Due to the low level at which Marconi is implemented, almost any protocol (including UDP) is supported.
+
+### How to setup a Load Balancer
+
+1. Firewall Setup
+    1. Ensure that the following ports are open on each machine
+        * TCP: 24802, 28902, 10004, 23200, 24000-31919, 22
+        * UDP: 24000-31919
+
+2. Node Setup
+    1. Follow the [setup instructions](https://github.com/MarconiProtocol/wiki/wiki/Setup-Instructions) to install Marconi on each node.
+    2. Make note of the **pubKeyHash** that is created for each node so you can add that to the network in the following steps.
+
+3. Network Setup
+    1. Create a network using [this guide](https://github.com/MarconiProtocol/wiki/wiki/Create-A-Network). Reference the **pubKeyHashes** from Step 2 when adding nodes to your new network.
+
+4. Load Balancer Setup
+
+    The remaining commands assume:
+    * load balancer is listening on port 27017
+    * upstream servers are listening on port 1234
+    * upstream servers have IP addresses 10.27.16.11 and 10.27.16.12
+
+    Run the following commands on the load balancer. 
+    ```
+    # iptables -A PREROUTING -t nat -p tcp --dport 27017 -j DNAT --to-destination 10.27.16.11:1234 -m statistic --mode nth --every 2 --packet 0
+    # iptables -A PREROUTING -t nat -p tcp --dport 27017 -j DNAT --to-destination 10.27.16.12:1234
+
+    # sysctl -w net.ipv4.ip_forward=1
+    # iptables -t nat -A POSTROUTING -j MASQUERADE
+    ```
