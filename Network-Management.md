@@ -14,14 +14,14 @@ _Example:_
 ```
 # mcli -console
 $ $ net
-$ network create
+$ create
 ```
 
 To create a network AND use it with the current machine pass the `use` parameter at the end of the command.
 
 _Example:_
 ```
-$ network create use
+$ create use
 ```
 
 ## Use A Network
