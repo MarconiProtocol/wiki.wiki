@@ -54,7 +54,7 @@ $ get_balance <ACCOUNT ADDRESS>
 ```
 
 If you still don't have any marcos please wait a few minutes and try again. It can sometimes take 10-15 minutes after initiating "run_gmeth" before you connect to Marconi peers and start syncing blocks.
-If you've waited 15 minutes and still don't see any marcos you can if geth has connected to any marconi peers and is properly syncing blocks
+If you've waited 15 minutes and still don't have any marcos, you can see if geth has connected to any marconi peers and is properly syncing blocks.
 
 In _a different console window_ from where mcli and gmeth are running launch the geth console
 ```
