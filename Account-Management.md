@@ -5,6 +5,10 @@ If you lose the password used to secure your account, you will not be able to ac
 ## Prerequisites
 Download the [latest release](https://github.com/MarconiProtocol/wiki/wiki/Releases) and [configure Marconi](https://github.com/MarconiProtocol/wiki/wiki/Setup-Instructions)
 
+All of the following commands are accessible from `credential` mode. [Learn more about command line modes](https://github.com/MarconiProtocol/wiki/wiki/Command-Line-Modes)
+
+# Account Commands
+
 ## Creating a new account
 
 `Usage: account create`
@@ -14,7 +18,7 @@ Create an account that you can use to hold marcos and manage networks. _Do not f
 Example
 ```
 # mcli -console
-$ gmeth
+$ $ credential
 $ account create
 Please enter a password for this account:
 ************
@@ -23,24 +27,23 @@ Please confirm the password:
 0x51Cf1a31fD3A81412F16562067Cf6FB64DfB3B90
 ```
 
-# Other Helpful Commands
-## Unlocking a new account
+## Unlock Account
 
-`Usage: account unlock <ACCOUNT ADDRESS>`
+`Usage: account unlock <0x_ACCOUNT_ADDRESS>`
 
 Unlock an account so that it can be used for various actions such as creating a network.
 
 Example
 ```
 # mcli -console
-$ gmeth
+$ $ credential
 $ account unlock 0x3c5358ebE9c7751fBaedDa74DB47199B3E0D0318
 Please enter your account password: 
 ************
 Account unlocked: true
 ```
 
-## Listing all accounts
+## List all accounts
 
 `Usage: account list`
 
@@ -49,7 +52,7 @@ List all of the accounts that are on the current machine
 Example
 ```
 # mcli -console
-$ gmeth
+$ $ credential
 $ account list
 Accounts:
 0                              0x3c5358ebe9c7751fbaedda74db47199b3e0d0318
@@ -57,24 +60,24 @@ Accounts:
 
 ## Check Balance
 
-`Usage: get_balance <0xYOUR_ADDRESS>`
+`Usage: account balance <0x_ACCOUNT_ADDRESS>`
 
 Example
 ```
 # mcli -console
-$ gmeth
-$ get_balance 0x62cB8831CD8ed1b96020FD39bf9adDEB9c012C07
+$ $ credential
+$ account balance 0x62cB8831CD8ed1b96020FD39bf9adDEB9c012C07
 ```
 
 ## Sending Marcos
 
-`Usage: send_transaction <0xYOUR_ADDRESS> <0xTARGET_ADDRESS> <AMOUNT_IN_MARCOS> <GAS_LIMIT> <GAS_PRICE>`
+`Usage: account send <0x_SENDER_ADDRESS> <0x_DEST_ADDRESS> <AMOUNT_IN_MARCOS> <GAS_LIMIT> <GAS_PRICE>`
 
 Example
 ```
 # mcli -console
-$ gmeth
-$ send_transaction 0x62cB8831CD8ed1b96020FD39bf9adDEB9c012C07 0x4e5e2dee662f1be960afe1c1162db4a36c14fe39 100 21000 10000000000
+$ $ credential
+$ account send 0x62cB8831CD8ed1b96020FD39bf9adDEB9c012C07 0x4e5e2dee662f1be960afe1c1162db4a36c14fe39 100 21000 10000000000
 ```
 
 For the Testnet you can [request Marcos](https://github.com/MarconiProtocol/wiki/wiki/Account-Management#fund-account) to explore the Marconi Protocol. More details about how to mine Marcos will be available closer to the Mainnet launch.
@@ -83,50 +86,109 @@ If you're unsure how much to set for the gas price or limit go to the [Testnet B
 
 ## Transaction Receipts
 
-`Usage: get_transaction_receipt <0xTRANSACTION_HASH>`
+`Usage: account receipt <0x_TRANSACTION_HASH>`
 
 Example
 
 ```
 # mcli -console
-$ gmeth
-$ get_transaction_receipt 0x4e5e2dee662f1be960afe1c1162db4a36c14fe39e
-```
-
-## Exporting Keys
-
-`Usage: key export_gmrckey <0xYOUR_ADDRESS> <GO-MARCONI_DATA_DIR_PATH>`
-
-Example
-```
-# mcli -console
-$ gmeth
-$ key export_mpkey 0x51Cf1a31fD3A81412F16562067Cf6FB64DfB3B90
-Please enter your account password:
-****
-Marconi Keys successfully exported, please check your accounts directory
-$
+$ $ credential
+$ account receipt 0x4e5e2dee662f1be960afe1c1162db4a36c14fe39e
 ```
 
 # Fund Account
-Certain network actions such as creating a new network will require Marcos. Developers can request Marcos in a Testnet wallet by emailing their **account address** to testnet@marconi.org.  
+Certain network actions such as creating a new network will require Marcos. Developers can request Marcos in a Testnet wallet by emailing their **account address** to testnet@marconi.org.
 
 If you don't know your account address, run the following
 
 ```
 # mcli -console
-$ gmeth
+$ $ credential
 $ account list
 ```
 
 To verify the balance in your account, run the following
 
 ```
-# mcli -console
-$ gmeth
-$ get_balance <ACCOUNT ADDRESS>
+$ account balance <0x_ACCOUNT_ADDRESS>
 ```
 
 It may take up to 24 hours before Marcos are deposited. If you haven't received any Marcos after 24 hours please email us again at testnet@marconi.org.
+
+# Key Commands
+
+## Generate NodeKeys
+
+`Usage: key generate <0x_ACCOUNT_ADDRESS>`
+
+Create a new set of keys to identify a node on the network and output the NodeID (hash of the public key).
+
+_Example:_
+```
+# mcli -console
+$ $ credential
+$ key generate 0x62cB8831CD8ed1b96020FD39bf9adDEB9c012C07
+```
+
+To generate a key AND use it for the current machine pass the `use` parameter at the end of the command.
+
+_Example:_
+```
+$ key generate 0x62cB8831CD8ed1b96020FD39bf9adDEB9c012C07 use
+```
+
+## Use NodeKeys
+
+`Usage: key use <0x_ACCOUNT_ADDRESS>`
+
+Bring up a selector where you can choose which set of nodekeys to use for the current machine.
+
+_Example:_
+```
+# mcli -console
+$ $ credential
+$ key use 0x7c3031e6f4e28d3ceef5b4a452499cdd0e71a803
+nodekeys associated with this account:
+nodeIDs:
+0       Nx0a150e819460d8b9ec0aac551acbbf38c2bfcf4b
+1       Nx5ce84c07d4be6b1241c3cbabe8b776d111b69643
+
+Please 'Enter' to use nodekey 0 or specify a different one (e.g. '1', '2'):
+Please enter your account password: ****
+Marconi Key mpkey0 exported to: /opt/marconi/etc/marconid/keys
+```
+
+## List NodeKeys
+
+`Usage: key list <0x_ACCOUNT_ADDRESS>`
+
+Display all of the nodekeys associated with an account.
+
+_Example:_
+```
+# mcli -console
+$ $ credential
+$ key list 0x7c3031e6f4e28d3ceef5b4a452499cdd0e71a803
+nodeIDs:
+0       Nx0a150e819460d8b9ec0aac551acbbf38c2bfcf4b
+1       Nx5ce84c07d4be6b1241c3cbabe8b776d111b69643
+```
+
+## Export NodeKeys
+
+`Usage: key export <0x_ACCOUNT_ADDRESS>`
+
+Export all nodeKeys associated with this account to /opt/marconi/accounts/Account_key-<0x_ACCOUNT_ADDRESS>_mpkeys/
+
+_Example:_
+```
+# mcli -console
+$ $ credential
+$ key export 0x7c3031e6f4e28d3ceef5b4a452499cdd0e71a803
+Please enter your account password: ****
+
+Exported 2 keys to:
+/opt/marconi/accounts/Account_Key-0x7c3031e6f4e28d3ceef5b4a452499cdd0e71a803_mpkeys
+```
 
  

@@ -26,7 +26,7 @@ Unfortunately we do not store any passwords so there’s no way to reset your pa
 Run the following:
 ```
 # mcli -console
-$ gmeth
+$ $ credential
 $ account list
 ```
 
@@ -46,11 +46,10 @@ See instructions for funding your account [here](https://github.com/MarconiProto
 If you've received a confirmation from testnet@marconi.org that you have marcos check your balance using mcli
 ```
 # mcli -console
-$ process
+$ $ process
 $ run_gmeth
-$ home
-$ gmeth
-$ get_balance <ACCOUNT ADDRESS>
+$ $ credential
+$ account balance <0x_ACCOUNT_ADDRESS>
 ```
 
 If you still don't have any marcos please wait a few minutes and try again. It can sometimes take 10-15 minutes after initiating "run_gmeth" before you connect to Marconi peers and start syncing blocks.
@@ -157,7 +156,7 @@ Manually clean up the Marconi bridge
 Restart mcli
 ```
 # mcli -console
-$ process
+$ $ process
 $ run_gmeth
 $ run_middleware
 $ run_marconid

@@ -53,10 +53,10 @@ If mcli is running, then exit and restart it.
 ```
 $ exit
 # mcli -console
-# process
-# run_gmeth
-# run_middleware
-# run_marconid
+$ $ process
+$ run_gmeth
+$ run_middleware
+$ run_marconid
 ```
 
 If you run into any issues enabling or disabling the filters please see the [FAQ](https://github.com/MarconiProtocol/wiki/wiki/FAQ#network-filters)
