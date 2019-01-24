@@ -99,6 +99,26 @@ Marconi nodes use the `10.27.16.XXX` range for IP addresses. Please update your 
 ### What is the bandwidth for a Marconi Pipe (mPipe)?
 mPipe performance should be sufficient for most applications, but is currently maxing out at approximately 40 Mbps on bi-directional communication. This will be improved in a future update.
 
+### What do I do if the gmeth, middleware or marconid processes won't start?
+
+If `mcli` crashes then gmeth, middlware or marconid may get in an unexpected state. To reset this you can use `mcli` to reset residual state:
+
+```
+# mcli -console
+$ $ process
+$ stop_gmeth
+$ stop_middleware
+$ stop_marconid
+```
+
+Once all of those processes are cleaned up you can attempt to restart them:
+
+```
+$ run_gmeth
+$ run_middleware
+$ run_marconid
+```
+
 # Network Filters
 
 ### How can I create my own filters?
