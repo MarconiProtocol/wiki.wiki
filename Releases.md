@@ -7,8 +7,8 @@ Refer to this wiki for [Setup Instructions](https://github.com/MarconiProtocol/w
 * [https://marconi.download](https://marconi.download)
 * Download Command: `# curl -L https://marconi.download > marconi-testnet.tar.gz`
 * 2.8MB
-* SHA1: d3b33611352ee9068b87ae251840b4a0fe9dcd0d
-* MD5: 8c69b5ef721a014b3a16cc3400e1bfc5
+* SHA1: 54ebcd7a2105967902d51910be64fd9b83be50f0
+* MD5: 1fced489f1d013a1bec500e8dd34519d
 
 # Network Filters
 Refer to this wiki on [using network filters](https://github.com/MarconiProtocol/wiki/wiki/Using-Network-Filters)
