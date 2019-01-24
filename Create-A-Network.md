@@ -21,14 +21,14 @@ For this guide let's assume you have **Node A**, **Node B** and **Node C** and w
 
 Run through the **[setup instructions](https://github.com/MarconiProtocol/wiki/wiki/Setup-Instructions)** on each node. (You'll only need Marcos on **Node A** which we will use to manage the network.)
 
-Make note of the pubKeyHash for each node since you'll be referencing that later.
+Make note of the NodeID for each node since you'll be referencing that later.
 
 ## Step 2 - Create A Network
 
 On **Node A** get the account address
 ```
 # mcli -console
-$ $ credentials
+$ $ credential
 $ account list
 ```
 
@@ -45,29 +45,14 @@ _Creating a network requires a block confirmation and can sometimes take over a 
 
 This will output a network address. Make note of it since **Node B** and **Node C** will need to join this network later.
 
-Activate that network for this node
-
-```
-$ network use <0x_NETWORK_ADDRESS>
-```
-
-
 ## Step 3 - Add Nodes To The Network
 
-On **Node A** add the pubKeyHash's that were created on each node in Step 1. _Reminder: pubKeyHashes always start with "Px"._
+On **Node A** use the NodeID's to create a relationship between all nodes in the network. _Reminder: NodeID's always start with "Nx"._
 
 ```
-$ peers add <Px_PUBKEYHASH_FOR_NODE_A>
-$ peers add <Px_PUBKEYHASH_FOR_NODE_B>
-$ peers add <Px_PUBKEYHASH_FOR_NODE_C>
-```
-
-Create an mPipe between any two nodes that you want to communicate
-
-```
-$ peers add_relation <Px_PUBKEYHASH_FOR_NODE_A> <Px_PUBKEYHASH_FOR_NODE_B>
-$ peers add_relation <Px_PUBKEYHASH_FOR_NODE_B> <Px_PUBKEYHASH_FOR_NODE_C>
-$ peers add_relation <Px_PUBKEYHASH_FOR_NODE_C> <Px_PUBKEYHASH_FOR_NODE_A>
+$ peer add_relation <Nx_NODEID_A> <Nx_NODEID_B>
+$ peer add_relation <Nx_NODEID_B> <Nx_NODEID_C>
+$ peer add_relation <Nx_NODEID_C> <Nx_NODEID_A>
 ```
 
 ## Step 4 - Join Network
@@ -76,16 +61,15 @@ On **Node A**, **Node B** and **Node C** join the new network using the network 
 
 ```
 # mcli -console
-$ mnet
-$ network join <0x_NETWORK_ADDRESS>
+$ $net
+$ join <0x_NETWORK_ADDRESS>
 ```
 
-On **Node A**, **Node B** and **Node C** exit and relaunch all of the components
+Launch all Marconi components on **Node A**, **Node B** and **Node C** if they aren't already running from before.
 
 ```
-$ exit
 # mcli -console
-$ process
+$ $ process
 $ run_gmeth
 $ run_middleware
 $ run_marconid
