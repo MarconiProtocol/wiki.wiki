@@ -167,7 +167,7 @@ Peers:
 
 ## Remove Peer
 
-`Usage: peer remove <0x_PUB_KEY_HASH>`
+`Usage: peer remove <Nx_NODEID>`
 
 Removes a peer from a network.
 
@@ -177,6 +177,6 @@ _Example:_
 ```
 # mcli -console
 $ $ net
-$ use <0x_NETWORK_CONTRACT_ADDRESS>
-$ peer remove <0x_PUB_KEY_HASH>
+$ use 0x23369304a69B468b619298806655810bc783DD57
+$ peer remove Nx4869aa87208d3aa107da0f36609957c34a046a9d
 ```
