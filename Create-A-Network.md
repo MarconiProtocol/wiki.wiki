@@ -39,7 +39,7 @@ Unlock that account and then create a network. _The account will automatically r
 ```
 $ account unlock <0x_ACCOUNT_ADDRESS>
 $ $ net
-$ network create use
+$ create use
 ```
 _Creating a network requires a block confirmation and can sometimes take over a minute._
 
