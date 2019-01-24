@@ -6,7 +6,7 @@ Most questions can be answered by browsing through our wiki.  Below are a few fr
 We will be launching our Main net in 2019 - sign up for our mailing list to stay up to date
 
 ### How often will you be releasing updates for test net?
-Information about current and upcoming releases is available here
+Information about current and upcoming releases is available [here](https://github.com/MarconiProtocol/wiki/wiki/Introduction#upcoming-releases)
 
 ### Is Marconi Protocol an open source project?
 Source code will be made available in 2019.
