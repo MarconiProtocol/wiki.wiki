@@ -36,7 +36,7 @@ Run mcli in download mode to get all of the required components.
 Configure the setuid bit. See [here](https://github.com/MarconiProtocol/wiki/wiki/FAQ#why-is-marconid-using-higher-privilege) for more information on why this is needed.
 
 ```console
-# sudo chown root.root bin/marconid_linux_amd64
+# sudo chown $USER: bin/marconid_linux_amd64
 # sudo chmod 4755 bin/marconid_linux_amd64 
 ```
 
@@ -48,7 +48,7 @@ Launch mcli
 # mcli -console
 ```
 
-You're now in the home menu... [ADD MORE STUFF HERE]
+You're now in the home menu.
 
 ```
 $ $ credentials
