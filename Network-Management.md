@@ -93,7 +93,7 @@ $ delete 0xa660fF4B0be3669B926a2FC160C114CE7a5C4664
 
 ## Add Network Peers
 
-`Usage: peer add <0x_NETWORK_CONTRACT_ADDRESS> <Nx_NODEID>`
+`Usage: peer add <Nx_NODEID>`
 
 Add a node to the network. Note a peer relation must be added via `peer add_relation` to create an mPipe between the nodes.
 
@@ -104,7 +104,7 @@ _Example:_
 # mcli -console
 $ $ net
 $ use 0x23369304a69B468b619298806655810bc783DD57
-$ peer add <0x_NETWORK_CONTRACT_ADDRESS>  <Nx_NODEID>
+$ peer add Nx0a150e819460d8b9ec0aac551acbbf38c2bfcf4b
 ```
 
 ## Add Peer Relation
@@ -120,7 +120,7 @@ _Example:_
 # mcli -console
 $ $ net
 $ use 0x23369304a69B468b619298806655810bc783DD57
-$ peer add_relation <Nx_NODEID> <Nx_NODEID>
+$ peer add_relation Nx0a150e819460d8b9ec0aac551acbbf38c2bfcf4b Nx1abe2b6e2de5414fa1014882caa943afe57298cd
 ```
 
 ## Get Peer Relations
