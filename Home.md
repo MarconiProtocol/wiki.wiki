@@ -17,6 +17,7 @@ Here are several primers to get you going:
 
 ### Installation
 * [Setup Instructions](https://github.com/MarconiProtocol/wiki/wiki/Setup-Instructions)
+* [Command Line Modes](https://github.com/MarconiProtocol/wiki/wiki/Command-Line-Modes)
 * [Releases](https://github.com/MarconiProtocol/wiki/wiki/Releases)
 
 ### Account Management
