@@ -28,7 +28,7 @@ Make note of the pubKeyHash for each node since you'll be referencing that later
 On **Node A** get the account address
 ```
 # mcli -console
-$ gmeth
+$ $ credentials
 $ account list
 ```
 
@@ -38,9 +38,8 @@ Unlock that account and then create a network. _The account will automatically r
 
 ```
 $ account unlock <0x_ACCOUNT_ADDRESS>
-$ home
-$ mnet
-$ network create
+$ $ net
+$ network create use
 ```
 _Creating a network requires a block confirmation and can sometimes take over a minute._
 
