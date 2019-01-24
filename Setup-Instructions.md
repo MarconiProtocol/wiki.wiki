@@ -1,4 +1,18 @@
-You can use the following steps to setup Marconi on a machine you'd like to connect to a Marconi Network. The machine should be running Ubuntu 16.04; Cent OS 7 support will be coming in the near future. If you don't have machines that you'd like to connect or if you want some additional test machines the following hosting providers have been tested with Marconi:
+You can use the following steps to setup Marconi on a machine you'd like to connect to a Marconi Network. 
+
+## Minimum Requirements
+
+**Operating System**
+
+Ubuntu 16.04; Cent OS 7 support will be coming in the near future. 
+
+**Memory**
+* 2GB of memory
+* It's possible to run Marconi with 1GB of memory, but a swapfile will be needed. Follow [this guide](https://support.rackspace.com/how-to/create-a-linux-swap-file/) to create a swapfile.
+
+**Procuring Machines**
+
+If you don't have machines that you'd like to connect or if you want some additional test machines the following hosting providers have been tested with Marconi:
 
 * [AWS](https://github.com/MarconiProtocol/wiki/wiki/Creating-Cloud-Instances#aws)
 * [AWS Lightsail](https://github.com/MarconiProtocol/wiki/wiki/Creating-Cloud-Instances#aws-lightsail)
@@ -48,7 +62,7 @@ Launch mcli
 # mcli -console
 ```
 
-You're now in the home menu.
+You're now in the `home` menu and will need to switch to the `credential` menu to create an account. Go here to learn more about the [command line modes](https://github.com/MarconiProtocol/wiki/wiki/Command-Line-Modes)
 
 ```
 $ $ credential
