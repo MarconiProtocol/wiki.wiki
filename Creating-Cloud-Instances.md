@@ -80,6 +80,7 @@ Many people like using AWS because of the extensive suite of products & services
 5. Create a firewall rule to enable traffic to ports:
     1. Go to https://console.cloud.google.com/networking/firewalls
     2. Click "create firewall rules"
+        * Use IP address "0.0.0.0/0". The "/0" at the end is important.
         * TCP: 24802, 28902, 10004, 23200, 24000-31919
         * UDP: 24000-31919
 
