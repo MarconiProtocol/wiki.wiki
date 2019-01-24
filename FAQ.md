@@ -124,6 +124,9 @@ $ run_marconid
 ### I'm seeing weird behavior and errors sayings "Invalid JSON". What do I do?
 One of the components may have crashed due to insufficient memory. Please ensure that your systems are meeting the [minimum system requirements](https://github.com/MarconiProtocol/wiki/wiki/Setup-Instructions#minimum-requirements).
 
+### What do the Marconi version numbers mean?
+[Marconi Versioning Scheme](https://github.com/MarconiProtocol/wiki/wiki/Marconi-Versioning-Scheme)
+
 # Network Filters
 
 ### How can I create my own filters?
