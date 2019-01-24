@@ -17,7 +17,7 @@ _We recommend using a non-root user for the following steps. However, if you cho
 
 
 ```console
-# sudo mkdir -p /opt/marconi && sudo chown $USER.$USER /opt/marconi
+# sudo mkdir -p /opt/marconi && sudo chown $USER: /opt/marconi
 ```
 
 Downloaded the binaries and untar them. (The URL is also available on the [releases page](https://github.com/MarconiProtocol/wiki/wiki/Releases).)
@@ -29,7 +29,7 @@ Downloaded the binaries and untar them. (The URL is also available on the [relea
 Run mcli in download mode to get all of the required components. 
 
 ```console
-# export PATH=$PATH:/opt/marconi/bin
+# export PATH=/opt/marconi/bin:$PATH
 # mcli --mode=download
 ```
 
@@ -42,11 +42,16 @@ Configure the setuid bit. See [here](https://github.com/MarconiProtocol/wiki/wik
 
 ## Step 2 - Create Account & Node ID
 
-Launch mcli and create your first account
+Launch mcli
 
 ```
 # mcli -console
-$ gmeth
+```
+
+You're now in the home menu... [ADD MORE STUFF HERE]
+
+```
+$ $ credentials
 $ account create
 ```
 This will display your account address. Make a note of this as it will be needed for tasks like creating a network.
@@ -56,25 +61,24 @@ This will display your account address. Make a note of this as it will be needed
 Generate a set of public and private keys for a node.
 
 ```
-$ key generate_mpkey <0x_ACCOUNT_ADDRESS>
+$ key generate <0x_ACCOUNT_ADDRESS> use
 ```
 
-This will output the **pubKeyHash** for the public key. Note that pubKeyHashes always start with "Px" to help differentiate them from account addresses and network addresses. Make note of this as it will be used for tasks like adding a node to a network. 
+This will output the **nodeID**. Note that NodeId's always start with "Nx" to help differentiate them from account addresses and network addresses. Make note of this as it will be used for tasks like adding a node to a network. 
 
-Use the newly generated keys. You'll need to pass your _account address_ for this step.
-
-```
-$ key use_mpkey <0x_ACCOUNT_ADDRESS>
-```
-Type `mpkey0` to select the first **pubKeyHash**.
+The additional `use` param updates this node to use the newley generated key
 
 ## Step 3 - Run Components With New Account
+
+Switch to the `process` mode to start all of the required components.
+
+```
+$ $ process
+```
 
 Start the Marconi components using the new account and node identifier. Note that `run_middleware` can take up to 15 seconds to run.
 
 ```
-$ home
-$ process
 $ run_gmeth
 $ run_middleware
 $ run_marconid
