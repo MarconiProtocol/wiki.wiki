@@ -62,7 +62,7 @@ Launch mcli
 # mcli -console
 ```
 
-You're now in the `home` menu and will need to switch to the `credential` menu to create an account. Go here to learn more about the [command line modes](https://github.com/MarconiProtocol/wiki/wiki/Command-Line-Modes)
+You're now in the `home` mode and will need to switch to the `credential` mode to create an account. [Learn more about command line modes](https://github.com/MarconiProtocol/wiki/wiki/Command-Line-Modes).
 
 ```
 $ $ credential
@@ -78,11 +78,11 @@ Generate a set of public and private keys for a node.
 $ key generate <0x_ACCOUNT_ADDRESS> use
 ```
 
-This will output the **nodeID**. Note that NodeId's always start with "Nx" to help differentiate them from account addresses and network addresses. Make note of this as it will be used for tasks like adding a node to a network. 
+This will also output the **nodeID**. Note that NodeId's always start with "Nx" to help differentiate them from account addresses and network addresses. Make note of this as it will be used for tasks like adding a node to a network. 
 
-The additional `use` param updates this node to use the newley generated key
+The additional `use` parameter updates this node to use the generated public and private keys.
 
-## Step 3 - Run Components With New Account
+## Step 3 - Run Components
 
 Switch to the `process` mode to start all of the required components.
 
@@ -90,7 +90,7 @@ Switch to the `process` mode to start all of the required components.
 $ $ process
 ```
 
-Start the Marconi components using the new account and node identifier. Note that `run_middleware` can take up to 15 seconds to run.
+Start the Marconi components using the new account and nodeID. Note that `run_middleware` can take up to 15 seconds to run.
 
 ```
 $ run_gmeth
