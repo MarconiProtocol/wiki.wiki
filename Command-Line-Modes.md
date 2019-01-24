@@ -1,8 +1,8 @@
 # Overview
 
 mcli has three different modes for issuing commands:
-* **credential** - Credential Mode provides access to the `account` and `key` commands used to manage user accounts and nodeKeys respective
-* **net** - Network Mode is for creating and managing Marconi networks
+* **credential** - Credential Mode provides access to the `account` and `key` commands used to manage user accounts and nodeKeys respective. The [Account Management](https://github.com/MarconiProtocol/wiki/wiki/Account-Management#other-helpful-commands) page contains more information on these commands.
+* **net** - Network Mode is for creating and managing Marconi networks. The [Network Management](https://github.com/MarconiProtocol/wiki/wiki/Network-Management) page contains more information on these commands.
 * **process** - Process Mode which is for launching and stopping Marconi components
 
 # Changing Modes
