@@ -17,19 +17,19 @@ Refer to this wiki on [using network filters](https://github.com/MarconiProtocol
 * http://filters.marconi.download/btc_filter.so
 * Download Command: `# wget http://filters.marconi.download/btc_filter.so`
 * 6.4MB
-* SHA1: 7f2cc5f1a633de3f9048d3d38a33edec8d7dd4ad
-* MD5: b681c235726d6e1b090b681b3149711d
+* SHA1: eff2c5ccac28faffefdf9b09475a91004a58b46a
+* MD5: 99f659f83acadba6311ee8829fd0e6d3
 
 ### Ethereum Filter
 * http://filters.marconi.download/eth_filter.so
 * Download Command: `# wget http://filters.marconi.download/eth_filter.so`
 * 6.4MB
-* SHA1: a5b982ead52dd7db9476d69dd6cd14eddbd2c623
-* MD5: d06f6f0cc5dcfff2d04c4dcc05814d69
+* SHA1: 040d513d05a25aa07f8e81d548bd3facd23b8a10
+* MD5: b44760986358ee32d3eb114e90120851
 
 ### ICMP Filter
 * http://filters.marconi.download/icmp_filter.so
 * Download Command: `# wget http://filters.marconi.download/icmp_filter.so`
 * 6.4MB
-* SHA1: 9e155a7947bee05aa05b98a1c15adf77a2245f65
-* MD5: 2a61fc711bde77c875b8f24cb7898828
+* SHA1: 0c3a20b4a2ccf56da2ed460af66515158ae16060
+* MD5: b2d4c56410a42f01dc9f99f2e720217f
