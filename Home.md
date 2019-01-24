@@ -20,10 +20,10 @@ Here are several primers to get you going:
 * [Command Line Modes](https://github.com/MarconiProtocol/wiki/wiki/Command-Line-Modes)
 * [Releases](https://github.com/MarconiProtocol/wiki/wiki/Releases)
 
-### Account Management
-* [Create Account](https://github.com/MarconiProtocol/wiki/wiki/Account-Management#creating-a-new-account)
-* [Fund Account](https://github.com/MarconiProtocol/wiki/wiki/Account-Management#fund-account)
-* [Other Helpful Commands](https://github.com/MarconiProtocol/wiki/wiki/Account-Management#unlocking-a-new-account)
+### Credential Management
+* [Create Account](https://github.com/MarconiProtocol/wiki/wiki/Credential-Management#creating-a-new-account)
+* [Fund Account](https://github.com/MarconiProtocol/wiki/wiki/Credential-Management#fund-account)
+* [Other Helpful Commands](https://github.com/MarconiProtocol/wiki/wiki/Credential-Management#unlocking-a-new-account)
 
 ### Network Management
 * [Create a Network](https://github.com/MarconiProtocol/wiki/wiki/Create-A-Network)

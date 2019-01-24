@@ -80,7 +80,7 @@ $ $ credential
 $ account send 0x62cB8831CD8ed1b96020FD39bf9adDEB9c012C07 0x4e5e2dee662f1be960afe1c1162db4a36c14fe39 100 21000 10000000000
 ```
 
-For the Testnet you can [request Marcos](https://github.com/MarconiProtocol/wiki/wiki/Account-Management#fund-account) to explore the Marconi Protocol. More details about how to mine Marcos will be available closer to the Mainnet launch.
+For the Testnet you can [request Marcos](https://github.com/MarconiProtocol/wiki/wiki/Credential-Management#fund-account) to explore the Marconi Protocol. More details about how to mine Marcos will be available closer to the Mainnet launch.
 
 If you're unsure how much to set for the gas price or limit go to the [Testnet Block Explorer](https://explorer.testnet.marconi.org/home) to view the gas price & limit for the latest block and calculate your settings accordingly.
 

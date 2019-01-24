@@ -40,7 +40,7 @@ Go to the [Testnet Block Explorer](https://explorer.testnet.marconi.org/home) to
 
 # Getting Marcos
 ### How do I get Marcos?
-See instructions for funding your account [here](https://github.com/MarconiProtocol/wiki/wiki/Account-Management#fund-account).
+See instructions for funding your account [here](https://github.com/MarconiProtocol/wiki/wiki/Credential-Management#fund-account).
 
 ### I was told I should have Marcos but don't see them
 If you've received a confirmation from testnet@marconi.org that you have marcos check your balance using mcli

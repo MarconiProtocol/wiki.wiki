@@ -99,6 +99,6 @@ $ run_marconid
 ```
 
 ## Step 4 - Fund Account
-Network management actions will require Marconi tokens (marcos) to complete. If you're using the testnet [go here to request marcos](https://github.com/MarconiProtocol/wiki/wiki/Account-Management#fund-account).
+Network management actions will require Marconi tokens (marcos) to complete. If you're using the testnet [go here to request marcos](https://github.com/MarconiProtocol/wiki/wiki/Credential-Management#fund-account).
 
 Once you have tokens you can now perform network actions like [creating a network](https://github.com/MarconiProtocol/wiki/wiki/Create-A-Network).
