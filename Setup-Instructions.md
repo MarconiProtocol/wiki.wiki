@@ -51,7 +51,7 @@ Launch mcli
 You're now in the home menu.
 
 ```
-$ $ credentials
+$ $ credential
 $ account create
 ```
 This will display your account address. Make a note of this as it will be needed for tasks like creating a network.
