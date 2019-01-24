@@ -55,7 +55,7 @@ Successfully updated networkContractAddress in config.yml 0xa660fF4B0be3669B926a
 
 ## Get Network Info
 
-`Usage: info`
+`Usage: info <0x_NETWORK_CONTRACT_ADDRESS>`
 
 Display network info including which peers are in the network and the account address that administers the network.
 
