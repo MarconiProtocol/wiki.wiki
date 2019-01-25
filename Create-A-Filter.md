@@ -114,4 +114,4 @@ To validate that the filter is working let's create a two node network where one
         4. Run `sudo sysctl -w net.ipv4.ip_forward=1`
 3. Testing Unicode and non-unicode domains
     1. On **NodePull** run `curl google.com` and observe that the webpage is returned
-    2. On **NodePull** run `curl https://i❤.ws/` and observe that the webpage is NOT returned becuase the DNS packet is dropped by the Marconi Filter
+    2. On **NodePull** run `curl https://i❤.ws/` and observe that the webpage is NOT returned because the DNS packet is dropped by the Marconi Filter
