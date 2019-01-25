@@ -61,7 +61,7 @@ On **Node A**, **Node B** and **Node C** join the new network using the network 
 
 ```
 # mcli -console
-$ $net
+$ $ net
 $ join <0x_NETWORK_ADDRESS>
 ```
 
