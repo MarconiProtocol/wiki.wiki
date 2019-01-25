@@ -90,3 +90,28 @@ Once your filter has compiled successfully you can exit the container and deploy
 ## Step 5 - Enabling the filter
 
 Follow the [instructions for using a network filter](https://github.com/MarconiProtocol/wiki/wiki/Filters#using-network-filters) to enable it. 
+
+## Step 6 - Verifying the Filter
+
+To validate that the filter is working let's create a two node network where one node (aka **NodePull**) is getting all of it's internet traffic from the other node (aka **NodeProvide**). **NodePull** is the one where the filter is running.
+
+    1. Use the [Setup](https://github.com/MarconiProtocol/wiki/wiki/Setup-Instructions) and [Network Creation](https://github.com/MarconiProtocol/wiki/wiki/Create-A-Network) to create a network using **NodePull**. Add **NodeProvide** as another node on the network.
+
+    2. Setting up **NodePull** to get all of it's internet traffic from **NodeProvide** takes a few steps
+        1. If you're SSH'd into **NodePull** you'll want to ensure that you can maintain that connection even though all remaining traffic is being routed through **NodeProvide**
+            1. On the machine that's connected to **NodePull** use `ifconfig` to determine its IP address. Call this ${origin_ip}.
+            2. On **NodePull** run `route -n` to determine the default gateway. Call this ${gateway}
+            3. On **NodePull** run `sudo route -v add -net ${origin_ip}/32 netmask 255.255.255.255 gw ${gateway}`
+        2. On **NodePull**
+            1. Run `sudo ip route add 10.27.16.10/24 dev mb42`
+            2. Run `sudo route -v add -net 0.0.0.0 netmask 128.0.0.0 gw ${NODE_IP}`
+            3. Run `sudo route -v add -net 128.0.0.0 netmask 128.0.0.0 gw ${NODE_IP}`
+            4. Run `echo "nameserver 8.8.8.8" | sudo tee -a /etc/resolv.conf`
+        3. On **NodeProvide**
+            1. Run `ifconfig` to determine the interface providing internet access. Call this ${net_int} 
+            2. Run `sudo iptables -v -I FORWARD -i mb42 -o ${net_int} -j ACCEPT`
+            3. Run `sudo iptables -v -t nat -I POSTROUTING -o ${net_int} -j MASQUERADE`
+            4. Run `sudo sysctl -w net.ipv4.ip_forward=1`
+    3. Testing Unicode and non-unicode domains
+        1. On **NodePull** run `curl google.com` and observe that the webpage is returned
+        2. On **NodePull** run `curl https://i❤.ws/` and observe that the webpage is NOT returned becuase the DNS packet is dropped by the Marconi Filter
