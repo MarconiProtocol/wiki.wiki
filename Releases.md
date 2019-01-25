@@ -11,7 +11,7 @@ Refer to this wiki for [Setup Instructions](https://github.com/MarconiProtocol/w
 * MD5: 1fced489f1d013a1bec500e8dd34519d
 
 # Network Filters
-Refer to this wiki on [using network filters](https://github.com/MarconiProtocol/wiki/wiki/Using-Network-Filters)
+Refer to this wiki on [using network filters](https://github.com/MarconiProtocol/wiki/wiki/Filters)
 
 ### Bitcoin Filter
 * http://filters.marconi.download/btc_filter.so
