@@ -95,7 +95,7 @@ Follow the [instructions for using a network filter](https://github.com/MarconiP
 
 To validate that the filter is working let's create a two node network where one node (aka **NodePull**) is getting all of it's internet traffic through the other node (aka **NodeProvide**). **NodePull** is the one where the filter is running.
 
-1. Create a Network
+1. Create a Network  
     Use the [Setup](https://github.com/MarconiProtocol/wiki/wiki/Setup-Instructions) and [Network Creation](https://github.com/MarconiProtocol/wiki/wiki/Create-A-Network) to create a network using **NodePull**. Then add **NodeProvide** as another node on the network.
 
     The following steps assume that no other nodes are part of the network.
