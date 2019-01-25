@@ -2,7 +2,7 @@ With Marconi, developers have the ability to create decentralized network securi
 
 ## The Challenge
 
-Many people get phished when they inadvertantly click on a URL which they think is legitimate. Attackers typically create URLs with subtle unicode characters to fool their targets. Let's create a simple filter that blocks any URL with unicode characters. Note that this filter is overly simplistic and will have false positives, but it still demonstrates the capabilites of Marconi Filters.
+Many people get phished when they inadvertently click on a URL which they think is legitimate. Attackers typically create URLs with subtle unicode characters to fool their targets. Let's create a simple filter that blocks any URL with unicode characters. Note that this filter is overly simplistic and will have false positives, but it still demonstrates the capabilites of Marconi Filters.
 
 ## Step 1 - Write the Filter
 
