@@ -2,11 +2,11 @@ With Marconi, developers have the ability to create decentralized network securi
 
 ## The Challenge
 
-Many people get phished when they inadvertently click on a URL which they think is legitimate. Attackers typically create URLs with subtle unicode characters to fool their targets. Let's create a simple filter that blocks any URL with unicode characters. Note that this filter is overly simplistic and will have false positives, but it still demonstrates the capabilites of Marconi Filters.
+Many people get phished when they inadvertantly click on a URL which they think is legitimate. Attackers typically fool their targets by creating URLs with subtle unicode characters that make the URL resemble a legitimate URL. Let's create a simple filter that blocks any URL with unicode characters. Note that this filter is overly simplistic, but it still demonstrates the capabilites of Marconi Filters.
 
 ## Step 1 - Write the Filter
 
-Let's create a new directory for our filter code:
+Create a new directory for our filter code:
 
 ```
 # mkdir /filter_src
@@ -53,15 +53,15 @@ func (t domainFilter) Execute(p gopacket.Packet, response *m_packet_filter.Filte
 
 ## Step 2 - Docker Setup
 
-Filters are implemented as a golang plugin. In order to avoid package dependency mismatches, we have prepared a build environment as a docker image (`marconiprotocol/build_env_packet_filter`) which has all the pre-requisites required to compile your own filter. 
+Filters are implemented as golang plugins. To avoid package dependency mismatches, there is a [build environment docker image](https://hub.docker.com/r/marconiprotocol/build_env_packet_filter) which has all the pre-requisites required to compile a filter. 
 
-Follow the [official instructions for installing Docker](https://docs.docker.com/install/linux/docker-ce/ubuntu/).
+First, [follow the official documentation to install docker](https://docs.docker.com/install/linux/docker-ce/ubuntu/).
 
 ## Step 3 - Container Setup
 
-We recommend mounting the directory of your filter source files when running the docker container
+When running the docker container we recommend mounting the directory of your filter source files to simplify deployment.
 
-The following assumes that your filter source code lives in `/filter_src` and will make it available in your container at `docker_filter_src`
+The following assumes that your filter source code lives in `/filter_src` and will make it available in your container at `/docker_filter_src`
 
 ```
 $ docker run -it -v /filter_src:/docker_filter_src marconiprotocol/build_env_packet_filter /bin/bash
@@ -70,7 +70,7 @@ $ docker run -it -v /filter_src:/docker_filter_src marconiprotocol/build_env_pac
 ## Step 4 - Compilation
 
 
-In the Docker container find your mounted location and build the plugin. 
+In the Docker container go to your mounted filter source directory and build the plugin. The compiled filter has a ".so" extension.
 
 ```
 # cd /docker_filter_src
@@ -89,7 +89,7 @@ Once your filter has compiled successfully you can exit the container and deploy
 
 ## Step 5 - Enabling the filter
 
-Follow the [instructions for using a network filter](https://github.com/MarconiProtocol/wiki/wiki/Filters#using-network-filters) to enable it. 
+Follow the [instructions for using a network filter](https://github.com/MarconiProtocol/wiki/wiki/Filters#using-a-marconi-filter) to enable it. 
 
 ## Step 6 - Verifying the Filter
 
