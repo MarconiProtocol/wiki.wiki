@@ -23,7 +23,6 @@ import (
   "github.com/google/gopacket"
   "github.com/google/gopacket/layers"
   "git.marconi.org/marconiprotocol/sdk/packet/filter"
-
   "strings"
 )
 
@@ -32,22 +31,18 @@ var Filter domainFilter
 
 func (t domainFilter) Execute(p gopacket.Packet, response *m_packet_filter.FilterResponse) {
   dnsLayer := p.Layer(layers.LayerTypeDNS)
-  
-  // Only inspect DNS packets and ignore everything else
+
+  // Only inspect DNS packets and ignore everything else                                                                                                                                                                                                                                                                                                                                                                               
   if dnsLayer != nil {
     dns, _ := dnsLayer.(*layers.DNS)
-    s := ""
-
-    // Unpack the payload which contains the domain name
+    // Check for unicode characters in the payload which contains the domain name                                                                                                                                                                                                                                                                                                                                                      
     for i := 0; i < len(dns.Questions); i++ {
-      s += string(dns.Questions[i].Name)
-    }
-
-    // Check if the domain name contains unicode characters
-    if strings.Contains(s, "xn--") {
-      response.Msg = "Found DNS question with unicode, DROP: " + s
-      response.Status = m_packet_filter.DROP
-      return
+      s := string(dns.Questions[i].Name)
+      if strings.Contains(s, "xn--") {
+        response.Msg = "Found DNS question with unicode, DROP: " + s
+        response.Status = m_packet_filter.DROP
+        return
+      }
     }
   }
 
