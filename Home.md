@@ -31,7 +31,7 @@ Here are several primers to get you going:
 * [Other Helpful Commands](https://github.com/MarconiProtocol/wiki/wiki/Network-Management)
 
 ### Smart Packet Contracts
-* [Using Network Filters](https://github.com/MarconiProtocol/wiki/wiki/Filters#using-a-marconi-filter)
+* [Using Network Filters](https://github.com/MarconiProtocol/wiki/wiki/Filters)
 * [Create a Network Filter](https://github.com/MarconiProtocol/wiki/wiki/Create-A-Filter)
 * [Deep Packet Inspection](https://github.com/MarconiProtocol/wiki/wiki/Deep-Packet-Inspection)
 
