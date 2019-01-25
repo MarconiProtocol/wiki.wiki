@@ -4,7 +4,7 @@ With Marconi, developers have the ability to create decentralized network securi
 
 Many people get phished when they inadvertantly click on a URL which they think is legitimate. Attackers typically create URLs with subtle unicode characters to fool their targets. Let's create a simple filter that blocks any URL with unicode characters. Note that this filter is overly simplistic and will have false positives, but it still demonstrates the capabilites of Marconi Filters.
 
-#### Step 1 - Write the Filter
+## Step 1 - Write the Filter
 
 Let's create a new directory for our filter code:
 
@@ -56,13 +56,13 @@ func (t domainFilter) Execute(p gopacket.Packet, response *m_packet_filter.Filte
 }
 ```
 
-#### Step 2 - Docker Setup
+## Step 2 - Docker Setup
 
 Filters are implemented as a golang plugin. In order to avoid package dependency mismatches, we have prepared a build environment as a docker image (`marconiprotocol/build_env_packet_filter`) which has all the pre-requisites required to compile your own filter. 
 
 Follow the [official instructions for installing Docker](https://docs.docker.com/install/linux/docker-ce/ubuntu/).
 
-#### Step 3 - Container Setup
+## Step 3 - Container Setup
 
 We recommend mounting the directory of your filter source files when running the docker container
 
@@ -72,7 +72,7 @@ The following assumes that your filter source code lives in `/filter_src` and wi
 $ docker run -it -v /filter_src:/docker_filter_src marconiprotocol/build_env_packet_filter /bin/bash
 ```
 
-#### Step 4 - Compilation
+## Step 4 - Compilation
 
 
 In the Docker container find your mounted location and build the plugin. 
@@ -82,7 +82,7 @@ In the Docker container find your mounted location and build the plugin.
 # go build -v -buildmode=plugin -o unicode_filter.so unicode_filter.go
 ```
 
-#### Step 5 - Deploy
+## Step 5 - Deploy
 Once your filter has compiled successfully you can exit the container and deploy your filter to `/opt/marconi/bin/filters` so that it can be enabled.
 
 
@@ -92,6 +92,6 @@ Once your filter has compiled successfully you can exit the container and deploy
 # cp /local_filter_src/unicode_filter.so /opt/marconi/bin/filters/
 ```
 
-#### Step 5 - Enabling the filter
+## Step 5 - Enabling the filter
 
 Follow the [instructions for using a network filter](https://github.com/MarconiProtocol/wiki/wiki/Filters#using-network-filters) to enable it. 

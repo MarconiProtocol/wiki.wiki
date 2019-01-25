@@ -6,9 +6,9 @@ Smart Packet Contract data will be stored in mesh chains as described in the [wh
 
 In the future, additional APIs will be released for increased functionality like packet inspection which can enable other applications like intrusion detection and prevention systems (IDS/IPS), anti-malware and anti-virus protection. Filtering performance will also be greatly improved in a future update when [BPF](https://en.wikipedia.org/wiki/Berkeley_Packet_Filter) is integrated into the protocol.
 
-# Using a Marconi Filter
+# Sample Marconi Filters
 
-As part of the preview several different network filters are available now to run on your network. Each one provides different functionality:
+As part of the preview several different network filters are available now to run on your network.
 
 ### Blockchain Traffic Filter
 Anyone who operates a network of blockchain nodes needs robust security to [ensure that their network isn't compromised](https://github.com/MarconiProtocol/wiki/wiki/Sample-Use-Cases#securing-blockchain-deployments). The Marconi Network Filters stop attacks by ensuring that only blockchain traffic is flowing across a blockchain network. 
@@ -22,43 +22,43 @@ One of the most common ways that attackers discover potential targets on the int
 
 [Download the ICMP Network Filter](https://github.com/MarconiProtocol/wiki/wiki/Releases#icmp-filter)
 
-## Using Network Filters
+# Using a Marconi Filter
 
 1. Create a filters directory
 
-```
-# mkdir /opt/marconi/bin/filters
-```
+    ```
+    # mkdir /opt/marconi/bin/filters
+    ```
 
 2. Download the network filter from the [releases page](https://github.com/MarconiProtocol/wiki/wiki/Releases#network-filters) to the filters directory
 
-```
-# cd /opt/marconi/bin/filters
-# wget http://filters.marconi.download/icmp_filter.so
-```
+    ```
+    # cd /opt/marconi/bin/filters
+    # wget http://filters.marconi.download/icmp_filter.so
+    ```
 
 3. Toggle the filters flag
 
-```
-vim /opt/marconi/etc/marconid/config.yml
-```
+    ```
+    vim /opt/marconi/etc/marconid/config.yml
+    ```
 
-Change the `packetFiltersEnabled` flag to true
+    Change the `packetFiltersEnabled` flag to true
 
 4. Restart mcli
 
-If mcli is running, then exit and restart it.
+    If mcli is running, then exit and restart it.
 
-```
-$ exit
-# mcli -console
-$ $ process
-$ run_gmeth
-$ run_middleware
-$ run_marconid
-```
+    ```
+    $ exit
+    # mcli -console
+    $ $ process
+    $ run_gmeth
+    $ run_middleware
+    $ run_marconid
+    ```
 
-If you run into any issues enabling or disabling the filters please see the [FAQ](https://github.com/MarconiProtocol/wiki/wiki/FAQ#network-filters)
+    If you run into any issues enabling or disabling the filters please see the [FAQ](https://github.com/MarconiProtocol/wiki/wiki/FAQ#network-filters)
 
 
 # Creating a Marconi Filter
@@ -91,7 +91,7 @@ const(
 )
 ```
 
-#### Sample Code
+## Sample Code
 
 The following filter drops all ICMP requests:
 
@@ -144,5 +144,5 @@ func (t btcFilter) Execute(p gopacket.Packet, response *m_packet_filter.FilterRe
 
 # Walk Through Guides
 
-* [Step by step walk through of how to create your first filter](https://github) 
+* [Create your first filter](https://github.com/MarconiProtocol/wiki/wiki/Create-A-Filter)
 * [Deep Packet Inspection with Marconi Filters for TLS](https://github.com/MarconiProtocol/wiki/wiki/Deep-Packet-Inspection)
