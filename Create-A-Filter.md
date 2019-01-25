@@ -1,4 +1,4 @@
-With Marconi, developers have the ability to create decentralized network security and management applications using smart packet contracts. The following guide demonstrates how a developer an create a smart packet filter which can be deployed across a network.
+With Marconi, developers have the ability to create decentralized network security and management applications using smart packet contracts. The following guide demonstrates how a developer can create a smart packet filter which can be deployed across a network.
 
 ## The Challenge
 
