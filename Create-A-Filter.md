@@ -84,7 +84,7 @@ Once your filter has compiled successfully you can exit the container and deploy
 ```
 # exit
 # mkdir /opt/marconi/bin/filters
-# cp /local_filter_src/unicode_filter.so /opt/marconi/bin/filters/
+# cp /filter_src/unicode_filter.so /opt/marconi/bin/filters/
 ```
 
 ## Step 5 - Enabling the filter
