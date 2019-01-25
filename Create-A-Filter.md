@@ -32,10 +32,10 @@ var Filter domainFilter
 func (t domainFilter) Execute(p gopacket.Packet, response *m_packet_filter.FilterResponse) {
   dnsLayer := p.Layer(layers.LayerTypeDNS)
 
-  // Only inspect DNS packets and ignore everything else                                                                                                                                                                                                                                                                                                                                                                               
+  // Only inspect DNS packets and ignore everything else
   if dnsLayer != nil {
     dns, _ := dnsLayer.(*layers.DNS)
-    // Check for unicode characters in the payload which contains the domain name                                                                                                                                                                                                                                                                                                                                                      
+    // Check for unicode characters in the payload which contains the domain name
     for i := 0; i < len(dns.Questions); i++ {
       s := string(dns.Questions[i].Name)
       if strings.Contains(s, "xn--") {
