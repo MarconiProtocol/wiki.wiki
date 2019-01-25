@@ -14,7 +14,7 @@ Let's create a new directory for our filter code:
 # vim unicode_filter.go
 ```
 
-Enter the following code which will inspect DNS packets to see if the payload contains a URL with unicode characters in it. Any packets with these unicode URLs will be dropped.
+Enter the following code which will inspect DNS packets to see if the domain name contains a unicode character. Any such packets will be dropped.
 
 ```
 package main
