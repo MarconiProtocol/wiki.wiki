@@ -61,7 +61,7 @@ On **Node A**, **Node B** and **Node C** join the new network using the network 
 
 ```
 # mcli -console
-$ $net
+$ $ net
 $ join <0x_NETWORK_ADDRESS>
 ```
 
@@ -122,3 +122,6 @@ In a _separate SSH session_ from where mcli is running on each node
     When testing UDP traffic it's sometimes helpful to disable bandwidth limits
 
     `# iperf3 -c <NODE_A_MARCONI_IP> -u -b 0`
+
+## Step 6 - Background Mode
+For day to day use of the network it's not always practical to maintain open console sessions on each node. Now that the network is configured all of the Marconi components can be run in background mode. [Learn more about running in background mode](https://github.com/MarconiProtocol/wiki/wiki/Background-Mode).
