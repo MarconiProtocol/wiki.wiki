@@ -94,6 +94,8 @@ const(
 )
 ```
 
+Additional details can be found in the [SDK Repository](https://git.marconi.org/marconiprotocol/sdk).
+
 ## Sample Code
 
 The following filter drops all ICMP requests:
