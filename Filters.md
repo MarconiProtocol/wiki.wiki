@@ -24,20 +24,23 @@ One of the most common ways that attackers discover potential targets on the int
 
 # Using a Marconi Filter
 
-1. Create a filters directory
+1. Create a Marconi Network
+    Use the [Setup](https://github.com/MarconiProtocol/wiki/wiki/Setup-Instructions) and [Network Creation](https://github.com/MarconiProtocol/wiki/wiki/Create-A-Network) to create a network.
+
+2. Create a filters directory
 
     ```
     # mkdir /opt/marconi/bin/filters
     ```
 
-2. Download the network filter from the [releases page](https://github.com/MarconiProtocol/wiki/wiki/Releases#network-filters) to the filters directory
+3. Download the network filter from the [releases page](https://github.com/MarconiProtocol/wiki/wiki/Releases#network-filters) to the filters directory
 
     ```
     # cd /opt/marconi/bin/filters
     # wget http://filters.marconi.download/icmp_filter.so
     ```
 
-3. Toggle the filters flag
+4. Toggle the filters flag
 
     ```
     vim /opt/marconi/etc/marconid/config.yml
@@ -45,7 +48,7 @@ One of the most common ways that attackers discover potential targets on the int
 
     Change the `packetFiltersEnabled` flag to true
 
-4. Restart mcli
+5. Restart mcli
 
     If mcli is running, then exit and restart it.
 
