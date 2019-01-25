@@ -93,14 +93,14 @@ Follow the [instructions for using a network filter](https://github.com/MarconiP
 
 ## Step 6 - Verifying the Filter
 
-To validate that the filter is working let's create a two node network where one node (aka **NodePull**) is getting all of it's internet traffic from the other node (aka **NodeProvide**). **NodePull** is the one where the filter is running.
+To validate that the filter is working let's create a two node network where one node (aka **NodePull**) is getting all of it's internet traffic through the other node (aka **NodeProvide**). **NodePull** is the one where the filter is running.
 
 1. Create a Network
     Use the [Setup](https://github.com/MarconiProtocol/wiki/wiki/Setup-Instructions) and [Network Creation](https://github.com/MarconiProtocol/wiki/wiki/Create-A-Network) to create a network using **NodePull**. Then add **NodeProvide** as another node on the network.
 
     The following steps assume that no other nodes are part of the network.
 
-2. Setup **NodePull** to get all of it's internet traffic from **NodeProvide**
+2. Setup **NodePull** to get all of it's internet traffic through **NodeProvide**
     1. If you're SSH'd into **NodePull** you'll want to ensure that you can maintain that connection even though all remaining traffic is being routed through **NodeProvide**
         1. Determine the public IP address of your local machine (the one that's SSH'd to other machines). If you're behind a router then `ifconfig` won't work for this, you can instead visit a site such as http://ifconfig.pw. Call this ${origin_ip}.
         2. On **NodePull** run `route -n` to determine the default gateway. Call this ${gateway}
