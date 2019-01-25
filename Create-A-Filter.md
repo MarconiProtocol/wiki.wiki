@@ -1,8 +1,8 @@
-With Marconi, developers have the ability to create decentralized network security and management applications using smart packet contracts. The following guide demonstrates how a developer an create a smart packet filter which can be deployed across a network.
+With Marconi, developers have the ability to create decentralized network security and management applications using smart packet contracts. The following guide demonstrates how a developer can create a smart packet filter which can be deployed across a network.
 
 ## The Challenge
 
-Many people get phished when they inadvertantly click on a URL which they think is legitimate. Attackers typically create URLs with subtle unicode characters to fool their targets. Let's create a simple filter that blocks any URL with unicode characters. Note that this filter is overly simplistic and will have false positives, but it still demonstrates the capabilites of Marconi Filters.
+Many people get phished when they inadvertently click on a URL which they think is legitimate. Attackers typically create URLs with subtle unicode characters to fool their targets. Let's create a simple filter that blocks any URL with unicode characters. Note that this filter is overly simplistic and will have false positives, but it still demonstrates the capabilites of Marconi Filters.
 
 ## Step 1 - Write the Filter
 
@@ -32,10 +32,10 @@ var Filter domainFilter
 func (t domainFilter) Execute(p gopacket.Packet, response *m_packet_filter.FilterResponse) {
   dnsLayer := p.Layer(layers.LayerTypeDNS)
 
-  // Only inspect DNS packets and ignore everything else                                                                                                                                                                                                                                                                                                                                                                               
+  // Only inspect DNS packets and ignore everything else
   if dnsLayer != nil {
     dns, _ := dnsLayer.(*layers.DNS)
-    // Check for unicode characters in the payload which contains the domain name                                                                                                                                                                                                                                                                                                                                                      
+    // Check for unicode characters in the payload which contains the domain name
     for i := 0; i < len(dns.Questions); i++ {
       s := string(dns.Questions[i].Name)
       if strings.Contains(s, "xn--") {
@@ -99,7 +99,7 @@ To validate that the filter is working let's create a two node network where one
 
 2. Setup **NodePull** to get all of it's internet traffic from **NodeProvide**
     1. If you're SSH'd into **NodePull** you'll want to ensure that you can maintain that connection even though all remaining traffic is being routed through **NodeProvide**
-        1. On the machine that's connected to **NodePull** use `ifconfig` to determine its IP address. Call this ${origin_ip}.
+        1. On the machine that's SSH'd to **NodePull** use `ifconfig` to determine its IP address. If you have a private IP address, then instead visit http://ifconfig.pw to find your public IP. Call this ${origin_ip}.
         2. On **NodePull** run `route -n` to determine the default gateway. Call this ${gateway}
         3. On **NodePull** run `sudo route -v add -net ${origin_ip}/32 netmask 255.255.255.255 gw ${gateway}`
     2. On **NodePull**
@@ -114,4 +114,4 @@ To validate that the filter is working let's create a two node network where one
         4. Run `sudo sysctl -w net.ipv4.ip_forward=1`
 3. Test unicode and non-unicode domains
     1. On **NodePull** run `curl google.com` and observe that the webpage is returned
-    2. On **NodePull** run `curl https://i❤.ws/` and observe that the webpage is NOT returned becuase the DNS packet is dropped by the Marconi Filter
+    2. On **NodePull** run `curl https://i❤.ws/` and observe that the webpage is NOT returned because the DNS packet is dropped by the Marconi Filter
