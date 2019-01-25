@@ -99,7 +99,7 @@ To validate that the filter is working let's create a two node network where one
 
 2. Setting up **NodePull** to get all of it's internet traffic from **NodeProvide** takes a few steps
     1. If you're SSH'd into **NodePull** you'll want to ensure that you can maintain that connection even though all remaining traffic is being routed through **NodeProvide**
-        1. On the machine that's connected to **NodePull** use `ifconfig` to determine its IP address. Call this ${origin_ip}.
+        1. On the machine that's SSH'd to **NodePull** use `ifconfig` (or if you have a private IP address, then visit http://ifconfig.pw to find you're public IP) to determine its IP address. Call this ${origin_ip}.
         2. On **NodePull** run `route -n` to determine the default gateway. Call this ${gateway}
         3. On **NodePull** run `sudo route -v add -net ${origin_ip}/32 netmask 255.255.255.255 gw ${gateway}`
     2. On **NodePull**
