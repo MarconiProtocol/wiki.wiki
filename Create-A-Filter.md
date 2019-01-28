@@ -53,6 +53,8 @@ func (t domainFilter) Execute(p gopacket.Packet, response *m_packet_filter.Filte
 }
 ```
 
+The [appendix](#appendix) includes more details on the [Filter Interface Defintion](#interface).
+
 ## Step 2 - Docker Setup
 
 Filters are implemented as golang plugins. To avoid package dependency mismatches, there is a [build environment docker image](https://hub.docker.com/r/marconiprotocol/build_env_packet_filter) which has all the pre-requisites required to compile a filter. 
@@ -122,7 +124,9 @@ To validate that the filter is working let's create a two node network where one
     2. On **NodePull** run `curl https://i❤.ws/` and observe that the webpage is NOT returned because the DNS packet is dropped by the Marconi Filter
 
 
-# Appendix
+
+
+# APPENDIX
 
 ## Interface
 
