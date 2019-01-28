@@ -23,9 +23,11 @@ Run through the **[setup instructions](https://github.com/MarconiProtocol/wiki/w
 
 Make note of the NodeID for each node since you'll be referencing that later.
 
-## Step 2 - Create A Network
+## Step 2 - Create A Network (Node A)
 
-On **Node A** get the account address
+On **Node A**: 
+
+Get the account address
 ```
 # mcli -console
 $ $ credential
@@ -45,9 +47,11 @@ _Creating a network requires a block confirmation and can sometimes take over a 
 
 This will output a network address. Make note of it since **Node B** and **Node C** will need to join this network later.
 
-## Step 3 - Add Nodes To The Network
+## Step 3 - Add Nodes To The Network (Node A)
 
-On **Node A** use the NodeID's to create a relationship between all nodes in the network. _Reminder: NodeID's always start with "Nx"._
+On **Node A**:
+
+Use the NodeID's to create a relationship between all nodes in the network. _Reminder: NodeID's always start with "Nx"._
 
 ```
 $ peer add_relation <Nx_NODEID_A> <Nx_NODEID_B>
@@ -55,9 +59,11 @@ $ peer add_relation <Nx_NODEID_B> <Nx_NODEID_C>
 $ peer add_relation <Nx_NODEID_C> <Nx_NODEID_A>
 ```
 
-## Step 4 - Join Network
+## Step 4 - Join Network (Node A, Node B & Node C)
 
-On **Node A**, **Node B** and **Node C** join the new network using the network address from Step 2 
+On **Node A**, **Node B** and **Node C**:
+
+Join the new network using the network address from Step 2 
 
 ```
 # mcli -console
