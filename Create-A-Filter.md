@@ -1,5 +1,7 @@
 With Marconi, developers have the ability to create decentralized network security and management applications using smart packet contracts. The following guide demonstrates how a developer can create a smart packet filter which can be deployed across a network.
 
+There's also an [appendix](#appendix) which includes the [Filter Interface Defintion](#interface) and [additional sample code](#sample-code)
+
 ## The Challenge
 
 Many people get phished when they inadvertantly click on a URL which they think is legitimate. Attackers typically fool their targets by creating URLs with subtle unicode characters that make the URL resemble a legitimate URL. Let's create a simple filter that blocks any URL with unicode characters. Note that this filter is overly simplistic, but it still demonstrates the capabilites of Marconi Filters.
@@ -118,3 +120,91 @@ To validate that the filter is working let's create a two node network where one
 3. Test unicode and non-unicode domains
     1. On **NodePull** run `curl google.com` and observe that the webpage is returned
     2. On **NodePull** run `curl https://i❤.ws/` and observe that the webpage is NOT returned because the DNS packet is dropped by the Marconi Filter
+
+
+# Appendix
+
+## Interface
+
+#### Definition
+The filter interface is defined by a single function `Execute` and has two arguments:
+ 1. `gopacket.Packet` ([gopacket godocs](https://godoc.org/github.com/google/gopacket)): the packet received from the net codec. 
+ 2. `m_packet_filter.FilterResponse`: used to return information back to the net codec.
+
+The packet will be dropped or accepted depending on the `Status` set by the filter.
+
+```
+type Filter interface {
+  Execute(gopacket.Packet, *FilterResponse)
+}
+ 
+//  Response that the filter can use to pass information back to the filter manager
+type FilterResponse struct {
+  Msg     string
+  Status  Action
+}
+
+// Either accept or drop a packet that is coming through the filter
+type Action int
+const(
+  ACCEPT Action = iota  // 0
+  DROP                  // 1
+)
+```
+
+Additional details can be found in the [SDK Repository](https://git.marconi.org/marconiprotocol/sdk).
+
+## Sample Code
+
+#### ICMP Filter
+
+The following filter drops all ICMP requests:
+
+```
+package main
+
+import (
+  "github.com/google/gopacket"
+  "github.com/google/gopacket/layers"
+  "git.marconi.org/marconiprotocol/sdk/packet/filter"
+)
+
+type icmpFilter int
+var Filter icmpFilter
+
+func (t icmpFilter) Execute(p gopacket.Packet, response *m_packet_filter.FilterResponse) {
+  if icmpLayer := p.Layer(layers.LayerTypeICMPv4); icmpLayer != nil {
+    response.Msg = "ICMP Traffic"
+    response.Status = m_packet_filter.DROP
+    return
+  }
+  response.Status = m_packet_filter.ACCEPT
+  response.Msg = "accept"
+}
+
+```
+
+#### Bitcoin Traffic Filter
+
+The following filter secures a blockchain network by blocking all non-Bitcoin traffic.
+
+The bitcoin protocol uses TCP port 8333 by default for communication between nodes on the mainnet.   
+Thus creating a filter to allow only packets using the Transmision Control Protocol (TCP) with source or destination port 8333 will ensure only bitcoin traffic is allowed to your node.
+
+```
+func (t btcFilter) Execute(p gopacket.Packet, response *m_packet_filter.FilterResponse) {
+    // Check the packet for TCP information
+    if tcpLayer := p.Layer(layers.LayerTypeTCP); tcpLayer != nil {
+        tcp, _ := tcpLayer.(*layers.TCP)
+        // Check destination or source port is 8333
+        if tcp.DstPort == 8333 || tcp.SrcPort == 8333 {
+            // Set the status to ACCEPT, which informs the net codec to allow the packet to continue through
+            response.Status = m_packet_filter.ACCEPT
+            return
+        }
+    } 
+    // Drop everything else
+    response.Msg = "Dropping non-bitcoin traffic"
+    response.Status = m_packet_filter.DROP
+}
+```
