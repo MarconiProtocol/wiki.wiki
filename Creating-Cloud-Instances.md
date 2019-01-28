@@ -73,17 +73,18 @@ Many people like using AWS because of the extensive suite of products & services
     3. Select the desired machine specifications
     4. Select Ubuntu 16.04 LTS as the "Boot Disk" image
 
-3. Once the VM instance is available, you can access it through the provided browser SSH terminal. After that feel free to create a user and SSH credentials to access the machine
+3. Once the VM instance is available, you can access it through the provided browser SSH terminal.
+    Optional: You can setup SSH key pair to access the instance through a 3rd party app. Click on "Compute Engine" -> "Metadata" in the left side menu and then go to the "SSH Keys" tab to add your public key to an instance.
 
 4. (Optional) By default the VMs are assigned an ephemeral external ip address, if you want to setup a static IP you can reserve one. Refer to the [docs here](https://cloud.google.com/compute/docs/ip-addresses/reserve-static-external-ip-address#reserve_new_static).
 
 5. Create a firewall rule to enable traffic to ports:
     1. Go to https://console.cloud.google.com/networking/firewalls
     2. Click "create firewall rules"
-        * Use IP address "0.0.0.0/0". The "/0" at the end is important.
-        * TCP: 24802, 28902, 10004, 23200, 24000-31919
-        * UDP: 24000-31919
-
+        * Change "Targets" to "All instances in the network"
+        * Set "Source IP ranges" to "0.0.0.0/0". _The "/0" at the end is important._
+        * Under "Protocols and ports" set TCP to: 24802, 28902, 10004, 23200, 24000-31919
+        * Under "Protocols and ports" set UDP to: 24000-31919
     3. Confirm the firewall rules are applied to your instance
         * Goto the "VM instances" page
         * Under the context menu for your instance, select "View Network Details"
@@ -117,7 +118,7 @@ Many people like using AWS because of the extensive suite of products & services
 
 The following steps will use Google K8s to create three servers for testing. Adjust the steps as needed.
 
-1. Install Google SDK https://cloud.google.com/sdk/install
+1. [Install the Google Cloud SDK](https://cloud.google.com/sdk/docs/downloads-apt-get)
 2. Run `gcloud components install kubectl`
 3. Using your Google Cloud account
     1. Run `gcloud auth login`
