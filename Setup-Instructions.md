@@ -31,7 +31,7 @@ _We recommend using a non-root user for the following steps. However, if you cho
 
 
 ```console
-# sudo mkdir -p /opt/marconi && sudo chown $USER.$User /opt/marconi
+# sudo mkdir -p /opt/marconi && sudo chown $USER.$USER /opt/marconi
 ```
 
 Downloaded the binaries and untar them. (The URL is also available on the [releases page](https://github.com/MarconiProtocol/wiki/wiki/Releases).)
