@@ -74,6 +74,7 @@ Many people like using AWS because of the extensive suite of products & services
     4. Select Ubuntu 16.04 LTS as the "Boot Disk" image
 
 3. Once the VM instance is available, you can access it through the provided browser SSH terminal.
+
     Optional: You can setup SSH key pair to access the instance through a 3rd party app. Click on "Compute Engine" -> "Metadata" in the left side menu and then go to the "SSH Keys" tab to add your public key to an instance.
 
 4. (Optional) By default the VMs are assigned an ephemeral external ip address, if you want to setup a static IP you can reserve one. Refer to the [docs here](https://cloud.google.com/compute/docs/ip-addresses/reserve-static-external-ip-address#reserve_new_static).
@@ -118,15 +119,31 @@ Many people like using AWS because of the extensive suite of products & services
 
 The following steps will use Google K8s to create three servers for testing. Adjust the steps as needed.
 
-1. [Install the Google Cloud SDK](https://cloud.google.com/sdk/docs/downloads-apt-get)
-2. Run `gcloud components install kubectl`
-3. Using your Google Cloud account
+1. Configure Google Project
+    _You will need a Google Cloud project even if you are using Kubernetes in a non-Google environment._
+
+    1. Log in to [Google Compute Engine](https://console.cloud.google.com/compute) and create a new project or select an existing project
+    1. Click on "APIs & Services" -> "Library" in the left side menu
+    2. Search for "Kubernetes Engine API" 
+    3. Click "Enable" button
+2. [Install the Google Cloud SDK](https://cloud.google.com/sdk/docs/downloads-apt-get)
+3. Run `gcloud components install kubectl` or `sudo apt-get install kubectl`
+4. Using your Google Cloud account
     1. Run `gcloud auth login`
-    2. Run the following where XXXX is your google project ID `gcloud config set project XXXX`
+    2. Run if you're not using a Google Compute Instance
+        Run `gcloud config set project <PROJECT_ID>` to your Google Project ID
+
+        The project ID is set automatically if you are running a Google Compute instance.
     3. Run `gcloud config set compute/zone us-central1-b`
     4. Run `gcloud container clusters create marconi-cluster --num-nodes=3`
-4. Build the image
-    1. Create a Dockerfile as:
+5. Build the image
+    1. Install & Configure Docker
+        1. [Follow the official documentation to install docker](https://docs.docker.com/install/linux/docker-ce/ubuntu/).
+        2. Confirm docker is successfully installed by running `sudo docker run hello-world`
+        3. Run `gcloud auth configure-docker` to setup docker to [authenticate to the Google Cloud Container Registry](https://cloud.google.com/container-registry/docs/advanced-authentication)
+    1. Create a Dockerfile:
+        Run `vim Dockerfile` and paste the following:
+
         ```
         FROM ubuntu:16.04
 
@@ -143,9 +160,9 @@ The following steps will use Google K8s to create three servers for testing. Adj
         ```
 
     2. Run `export PROJECT_ID="$(gcloud config get-value project -q)"`
-    3. Run `docker build -t gcr.io/${PROJECT_ID}/ubuntu:v1 .`
-    4. Run `docker push gcr.io/${PROJECT_ID}/ubuntu:v1`
-5. Create the k8s instances
+    3. Run `sudo docker build -t gcr.io/${PROJECT_ID}/ubuntu:v1 .`
+    4. Run `sudo docker push gcr.io/${PROJECT_ID}/ubuntu:v1`
+6. Create the k8s instances
     1. Run `kubectl run server --image=gcr.io/${PROJECT_ID}/ubuntup:v1 --port 22`
     2. Run `kubectl scale deployment server --replicas=3`
     3. Run `kubectl get pods` to see something like:
@@ -162,7 +179,7 @@ The following steps will use Google K8s to create three servers for testing. Adj
     5. Now, you can use the password "password" to login to each server: 
 
         `ssh root@localhost -p <PORT_NUMBER>` where <PORT_NUMBER> is 8022, 8122 or 8222
-6. You can now follow steps on the wiki for [creating a network](https://github.com/MarconiProtocol/wiki/wiki/Create-A-Network)
+7. You can now follow steps on the wiki for [creating a network](https://github.com/MarconiProtocol/wiki/wiki/Create-A-Network)
 
 
 
