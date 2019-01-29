@@ -24,7 +24,7 @@ One of the most common ways that attackers discover potential targets on the int
 
 # Using a Marconi Filter
 
-1. Create a Marconi Network
+1. Create a Marconi Network  
     Use the [Setup](https://github.com/MarconiProtocol/wiki/wiki/Setup-Instructions) and [Network Creation](https://github.com/MarconiProtocol/wiki/wiki/Create-A-Network) to create a network.
 
 2. Create a filters directory
