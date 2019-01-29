@@ -59,7 +59,7 @@ The [appendix](#appendix) includes more details on the [Filter Interface Definti
 
 Filters are implemented as golang plugins. To avoid package dependency mismatches, there is a [build environment docker image](https://hub.docker.com/r/marconiprotocol/build_env_packet_filter) which has all the pre-requisites required to compile a filter. 
 
-First, [follow the official documentation to install docker](https://docs.docker.com/install/linux/docker-ce/ubuntu/).
+First, follow the [official documentation to install docker](https://docs.docker.com/install/linux/docker-ce/ubuntu/).
 
 ## Step 3 - Container Setup
 

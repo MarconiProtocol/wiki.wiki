@@ -127,28 +127,17 @@ The following steps will use Google K8s to create three servers for testing. Adj
     1. Click on "APIs & Services" -> "Library" in the left side menu
     2. Search for "Kubernetes Engine API" 
     3. Click "Enable" button
-2. [Install the Google Cloud SDK](https://cloud.google.com/sdk/docs/downloads-apt-get)
-3. Run `gcloud components install kubectl` or `sudo apt-get install kubectl`
-4. Using your Google Cloud account
-    1. Run `gcloud auth login`
-    2. Run if you're not using a Google Compute Instance
-        Run `gcloud config set project <PROJECT_ID>` to your Google Project ID
-
-        The project ID is set automatically if you are running a Google Compute instance.
-    3. Run `gcloud config set compute/zone us-central1-b`
-    4. Run `gcloud container clusters create marconi-cluster --num-nodes=3`
-5. Build the image
-    1. Install & Configure Docker
-        1. [Follow the official documentation to install docker](https://docs.docker.com/install/linux/docker-ce/ubuntu/).
-        2. Confirm docker is successfully installed by running `sudo docker run hello-world`
-        3. Run `gcloud auth configure-docker` to setup docker to [authenticate to the Google Cloud Container Registry](https://cloud.google.com/container-registry/docs/advanced-authentication)
-    1. Create a Dockerfile:
+2. On the you cloud instance
+    1. Install the [Google Cloud SDK](https://cloud.google.com/sdk/docs/downloads-apt-get)
+    2. Install [Docker](https://docs.docker.com/install/linux/docker-ce/ubuntu/)
+    3. Run `gcloud auth configure-docker` to setup docker to [authenticate to the Google Cloud Container Registry](https://cloud.google.com/container-registry/docs/advanced-authentication)
+    4. Create a Dockerfile:
         Run `vim Dockerfile` and paste the following:
 
         ```
         FROM ubuntu:16.04
 
-        RUN apt-get update && apt-get install -y openssh-server
+        RUN apt-get update && apt-get install -y openssh-server curl net-tools iputils-ping
         RUN mkdir /var/run/sshd
         RUN echo 'root:password' | chpasswd
         RUN sed -i 's/PermitRootLogin prohibit-password/PermitRootLogin yes/' /etc/ssh/sshd_config
@@ -156,31 +145,32 @@ The following steps will use Google K8s to create three servers for testing. Adj
         RUN sed 's@session\s*required\s*pam_loginuid.so@session optional pam_loginuid.so@g' -i /etc/pam.d/sshd
         ENV NOTVISIBLE "in users profile"
         RUN echo "export VISIBLE=now" >> /etc/profile
-        EXPOSE 22
+        EXPOSE 22 10004 23200 24802 28902 24000:31919
+        EXPOSE 24000:31919/udp
         CMD ["/usr/sbin/sshd", "-D"]
         ```
-
-    2. Run `export PROJECT_ID="$(gcloud config get-value project -q)"`
-    3. Run `sudo docker build -t gcr.io/${PROJECT_ID}/ubuntu:v1 .`
-    4. Run `sudo docker push gcr.io/${PROJECT_ID}/ubuntu:v1`
-6. Create the k8s instances
-    1. Run `kubectl run server --image=gcr.io/${PROJECT_ID}/ubuntup:v1 --port 22`
-    2. Run `kubectl scale deployment server --replicas=3`
-    3. Run `kubectl get pods` to see something like:
-        ```
-        NAME                         READY     STATUS    RESTARTS   AGE
-        server-574c7ff6b-44l4n       1/1       Running   0          9s
-        server-574c7ff6b-6j4b2       1/1       Running   0          9s
-        server-574c7ff6b-lg69c       1/1       Running   0          19s
-        ```
-    4. Forward ports for each server
-        * Run `kubectl port-forward server-574c7ff6b-44l4n 8022:22`
-        * Run `kubectl port-forward server-574c7ff6b-6j4b2 8122:22`
-        * Run `kubectl port-forward server-574c7ff6b-lg69c 8222:22`
-    5. Now, you can use the password "password" to login to each server: 
-
-        `ssh root@localhost -p <PORT_NUMBER>` where <PORT_NUMBER> is 8022, 8122 or 8222
-7. You can now follow steps on the wiki for [creating a network](https://github.com/MarconiProtocol/wiki/wiki/Create-A-Network)
+    5. Run `export PROJECT_ID="$(gcloud config get-value project -q)"`
+    6. Run `sudo docker build -t gcr.io/${PROJECT_ID}/ubuntu:v1 .`
+    7. Run `sudo docker push gcr.io/${PROJECT_ID}/ubuntu:v1`
+3. In the Google Cloud UI
+    1. Click on "Kubernetes Engine" -> "Clusters" in the left side menu
+        1. Click on "Create cluster"
+        2. Ensure that there are 3 nodes and that there is a minium of 2GB memory for each machine then click "Create"
+    2. Click on "Workloads" in the left side menu
+        1. Click on "Deploy"
+        2. Click on "SELECT" and then choose the docker image that you created earlier
+        3. Click "Continue"
+        4. Specify "ubuntu-1" as the application name and "app" key value
+        5. Click on "DEPLOY"
+    3. On the "Deployment details" page 
+        1. Click on the "ACTIONS" dropdown in the top menu and then click on "Autoscale"
+        2. Set the minimum number of pods to 3 and click "AUTOSCALE"
+        3. There's a "Managed Pods" section which lists all of the pods in this workload. For each of the three pods:
+            1. Click on the name
+            2. Click on "KUBECTL" in the top menu and click on "Exec"
+            3. In the console window replace "-- ls" with "-it -- /bin/bash" and press enter to get a console session to the pod
+    
+4. You can now follow steps on the wiki for [creating a network](https://github.com/MarconiProtocol/wiki/wiki/Create-A-Network)
 
 
 
@@ -201,7 +191,7 @@ The following steps will use Google K8s to create three servers for testing. Adj
 # AWS Lightsail
 
 ### How to create a Lightsail instance
-1. Navigate to AWS Lightsail console
+1. Navigate to the AWS Lightsail console
 2. Create new lightsail instance
     1. Choose platform: linux/unix
     2. Select "OS Only" blueprint "Ubuntu 16.04 LTS"
