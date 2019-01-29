@@ -31,7 +31,7 @@ _We recommend using a non-root user for the following steps. However, if you cho
 
 
 ```console
-# sudo mkdir -p /opt/marconi && sudo chown $USER: /opt/marconi
+# sudo mkdir -p /opt/marconi && sudo chown $USER.$User /opt/marconi
 ```
 
 Downloaded the binaries and untar them. (The URL is also available on the [releases page](https://github.com/MarconiProtocol/wiki/wiki/Releases).)
@@ -43,14 +43,14 @@ Downloaded the binaries and untar them. (The URL is also available on the [relea
 Run mcli in download mode to get all of the required components. 
 
 ```console
-# export PATH=/opt/marconi/bin:$PATH
+# export PATH=$PATH:/opt/marconi/bin
 # mcli --mode=download
 ```
 
 Configure the setuid bit. See [here](https://github.com/MarconiProtocol/wiki/wiki/FAQ#why-is-marconid-using-higher-privilege) for more information on why this is needed.
 
 ```console
-# sudo chown root: bin/marconid_linux_amd64
+# sudo chown root.root bin/marconid_linux_amd64
 # sudo chmod 4755 bin/marconid_linux_amd64 
 ```
 
