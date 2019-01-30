@@ -14,8 +14,9 @@ Backup this file to a safe location.
 
     `mkdir -p /opt/marconi/accounts`
 2. Copy the backed up file to the accounts directory
-
-    `cp ~/SuperSafeBackup/Location/Account_Key-<0x_ACCOUNT_ADDRESS> /opt/marconi/accounts/`
+    ```
+    cp ~/SuperSafeBackup/Location/Account_Key-<0x_ACCOUNT_ADDRESS> /opt/marconi/accounts/
+    ```
 3. Launch mcli and export the account so it can be used
     ```
     # mcli -console
