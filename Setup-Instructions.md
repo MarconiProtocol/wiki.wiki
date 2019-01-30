@@ -90,12 +90,12 @@ Switch to the `process` mode to start all of the required components.
 $ $ process
 ```
 
-Start the Marconi components using the new account and nodeID. Note that `run_middleware` can take up to 15 seconds to run.
+Start the Marconi components using the new account and nodeID. Note that `run middleware` can take up to 15 seconds to run.
 
 ```
-$ run_gmeth
-$ run_middleware
-$ run_marconid
+$ run gmeth
+$ run middleware
+$ run marconid
 ```
 
 ## Step 4 - Fund Account

@@ -56,9 +56,9 @@ One of the most common ways that attackers discover potential targets on the int
     $ exit
     # mcli -console
     $ $ process
-    $ run_gmeth
-    $ run_middleware
-    $ run_marconid
+    $ run gmeth
+    $ run middleware
+    $ run marconid
     ```
 
     If you run into any issues enabling or disabling the filters please see the [FAQ](https://github.com/MarconiProtocol/wiki/wiki/FAQ#network-filters)

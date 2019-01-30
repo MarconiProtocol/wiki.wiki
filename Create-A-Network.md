@@ -76,9 +76,9 @@ Launch all Marconi components on **Node A**, **Node B** and **Node C** if they a
 ```
 # mcli -console
 $ $ process
-$ run_gmeth
-$ run_middleware
-$ run_marconid
+$ run gmeth
+$ run middleware
+$ run marconid
 ```
 
 It can take up to a minute or two for all of the mPipes to be established across the nodes.

@@ -47,12 +47,12 @@ If you've received a confirmation from testnet@marconi.org that you have marcos 
 ```
 # mcli -console
 $ $ process
-$ run_gmeth
+$ run gmeth
 $ $ credential
 $ account balance <0x_ACCOUNT_ADDRESS>
 ```
 
-If you still don't have any marcos please wait a few minutes and try again. It can sometimes take 10-15 minutes after initiating "run_gmeth" before you connect to Marconi peers and start syncing blocks.
+If you still don't have any marcos please wait a few minutes and try again. It can sometimes take 10-15 minutes after initiating "run gmeth" before you connect to Marconi peers and start syncing blocks.
 If you've waited 15 minutes and still don't have any marcos, you can see if geth has connected to any marconi peers and is properly syncing blocks.
 
 In _a different console window_ from where mcli and gmeth are running launch the geth console
@@ -67,7 +67,7 @@ Run the following commands
 # admin.peers
 ```
 
-If eth.blockNumber is zero or admin.peers is empty then no blocks have synced. Sometimes it can take 10-15 minutes after initiating the "run_gmeth" command in mcli before your node connects to peers and syncs blocks.
+If eth.blockNumber is zero or admin.peers is empty then no blocks have synced. Sometimes it can take 10-15 minutes after initiating the "run gmeth" command in mcli before your node connects to peers and syncs blocks.
 
 
 # Platform
@@ -107,17 +107,17 @@ If `mcli` crashes then gmeth, middlware or marconid may get in an unexpected sta
 ```
 # mcli -console
 $ $ process
-$ stop_gmeth
-$ stop_middleware
-$ stop_marconid
+$ stop gmeth
+$ stop middleware
+$ stop marconid
 ```
 
 Once all of those processes are cleaned up you can attempt to restart them:
 
 ```
-$ run_gmeth
-$ run_middleware
-$ run_marconid
+$ run gmeth
+$ run middleware
+$ run marconid
 ```
 
 ### I'm seeing weird behavior and errors saying `Invalid JSON RPC Response: ""`. What do I do?
@@ -157,8 +157,8 @@ Restart mcli
 ```
 # mcli -console
 $ $ process
-$ run_gmeth
-$ run_middleware
-$ run_marconid
+$ run gmeth
+$ run middleware
+$ run marconid
 ```
 The Network Filters should now be enabled/disabled based on the what's deployed in the "filters" directory and the flag in `/opt/marconi/etc/marconid/config.yml`.
