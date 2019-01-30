@@ -75,7 +75,7 @@ This will display your account address. Make a note of this as it will be needed
 Generate a set of public and private keys for a node.
 
 ```
-$ key generate <0x_ACCOUNT_ADDRESS> use
+$ key generate <0x_ACCOUNT_ADDRESS>
 ```
 
 This will also output the **nodeID**. Note that NodeId's always start with "Nx" to help differentiate them from account addresses and network addresses. Make note of this as it will be used for tasks like adding a node to a network. 
