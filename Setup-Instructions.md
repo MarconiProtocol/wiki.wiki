@@ -70,7 +70,7 @@ $ account create
 ```
 This will display your account address. Make a note of this as it will be needed for tasks like creating a network.
 
-**_WARNING: Remember the password used to create your account since it cannot be recovered if forgotten._**
+**_WARNING: Remember the password used to create your account since it cannot be recovered if forgotten. It's good practice to [create a backup](https://github.com/MarconiProtocol/wiki/wiki/Account-Backup-Restore) if this isn't a test account._**
 
 Generate a set of public and private keys for a node.
 

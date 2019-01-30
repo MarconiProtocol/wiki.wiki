@@ -24,6 +24,7 @@ Here are several primers to get you going:
 ### Credential Management
 * [Create Account](https://github.com/MarconiProtocol/wiki/wiki/Credential-Management#creating-a-new-account)
 * [Fund Account](https://github.com/MarconiProtocol/wiki/wiki/Credential-Management#fund-account)
+* [Backup & Restore Account](https://github.com/MarconiProtocol/wiki/wiki/Account-Backup-Restore)
 * [Other Helpful Commands](https://github.com/MarconiProtocol/wiki/wiki/Credential-Management#unlocking-a-new-account)
 
 ### Network Management
