@@ -207,3 +207,31 @@ The following steps will use Google K8s to create three servers for testing. Adj
           * UDP: 24000-31919
 3. Repeat Step 2 for all Lightsail instances you want as part of the network.
 4. SSH into the instances using the SSH key specified for the instances with user "ubuntu". You can now follow steps on the wiki for [creating a network](https://github.com/MarconiProtocol/wiki/wiki/Create-A-Network)
+
+
+# Alicloud
+
+### How to create a Alicloud instance
+1. Navigate to the [Alibaba Cloud](https://alibabacloud.com) console
+2. Create Instance
+    1. Click on "Elastic Compute Service" in the left side menu
+    2. Click on "Create Instance"
+    3. Click on the "Custom" tab at the top
+    4. Click on "Pay-As-You-Go".
+    5. Any of the "Entry-Level (Shared)" instances that have more than 2GB of memory should be sufficient
+    6. Set the number of target units to 3
+    7. Select Public Image Ubuntu 16.04 64bit
+    8. Click on "Next: Networking"
+3. Click on "Create Security Group"
+    1. On the new page click on "Create Security Group"
+    2. Name your security group "Marconi Testnet" and then click "Create"
+    3. Click on "Create Rules Now" and create firewall rules to open ingress traffic for all of the following ports:
+      * TCP: 10004, 23200, 24802, 28902, 24000-31919, 22
+      * UDP: 24000-31919
+4. Back on the "Elastic Compute Service" page click on "Select Security Group" and select the newly created group
+5. Click on "Next: System Configuration"
+  1. Set a password or keypair for authentication.
+5. Click on "Preview" in the bottom of the window
+6. Accept the TOS and then Click on "Create Instance"
+7. You can now follow steps on the wiki for [creating a network](https://github.com/MarconiProtocol/wiki/wiki/Create-A-Network)
+
