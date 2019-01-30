@@ -107,17 +107,9 @@ If `mcli` crashes then gmeth, middlware or marconid may get in an unexpected sta
 ```
 # mcli -console
 $ $ process
-$ stop gmeth
-$ stop middleware
-$ stop marconid
-```
-
-Once all of those processes are cleaned up you can attempt to restart them:
-
-```
-$ run gmeth
-$ run middleware
-$ run marconid
+$ restart gmeth
+$ restart middleware
+$ restart marconid
 ```
 
 ### I'm seeing weird behavior and errors saying `Invalid JSON RPC Response: ""`. What do I do?
