@@ -155,7 +155,9 @@ The following steps will use Google K8s to create three servers for testing. Adj
 3. In the Google Cloud UI
     1. Click on "Kubernetes Engine" -> "Clusters" in the left side menu
         1. Click on "Create cluster"
-        2. Ensure that there are 3 nodes and that there is a minium of 2GB memory for each machine then click "Create"
+        2. Set "Number of nodes" to 3
+        3. Set "Machine type" to "2vCPU with 7.5GB memory dropdown" or greater
+        4. Click "Create"
     2. Click on "Workloads" in the left side menu
         1. Click on "Deploy"
         2. Click on "SELECT" and then choose the docker image that you created earlier
