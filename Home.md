@@ -53,6 +53,7 @@ Coming Soon...
 * [Block Explorer](https://explorer.testnet.marconi.org/)
 * [White Paper](https://docsend.com/view/5zragmb)
 * [Blog](https://medium.com/marconiprotocol)
+* [Telegram](https://t.me/marconiprotocol)
 * [Mailing List](https://marconi.org/?loadJoinModal=true)
 * [FAQ](https://github.com/MarconiProtocol/wiki/wiki/FAQ)
 * [Technical Support](https://github.com/MarconiProtocol/wiki/wiki/Technical-Support)

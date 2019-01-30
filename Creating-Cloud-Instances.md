@@ -199,7 +199,7 @@ The following steps will use Google K8s to create three servers for testing. Adj
     2. Select "OS Only" blueprint "Ubuntu 16.04 LTS"
     3. Use existing or create new SSH key and upload to use with instance.
     4. Choose instance: $5 plan (1GB ram, 1v cpu, 40GB ssd, 2TB transfer) or higher
-    5. Review and click on "create instance"
+    5. Review and click on "Create Instance"
     6. Configure ports to open once the instance is created.
       1. Click on the newly created instance, and go to its "networking" tab
       2. Add the following firewall rules to open the required ports and save
@@ -213,25 +213,23 @@ The following steps will use Google K8s to create three servers for testing. Adj
 
 ### How to create a Alicloud instance
 1. Navigate to the [Alibaba Cloud](https://alibabacloud.com) console
-2. Create Instance
-    1. Click on "Elastic Compute Service" in the left side menu
-    2. Click on "Create Instance"
-    3. Click on the "Custom" tab at the top
-    4. Click on "Pay-As-You-Go".
-    5. Any of the "Entry-Level (Shared)" instances that have more than 2GB of memory should be sufficient
-    6. Set the number of target units to 3
-    7. Select Public Image Ubuntu 16.04 64bit
-    8. Click on "Next: Networking"
+2. Click on "Elastic Compute Service" in the left side menu
+    1. Click on "Create Instance"
+    2. Click on the "Custom" tab at the top
+    3. Click on "Pay-As-You-Go".
+    4. Select any of the "Entry-Level (Shared)" instances that have more than 2GB of memory
+    5. Set the number of target units to 3
+    6. Select Public Image Ubuntu 16.04 64bit
+    7. Click on "Next: Networking"
 3. Click on "Create Security Group"
     1. On the new page click on "Create Security Group"
     2. Name your security group "Marconi Testnet" and then click "Create"
-    3. Click on "Create Rules Now" and create firewall rules to open ingress traffic for all of the following ports:
+    3. Click on "Create Rules Now" and to open ingress traffic for the following ports:
       * TCP: 10004, 23200, 24802, 28902, 24000-31919, 22
       * UDP: 24000-31919
 4. Back on the "Elastic Compute Service" page click on "Select Security Group" and select the newly created group
 5. Click on "Next: System Configuration"
-  1. Set a password or keypair for authentication.
-5. Click on "Preview" in the bottom of the window
+    1. Set a password or create a keypair for authentication
+    2. Click on "Preview" in the bottom of the window
 6. Accept the TOS and then Click on "Create Instance"
 7. You can now follow steps on the wiki for [creating a network](https://github.com/MarconiProtocol/wiki/wiki/Create-A-Network)
-
