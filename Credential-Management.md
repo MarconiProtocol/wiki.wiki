@@ -27,7 +27,7 @@ Please confirm the password:
 0x51Cf1a31fD3A81412F16562067Cf6FB64DfB3B90
 ```
 
-After creating an account it's good practice to [create a backup](https://github.com/MarconiProtocol/wiki/wiki/Account-Backup-Restore) if this isn't a test account.
+After creating an account it's good practice to [create a backup](https://github.com/MarconiProtocol/wiki/wiki/Account-Backup-and-Restore) if this isn't a test account.
 
 ## Unlock Account
 
