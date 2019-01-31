@@ -146,9 +146,6 @@ If the systemtime for each node is more than 10 seconds out of sync the packets 
 
 # Network Filters
 
-### How can I create my own filters?
-Please request access by emailing testnet @marconi.org
-
 ### I can't enable/disable the network filters
 In some cases the network state may need some additional cleanup when restarting `mcli`. If you have toggled the `packetFiltersEnabled` flag in `/opt/marconi/etc/marconid/config.yml` then run the following on each node before restarting `mcli`.
 
