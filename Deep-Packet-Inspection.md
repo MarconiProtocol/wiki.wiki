@@ -4,7 +4,7 @@ Deep Packet Inspection is the science (and art) of examining a network packet's 
 
 This transformation process (known as [marshalling](https://en.wikipedia.org/wiki/Marshalling_(computer_science)) and unmarshalling) is very complex and we won't go into the details of it here, but it involves using tools like [Wireshark](https://www.wireshark.org/) to manually analyze byte data then developing functions that transform individual bytes into analyzable objects. [gopacket](https://godoc.org/github.com/google/gopacket) provides libraries for unmarshalling the more common pieces of information in a packet.
 
-Once the raw byte data has been unmarshalled the resulting objects can be analyzed to determine the actual contents and appropriate action can be taken as needed. The unique characteristics of the packet that help identify it are known as a "[signature](https://www.networkcomputing.com/networking/using-wireshark-identify-application-signatures)".
+Once the raw byte data has been unmarshalled the resulting objects can be analyzed to help determine the actual contents and appropriate action can be taken as needed. The unique characteristics or patterns of a packet that help identify it are known as a "[signature](https://www.networkcomputing.com/networking/using-wireshark-identify-application-signatures)".
 
 The following is an abbreviated example that demonstrates how the Marconi Protocol provides robust access to network packets for deep packet inspection and signature creation. For brevity, it assumes a working knowledge of network programming and that the reader can unmarshall packets as needed.
 
