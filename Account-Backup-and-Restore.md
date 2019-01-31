@@ -2,7 +2,7 @@ Backing up your credentials is always a good idea since there is no way to recov
 
 ## Backup
 
-All account information is stored in the `/opt/marconi/accounts` directory in a file called `Account_Key-<0x_ACCOUNT_ADDRESS`.
+All account information is stored in the `/opt/marconi/accounts` directory in a file called `Account_Key-<0x_ACCOUNT_ADDRESS>`.
 
 Backup this file to a safe location.
 
