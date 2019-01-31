@@ -12,16 +12,16 @@ Create a network and output the network contract address. This action requires m
 
 _Example:_
 ```
-# mcli -console
-$ $ net
-$ create
+$ mcli -console
+> j net
+> create
 ```
 
 To create a network AND use it with the current machine pass the `use` parameter at the end of the command.
 
 _Example:_
 ```
-$ create use
+> create use
 ```
 
 ## Use A Network
@@ -32,9 +32,9 @@ Specify a network for use with future network commands like `peer add_relation`
 
 _Example:_
 ```
-# mcli -console
-$ $ net
-$ use 0xa660fF4B0be3669B926a2FC160C114CE7a5C4664
+$ mcli -console
+> j net
+> use 0xa660fF4B0be3669B926a2FC160C114CE7a5C4664
 Using network contract:
 0xa660fF4B0be3669B926a2FC160C114CE7a5C4664
 ```
@@ -47,9 +47,9 @@ Join the specified network.
 
 _Example:_
 ```
-# mcli -console
-$ $ net
-$ join 0xa660fF4B0be3669B926a2FC160C114CE7a5C4664
+$ mcli -console
+> j net
+> join 0xa660fF4B0be3669B926a2FC160C114CE7a5C4664
 Successfully updated networkContractAddress in config.yml 0xa660fF4B0be3669B926a2FC160C114CE7a5C4664
 ```
 
@@ -61,9 +61,9 @@ Display network info including which peers are in the network and the account ad
 
 _Example:_
 ```
-# mcli -console
-$ $ net
-$ info 0x23369304a69B468b619298806655810bc783DD57
+$ mcli -console
+> j net
+> info 0x23369304a69B468b619298806655810bc783DD57
 Network Info:
 Contract Address               0x23369304a69B468b619298806655810bc783DD57
 Admin                          0x7c3031E6F4E28d3CeeF5B4a452499cDD0E71a803
@@ -83,10 +83,10 @@ The network needs to be set via `use` before this command can be run.
 
 _Example:_
 ```
-# mcli -console
-$ $ net
-$ use 0x23369304a69B468b619298806655810bc783DD57
-$ delete 0xa660fF4B0be3669B926a2FC160C114CE7a5C4664
+$ mcli -console
+> j net
+> use 0x23369304a69B468b619298806655810bc783DD57
+> delete 0xa660fF4B0be3669B926a2FC160C114CE7a5C4664
 ```
 
 # Peer Commands
@@ -101,10 +101,10 @@ The network needs to be set via `use` before this command can be run.
 
 _Example:_
 ```
-# mcli -console
-$ $ net
-$ use 0x23369304a69B468b619298806655810bc783DD57
-$ peer add Nx0a150e819460d8b9ec0aac551acbbf38c2bfcf4b
+$ mcli -console
+> j net
+> use 0x23369304a69B468b619298806655810bc783DD57
+> peer add Nx0a150e819460d8b9ec0aac551acbbf38c2bfcf4b
 ```
 
 ## Add Peer Relation
@@ -117,10 +117,10 @@ The network needs to be set via `use` before this command can be run.
 
 _Example:_
 ```
-# mcli -console
-$ $ net
-$ use 0x23369304a69B468b619298806655810bc783DD57
-$ peer add_relation Nx0a150e819460d8b9ec0aac551acbbf38c2bfcf4b Nx1abe2b6e2de5414fa1014882caa943afe57298cd
+$ mcli -console
+> j net
+> use 0x23369304a69B468b619298806655810bc783DD57
+> peer add_relation Nx0a150e819460d8b9ec0aac551acbbf38c2bfcf4b Nx1abe2b6e2de5414fa1014882caa943afe57298cd
 ```
 
 ## Get Peer Relations
@@ -133,10 +133,10 @@ The network needs to be set via `use` before this command can be run.
 
 _Example:_
 ```
-# mcli -console
-$ $ net
-$ use 0x23369304a69B468b619298806655810bc783DD57
-$ peer relations Nx4869aa87208d3aa107da0f36609957c34a046a9d
+$ mcli -console
+> j net
+> use 0x23369304a69B468b619298806655810bc783DD57
+> peer relations Nx4869aa87208d3aa107da0f36609957c34a046a9d
 Retrieved peers:
 Peer0                              Nx0a150e819460d8b9ec0aac551acbbf38c2bfcf4b
 Peer1                              Nx1abe2b6e2de5414fa1014882caa943afe57298cd
@@ -152,10 +152,10 @@ The network needs to be set via `use` before this command can be run.
 
 _Example:_
 ```
-# mcli -console
-$ $ net
-$ use 0x23369304a69B468b619298806655810bc783DD57
-$ peer info Nx0a150e819460d8b9ec0aac551acbbf38c2bfcf4b
+$ mcli -console
+> j net
+> use 0x23369304a69B468b619298806655810bc783DD57
+> peer info Nx0a150e819460d8b9ec0aac551acbbf38c2bfcf4b
 Peer Info:
 Network Id                                                             12
 IP                                                         10.27.16.10/24
@@ -175,8 +175,8 @@ The network needs to be set via `use` before this command can be run.
 
 _Example:_
 ```
-# mcli -console
-$ $ net
-$ use 0x23369304a69B468b619298806655810bc783DD57
-$ peer remove Nx4869aa87208d3aa107da0f36609957c34a046a9d
+$ mcli -console
+> j net
+> use 0x23369304a69B468b619298806655810bc783DD57
+> peer remove Nx4869aa87208d3aa107da0f36609957c34a046a9d
 ```

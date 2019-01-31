@@ -1,10 +1,10 @@
-You can use the following steps to setup Marconi on a machine you'd like to connect to a Marconi Network. 
+You can use the following steps to setup Marconi on a machine you'd like to connect to a Marconi Network.
 
 ## Minimum Requirements
 
 **Operating System**
 
-Ubuntu 16.04; Cent OS 7 support will be coming in the near future. 
+Ubuntu 16.04; Cent OS 7 support will be coming in the near future.
 
 **Memory**
 * 2GB of memory
@@ -26,33 +26,33 @@ If you don't have machines that you'd like to connect or if you want some additi
 
 ## Step 1 - Install Software
 
-Create the directories for the Marconi components. 
+Create the directories for the Marconi components.
 
 _We recommend using a non-root user for the following steps. However, if you choose to use the "root" user you'll need to make sure you're always using "root" (or `sudo` with a non-"root" user) for the entire setup process AND every time you run `mcli`._
 
 
 ```console
-# sudo mkdir -p /opt/marconi && sudo chown $USER:$USER /opt/marconi
+$ sudo mkdir -p /opt/marconi && sudo chown $USER:$USER /opt/marconi
 ```
 
 Downloaded the binaries and untar them. (The URL is also available on the [releases page](https://github.com/MarconiProtocol/wiki/wiki/Releases).)
 
 ```console
-# cd /opt/marconi && curl -L https://marconi.download | tar -xz
+$ cd /opt/marconi && curl -L https://marconi.download | tar -xz
 ```
 
-Run mcli in download mode to get all of the required components. 
+Run mcli in download mode to get all of the required components.
 
 ```console
-# export PATH=$PATH:/opt/marconi/bin
-# mcli --mode=download
+$ export PATH=$PATH:/opt/marconi/bin
+$ mcli --mode=download
 ```
 
 Configure the setuid bit. See [here](https://github.com/MarconiProtocol/wiki/wiki/FAQ#why-is-marconid-using-higher-privilege) for more information on why this is needed.
 
 ```console
-# sudo chown root:root bin/marconid_linux_amd64
-# sudo chmod 4755 bin/marconid_linux_amd64 
+$ sudo chown root:root bin/marconid_linux_amd64
+$ sudo chmod 4755 bin/marconid_linux_amd64
 ```
 
 ## Step 2 - Create Account & Node ID
@@ -60,14 +60,14 @@ Configure the setuid bit. See [here](https://github.com/MarconiProtocol/wiki/wik
 Launch mcli
 
 ```
-# mcli -console
+$ mcli -console
 ```
 
-You're now in the `home` mode and will need to switch to the `credential` mode to create an account. [Learn more about command line modes](https://github.com/MarconiProtocol/wiki/wiki/Command-Line-Modes).
+You're now in the `home` mode and will need to jump to the `credential` mode to create an account. [Learn more about command line modes](https://github.com/MarconiProtocol/wiki/wiki/Command-Line-Modes).
 
 ```
-$ $ credential
-$ account create
+> j credential
+> account create
 ```
 This will display your account address. Make a note of this as it will be needed for tasks like creating a network.
 
@@ -76,25 +76,25 @@ This will display your account address. Make a note of this as it will be needed
 Generate a set of public and private keys for a node.
 
 ```
-$ key generate <0x_ACCOUNT_ADDRESS>
+> key generate <0x_ACCOUNT_ADDRESS>
 ```
 
 This will also output the **nodeID**. Note that NodeId's always start with "Nx" to help differentiate them from account addresses and network addresses. Make note of this as it will be used for tasks like adding a node to a network.
 
 ## Step 3 - Run Components
 
-Switch to the `process` mode to start all of the required components.
+Jump to the `process` mode to start all of the required components.
 
 ```
-$ $ process
+> j process
 ```
 
 Start the Marconi components using the new account and nodeID. Note that `run middleware` can take up to 15 seconds to run.
 
 ```
-$ run gmeth
-$ run middleware
-$ run marconid
+> run gmeth
+> run middleware
+> run marconid
 ```
 
 ## Step 4 - Fund Account

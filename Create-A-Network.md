@@ -29,9 +29,9 @@ On **Node A**:
 
 Get the account address
 ```
-# mcli -console
-$ $ credential
-$ account list
+$ mcli -console
+> j credential
+> account list
 ```
 
 This will display a list of all the available accounts.
@@ -39,9 +39,9 @@ This will display a list of all the available accounts.
 Unlock that account and then create a network. _The account will automatically re-lock after thirty minutes._
 
 ```
-$ account unlock <0x_ACCOUNT_ADDRESS>
-$ $ net
-$ create use
+> account unlock <0x_ACCOUNT_ADDRESS>
+> j net
+> create use
 ```
 _Creating a network requires a block confirmation and can sometimes take over a minute._
 
@@ -54,9 +54,9 @@ On **Node A**:
 Use the NodeID's to create a relationship between all nodes in the network. _Reminder: NodeID's always start with "Nx"._
 
 ```
-$ peer add_relation <Nx_NODEID_A> <Nx_NODEID_B>
-$ peer add_relation <Nx_NODEID_B> <Nx_NODEID_C>
-$ peer add_relation <Nx_NODEID_C> <Nx_NODEID_A>
+> peer add_relation <Nx_NODEID_A> <Nx_NODEID_B>
+> peer add_relation <Nx_NODEID_B> <Nx_NODEID_C>
+> peer add_relation <Nx_NODEID_C> <Nx_NODEID_A>
 ```
 
 ## Step 4 - Join Network (Node A, Node B & Node C)
@@ -66,19 +66,19 @@ On **Node A**, **Node B** and **Node C**:
 Join the new network using the network address from Step 2 
 
 ```
-# mcli -console
-$ $ net
-$ join <0x_NETWORK_ADDRESS>
+$ mcli -console
+> j net
+> join <0x_NETWORK_ADDRESS>
 ```
 
 Launch all Marconi components on **Node A**, **Node B** and **Node C** if they aren't already running from before.
 
 ```
-# mcli -console
-$ $ process
-$ run gmeth
-$ run middleware
-$ run marconid
+$ mcli -console
+> j process
+> run gmeth
+> run middleware
+> run marconid
 ```
 
 It can take up to a minute or two for all of the mPipes to be established across the nodes.
@@ -90,13 +90,13 @@ Without any additional hardware the Marconi Protocol created a flat network wher
 ### Ping
 In a _separate SSH session_ connect to **Node A** and check for the internal Marconi IP
 
-`# ifconfig`
+`$ ifconfig`
 
 Look for the interface named "mb42" and note the IP address. Marconi nodes use the `10.27.16.XXX` IP address range. If you see a `10.42.0.XXX` address please wait a little longer as this is just used for startup.
 
 In a _separate SSH session_ connect to **Node B** and ping internal Marconi IP for **Node A**
 
-`# ping <IP address>`
+`$ ping <IP address>`
 
 You can repeat this process with **Node C**.
 
@@ -113,21 +113,21 @@ In a _separate SSH session_ from where mcli is running on each node
 
 2. On **Node A** set it as the iperf3 server
 
-    `# iperf3 -s`
+    `$ iperf3 -s`
 
 3. On **Node B** send traffic to **Node A** using iperf3
 
     For testing TCP traffic run
 
-    `# iperf3 -c <NODE_A_MARCONI_IP>`
+    `$ iperf3 -c <NODE_A_MARCONI_IP>`
 
     For testing UDP traffic run
 
-    `# iperf3 -c <NODE_A_MARCONI_IP> -u`
+    `$ iperf3 -c <NODE_A_MARCONI_IP> -u`
 
     When testing UDP traffic it's sometimes helpful to disable bandwidth limits
 
-    `# iperf3 -c <NODE_A_MARCONI_IP> -u -b 0`
+    `$ iperf3 -c <NODE_A_MARCONI_IP> -u -b 0`
 
 ## Step 6 - Background Mode
 For day to day use of the network it's not always practical to maintain open console sessions on each node. Now that the network is configured all of the Marconi components can be run in background mode. [Learn more about running in background mode](https://github.com/MarconiProtocol/wiki/wiki/Background-Mode).

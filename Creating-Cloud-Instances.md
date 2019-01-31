@@ -40,7 +40,7 @@ We recommend using OVH as it is a cheaper alternative to AWS, but still offers a
 
 
 # AWS
-Many people like using AWS because of the extensive suite of products & services that are offered or because they are already setup with AWS. Marconi also works great with AWS, but only with internal Amazon IP addresses. Marconi support for external facing public IPs will be coming shortly.
+Many people like using AWS because of the extensive suite of products & services that are offered or because they are already setup with AWS. You can follow the steps below to deploy an AWS instance.
 
 ### How to create a AWS instance
 1. Navigate to the AWS EC2 Console
@@ -61,6 +61,8 @@ Many people like using AWS because of the extensive suite of products & services
 3. Repeat Step 2 for all instances you want to be part of the network
     1. When configuring the security group you can specify the existing "marconi-testnet" group instead of recreating the firewall rule for each instance
 4. You can now follow steps on the wiki for [creating a network](https://github.com/MarconiProtocol/wiki/wiki/Create-A-Network)
+
+Please note Amazon has it's own NAT system for assigning public IP address. This means there are challenges when trying to connect different data centers or regions together. We have worked around this and support external IP address with Amazon instances & cloud providers using OpenStack. We'll be adding support in the near future for connecting instances between different Amazon regions
 
 # Google Compute Engine
 

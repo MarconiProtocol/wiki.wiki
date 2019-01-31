@@ -5,15 +5,15 @@ mcli has three different modes for issuing commands:
 * **net** - Network Mode is for creating and managing Marconi networks. [Learn more about Network Management](https://github.com/MarconiProtocol/wiki/wiki/Network-Management).
 * **process** - Process Mode which is for launching and stopping Marconi components
 
-## Changing Modes
-To change modes type `$` and the name of the mode you want to switch to. 
+## Jumping Between Modes
+Type `j` and the name of the mode you want to switch to.
 
 ## Example Usage
 
-Launch mcli and switch to Credential Mode to create an account
+Launch mcli and jump to Credential Mode to create an account
 
 ```
-# mcli -console
-$ $ credential
-$ account create
+$ mcli -console
+> j credential
+> account create
 ```

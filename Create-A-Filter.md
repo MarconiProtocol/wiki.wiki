@@ -77,8 +77,8 @@ $ docker run -it -v /filter_src:/docker_filter_src marconiprotocol/build_env_pac
 In the Docker container go to your mounted filter source directory and build the plugin. The compiled filter has a ".so" extension.
 
 ```
-# cd /docker_filter_src
-# go build -v -buildmode=plugin -o unicode_filter.so unicode_filter.go
+$ cd /docker_filter_src
+$ go build -v -buildmode=plugin -o unicode_filter.so unicode_filter.go
 ```
 
 ## Step 5 - Deploy
@@ -86,9 +86,9 @@ Once your filter has compiled successfully you can exit the container and deploy
 
 
 ```
-# exit
-# mkdir /opt/marconi/bin/filters
-# cp /filter_src/unicode_filter.so /opt/marconi/bin/filters/
+$ exit
+$ mkdir /opt/marconi/bin/filters
+$ cp /filter_src/unicode_filter.so /opt/marconi/bin/filters/
 ```
 
 ## Step 5 - Enabling the filter

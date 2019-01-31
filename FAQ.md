@@ -25,9 +25,9 @@ Unfortunately we do not store any passwords so there’s no way to reset your pa
 ### How can I find my account address?
 Run the following:
 ```
-# mcli -console
-$ $ credential
-$ account list
+$ mcli -console
+> j credential
+> account list
 ```
 
 ### I can’t access my account or my account is not responsive.
@@ -45,11 +45,11 @@ See instructions for funding your account [here](https://github.com/MarconiProto
 ### I was told I should have Marcos but don't see them
 If you've received a confirmation from testnet@marconi.org that you have marcos check your balance using mcli
 ```
-# mcli -console
-$ $ process
-$ run gmeth
-$ $ credential
-$ account balance <0x_ACCOUNT_ADDRESS>
+$ mcli -console
+> j process
+> run gmeth
+> j credential
+> account balance <0x_ACCOUNT_ADDRESS>
 ```
 
 If you still don't have any marcos please wait a few minutes and try again. It can sometimes take 10-15 minutes after initiating "run gmeth" before you connect to Marconi peers and start syncing blocks.
@@ -57,14 +57,14 @@ If you've waited 15 minutes and still don't have any marcos, you can see if geth
 
 In _a different console window_ from where mcli and gmeth are running launch the geth console
 ```
-# export PATH=$PATH:/opt/marconi/bin
-# gmeth attach /opt/marconi/etc/meth/datadir/geth.ipc
+$ export PATH=$PATH:/opt/marconi/bin
+$ gmeth attach /opt/marconi/etc/meth/datadir/geth.ipc
 ```
 
 Run the following commands
 ```
-# eth.blockNumber
-# admin.peers
+$ eth.blockNumber
+$ admin.peers
 ```
 
 If eth.blockNumber is zero or admin.peers is empty then no blocks have synced. Sometimes it can take 10-15 minutes after initiating the "run gmeth" command in mcli before your node connects to peers and syncs blocks.
@@ -105,11 +105,11 @@ mPipe performance should be sufficient for most applications, but is currently m
 If `mcli` crashes then gmeth, middlware or marconid may get in an unexpected state. To reset this you can use `mcli` to reset residual state:
 
 ```
-# mcli -console
-$ $ process
-$ restart gmeth
-$ restart middleware
-$ restart marconid
+$ mcli -console
+> j process
+> restart gmeth
+> restart middleware
+> restart marconid
 ```
 
 ### I'm seeing weird behavior and errors saying `Invalid JSON RPC Response: ""`. What do I do?
@@ -128,29 +128,29 @@ In some cases the network state may need some additional cleanup when restarting
 
 Quit `mcli`
 ```
-$ exit
+> exit
 ```
 
 Install bridge-utils
 
 ```
-# sudo apt update
-# sudo apt install bridge-utils
+$ sudo apt update
+$ sudo apt install bridge-utils
 ```
 
 Manually clean up the Marconi bridge
 
 ```
-# sudo ifconfig mb42 down
-# sudo brctl delbr mb42
+$ sudo ifconfig mb42 down
+$ sudo brctl delbr mb42
 ```
 
 Restart mcli
 ```
-# mcli -console
-$ $ process
-$ run gmeth
-$ run middleware
-$ run marconid
+$ mcli -console
+> j process
+> run gmeth
+> run middleware
+> run marconid
 ```
 The Network Filters should now be enabled/disabled based on the what's deployed in the "filters" directory and the flag in `/opt/marconi/etc/marconid/config.yml`.

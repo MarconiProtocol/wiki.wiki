@@ -30,14 +30,14 @@ One of the most common ways that attackers discover potential targets on the int
 2. Create a filters directory
 
     ```
-    # mkdir /opt/marconi/bin/filters
+    $ mkdir /opt/marconi/bin/filters
     ```
 
 3. Download the network filter from the [releases page](https://github.com/MarconiProtocol/wiki/wiki/Releases#network-filters) to the filters directory
 
     ```
-    # cd /opt/marconi/bin/filters
-    # wget http://filters.marconi.download/icmp_filter.so
+    $ cd /opt/marconi/bin/filters
+    $ wget http://filters.marconi.download/icmp_filter.so
     ```
 
 4. Toggle the filters flag
@@ -53,12 +53,12 @@ One of the most common ways that attackers discover potential targets on the int
     If mcli is running, then exit and restart it.
 
     ```
-    $ exit
-    # mcli -console
-    $ $ process
-    $ run gmeth
-    $ run middleware
-    $ run marconid
+    > exit
+    $ mcli -console
+    > j process
+    > run gmeth
+    > run middleware
+    > run marconid
     ```
 
     If you run into any issues enabling or disabling the filters please see the [FAQ](https://github.com/MarconiProtocol/wiki/wiki/FAQ#network-filters)
