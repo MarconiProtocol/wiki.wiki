@@ -13,7 +13,6 @@ To start you'll need a few nodes to connect. Each of these should be running Ubu
 * [AWS Lightsail](https://github.com/MarconiProtocol/wiki/wiki/Creating-Cloud-Instances#aws-lightsail)
 * [Google Compute Engine](https://github.com/MarconiProtocol/wiki/wiki/Creating-Cloud-Instances#google-compute-engine)
 * [Azure](https://github.com/MarconiProtocol/wiki/wiki/Creating-Cloud-Instances#azure)
-* [Kubernetes](https://github.com/MarconiProtocol/wiki/wiki/Creating-Cloud-Instances#kubernetes)
 
 
 ## Step 1 - Setup Marconi

@@ -53,7 +53,7 @@ Many people like using AWS because of the extensive suite of products & services
         2. Select "Create a new security group"
         2. Name the group "marconi-testnet"
         3. Set the firewall rules to open the following ports:
-            
+
             * TCP: 10004, 23200, 24802, 28902, 24000-31919, 22
             * UDP: 24000-31919
             * See [security group screenshot](https://s3.us-east-2.amazonaws.com/marconi-files/github-assets/cloud-instance-setup/aws_firewall_rules.png)
@@ -115,66 +115,6 @@ Please note Amazon has it's own NAT system for assigning public IP address. This
         * See the [security group screenshot](https://s3.us-east-2.amazonaws.com/marconi-files/github-assets/cloud-instance-setup/azure_firewall_rules.png) to confirm your settings.
 9. Repeat steps 2-9 for any new instances you want to create
 10. You can now follow steps on the wiki for [creating a network](https://github.com/MarconiProtocol/wiki/wiki/Create-A-Network)
-
-# Kubernetes
-
-### How to create Kubernetes containers
-
-The following steps will use Google K8s to create three servers for testing. Adjust the steps as needed.
-
-1. Configure Google Project
-    _You will need a Google Cloud project even if you are using Kubernetes in a non-Google environment._
-
-    1. Log in to [Google Compute Engine](https://console.cloud.google.com/compute) and create a new project or select an existing project
-    1. Click on "APIs & Services" -> "Library" in the left side menu
-    2. Search for "Kubernetes Engine API" 
-    3. Click "Enable" button
-2. On the you cloud instance
-    1. Install the [Google Cloud SDK](https://cloud.google.com/sdk/docs/downloads-apt-get)
-    2. Install [Docker](https://docs.docker.com/install/linux/docker-ce/ubuntu/)
-    3. Run `gcloud auth configure-docker` to setup docker to [authenticate to the Google Cloud Container Registry](https://cloud.google.com/container-registry/docs/advanced-authentication)
-    4. Create a Dockerfile:
-        Run `vim Dockerfile` and paste the following:
-
-        ```
-        FROM ubuntu:16.04
-
-        RUN apt-get update && apt-get install -y openssh-server curl net-tools iputils-ping
-        RUN mkdir /var/run/sshd
-        RUN echo 'root:password' | chpasswd
-        RUN sed -i 's/PermitRootLogin prohibit-password/PermitRootLogin yes/' /etc/ssh/sshd_config
-        # SSH login fix. Otherwise user is kicked off after login
-        RUN sed 's@session\s*required\s*pam_loginuid.so@session optional pam_loginuid.so@g' -i /etc/pam.d/sshd
-        ENV NOTVISIBLE "in users profile"
-        RUN echo "export VISIBLE=now" >> /etc/profile
-        EXPOSE 22 10004 23200 24802 28902 24000:31919
-        EXPOSE 24000:31919/udp
-        CMD ["/usr/sbin/sshd", "-D"]
-        ```
-    5. Run `export PROJECT_ID="$(gcloud config get-value project -q)"`
-    6. Run `sudo docker build -t gcr.io/${PROJECT_ID}/ubuntu:v1 .`
-    7. Run `sudo docker push gcr.io/${PROJECT_ID}/ubuntu:v1`
-3. In the Google Cloud UI
-    1. Click on "Kubernetes Engine" -> "Clusters" in the left side menu
-        1. Click on "Create cluster"
-        2. Set "Number of nodes" to 3
-        3. Set "Machine type" to "2vCPU with 7.5GB memory dropdown" or greater
-        4. Click "Create"
-    2. Click on "Workloads" in the left side menu
-        1. Click on "Deploy"
-        2. Click on "SELECT" and then choose the docker image that you created earlier
-        3. Click "Continue"
-        4. Specify "ubuntu-1" as the application name and "app" key value
-        5. Click on "DEPLOY"
-    3. On the "Deployment details" page 
-        1. Click on the "ACTIONS" dropdown in the top menu and then click on "Autoscale"
-        2. Set the minimum number of pods to 3 and click "AUTOSCALE"
-        3. There's a "Managed Pods" section which lists all of the pods in this workload. For each of the three pods:
-            1. Click on the name
-            2. Click on "KUBECTL" in the top menu and click on "Exec"
-            3. In the console window replace "-- ls" with "-it -- /bin/bash" and press enter to get a console session to the pod
-    
-4. You can now follow steps on the wiki for [creating a network](https://github.com/MarconiProtocol/wiki/wiki/Create-A-Network)
 
 
 
