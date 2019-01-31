@@ -89,16 +89,16 @@ Mining for Marcos (the Marconi token) will be available in 2019.  Details will b
 
 Mining is currently disabled in the Testnet binaries.
 
-Please sign up for the [mailing list](https://marconi.org/?loadJoinModal=true) for updates on when mining is available. 
+Please sign up for the [mailing list](https://marconi.org/?loadJoinModal=true) for updates on when mining is available.
 
-### Why is MarconiD using higher privilege? 
+### Why is MarconiD using higher privilege?
 MarconiD makes use of setuid for higher privileges that is required for networking related tasks. This is similar to other networking applications, such as the ping command
 
 ### What IP addresses do you use?
-Marconi nodes use the `10.27.16.XXX` range for IP addresses. Please update your network as needed if you use a similar IP range. 
+Marconi nodes use the `10.27.16.XXX` range for IP addresses. Please update your network as needed if you use a similar IP range.
 
 ### What is the bandwidth for a Marconi Pipe (mPipe)?
-mPipe performance should be sufficient for most applications, but is currently maxing out at approximately 40 Mbps on bi-directional communication. This will be improved in a future update.
+mPipe performance should be sufficient for most applications, but is currently maxing out at approximately 40 Mbps on bi-directional communication since it is single threaded and utilizes UDP. This will be improved in a future update when multiplexer/mux support for TCP, DCP and QUIC are added.
 
 ### What do I do if the gmeth, middleware or marconid processes won't start?
 
