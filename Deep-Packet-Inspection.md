@@ -1,14 +1,18 @@
-In this filter example, the information needed to construct a signature which can be used for identifying which packets to filter is only available as bytes and will require some work inspect.
+## Intro
 
-### TLS 1.3 Version Filter
-`gopacket` provides a way to access the most common data in a packet, but for anything else, the developer will need to write code to inspect the data payload. The data payload is byte data, and is how data structures / objects are represented when they need to be transmitted or stored. The process of transforming objects into byte data and back is called `marshalling` and `unmarshalling`.
+Deep Packet Inspection is the science (and art) of examining a network packet's header and/or payload to identify its contents and determine whether a packet should be filtered. However, the payload is stored as raw byte data and must be transformed back into more human readable objects before it can be analyzed.
 
-Before starting, the developer will need to learn more about the byte data format of the payload to be inspected. A tool that is commonly used to inspect packets is wireshark. It can be installed through the command: `apt-get install wireshark` or built from [source](https://www.wireshark.org/#download). 
+This transformation process (known as [marshalling](https://en.wikipedia.org/wiki/Marshalling_(computer_science)) and unmarshalling) is very complex and we won't go into the details of it here, but it involves using tools like [Wireshark](https://www.wireshark.org/) to manually analyze byte data then developing functions that transform individual bytes into analyzable objects. [gopacket](https://godoc.org/github.com/google/gopacket) provides libraries for unmarshalling the more common pieces of information in a packet.
 
-This doc will not cover the entirety of unmarshalling TLS packets, but is more of an example on how you could go about inspecting and filtering packets with any type of application or payload data.  
+Once the raw byte data has been unmarshalled the resulting objects can be analyzed to determine the actual contents and appropriate action can be taken as needed. The unique characteristics of the packet that help identify it are known as a "[signature](https://www.networkcomputing.com/networking/using-wireshark-identify-application-signatures)".
 
-![](https://s3.us-east-2.amazonaws.com/marconi-files/github-assets/filters_wireshark.png)  
-*Captured packets in wireshark, also shows packet byte data in hex format.*  
+The following is an abbreviated example that demonstrates how the Marconi Protocol provides robust access to network packets for deep packet inspection and signature creation. For brevity, it assumes a working knowledge of network programming and that the reader can unmarshall packets as needed.
+
+### The Challenge
+
+[TLS](https://en.wikipedia.org/wiki/Transport_Layer_Security) is a network protocol used for securing web traffic and while the [latest version (1.3) is very secure](https://www.cloudflare.com/learning-resources/tls-1-3/), the prior version (1.2) is far more common. The rest of this wiki will use Marconi to determine what version of TLS is being used. This can be a jumping off point for further action like alerting network admins of less secure network activity or more aggressive dropping of network packets.
+
+### Simplified Signature Creation
 
 To inspect TLS packets the filter should check for TCP packets, in addition we are looking for a packet with payload
 ```
@@ -51,17 +55,17 @@ func IsTLSPacket(payload []byte) (bool, interface{}) {
 }
 ```
 
-This is the payload highlighted in wireshark. 
+This is the payload highlighted in wireshark.
 
-![](https://s3.us-east-2.amazonaws.com/marconi-files/github-assets/filters_tls13.png)  
+![](https://s3.us-east-2.amazonaws.com/marconi-files/github-assets/filters_tls13.png)
 
-*TLS packet inspected*  
+*TLS packet inspected*
 
-The first byte is `0x16` signifying that the TLS packet is a handshake packet.  
-The second and third bytes are `0x0303`, which represents either TLS 1.2 OR TLS 1.3.   
+The first byte is `0x16` signifying that the TLS packet is a handshake packet.
+The second and third bytes are `0x0303`, which represents either TLS 1.2 OR TLS 1.3.
 The fourth and fifth bytes are `0x0080`, which tells us the length of the remainder of the payload is 128 bytes long.
 
-There are different strategies to differentiate between TLS 1.2 and 1.3.  
-TLS 1.3 ServerHello packets include a `supported_versions` extension that can identify that packet as belonging to a TLS 1.3 session. The cipher suite used by the server can also provide information about the version. 
+There are different strategies to differentiate between TLS 1.2 and 1.3.
+TLS 1.3 ServerHello packets include a `supported_versions` extension that can identify that packet as belonging to a TLS 1.3 session. The cipher suite used by the server can also provide information about the version.
 
 
