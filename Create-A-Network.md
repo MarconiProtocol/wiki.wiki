@@ -1,6 +1,6 @@
 ## Create A Network
 
-With Marconi it's simple to create a flat network across your nodes without requiring any additional bridges, routers or switches. 
+With Marconi it's simple to create a flat network across your nodes without requiring any additional bridges, routers or switches.
 
 ## Step 0 - Procure Machines
 
@@ -25,7 +25,7 @@ Make note of the NodeID for each node since you'll be referencing that later.
 
 ## Step 2 - Create A Network (Node A)
 
-On **Node A**: 
+On **Node A**:
 
 Get the account address
 ```
@@ -63,7 +63,7 @@ Use the NodeID's to create a relationship between all nodes in the network. _Rem
 
 On **Node A**, **Node B** and **Node C**:
 
-Join the new network using the network address from Step 2 
+Join the new network using the network address from Step 2
 
 ```
 $ mcli -console
@@ -107,8 +107,8 @@ In a _separate SSH session_ from where mcli is running on each node
 
 1. Install iperf on **Node A** and **Node B**
     ```
-    # sudo apt-get update
-    # sudo apt install iperf3
+    $ sudo apt-get update
+    $ sudo apt install iperf3
     ```
 
 2. On **Node A** set it as the iperf3 server

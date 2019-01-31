@@ -5,20 +5,20 @@ Once a node has been [setup](https://github.com/MarconiProtocol/wiki/wiki/Setup-
 ### Start
 
 ```
-# ./mcli -mode=daemon -start marconid
-# ./mcli -mode=daemon -start middleware
-# ./mcli -mode=daemon -start gmeth
+$ ./mcli -mode=daemon -start marconid
+$ ./mcli -mode=daemon -start middleware
+$ ./mcli -mode=daemon -start gmeth
 ```
 
-### Stop
+$## Stop
 ```
-# ./mcli -mode=daemon -stop marconid
-# ./mcli -mode=daemon -stop middleware
-# ./mcli -mode=daemon -stop gmeth
+$ ./mcli -mode=daemon -stop marconid
+$ ./mcli -mode=daemon -stop middleware
+$ ./mcli -mode=daemon -stop gmeth
 ```
 
-### Restart
+$## Restart
 ```
-# ./mcli -mode=daemon -restart marconid
-# ./mcli -mode=daemon -restart middleware
-# ./mcli -mode=daemon -restart gmeth
+$ ./mcli -mode=daemon -restart marconid
+$ ./mcli -mode=daemon -restart middleware
+$ ./mcli -mode=daemon -restart gmeth

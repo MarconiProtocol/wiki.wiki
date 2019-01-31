@@ -11,9 +11,9 @@ Many people get phished when they inadvertantly click on a URL which they think 
 Create a new directory for our filter code:
 
 ```
-# mkdir /filter_src
-# cd /filter_src
-# vim unicode_filter.go
+$ mkdir ~/filter_src
+$ cd ~/filter_src
+$ vim unicode_filter.go
 ```
 
 Enter the following code which will inspect DNS packets to see if the domain name contains a unicode character. Any such packets will be dropped.
@@ -57,7 +57,7 @@ The [appendix](#appendix) includes more details on the [Filter Interface Definti
 
 ## Step 2 - Docker Setup
 
-Filters are implemented as golang plugins. To avoid package dependency mismatches, there is a [build environment docker image](https://hub.docker.com/r/marconiprotocol/build_env_packet_filter) which has all the pre-requisites required to compile a filter. 
+Filters are implemented as golang plugins. To avoid package dependency mismatches, there is a [build environment docker image](https://hub.docker.com/r/marconiprotocol/build_env_packet_filter) which has all the pre-requisites required to compile a filter.
 
 First, follow the [official documentation to install docker](https://docs.docker.com/install/linux/docker-ce/ubuntu/).
 
@@ -65,10 +65,10 @@ First, follow the [official documentation to install docker](https://docs.docker
 
 When running the docker container we recommend mounting the directory of your filter source files to simplify deployment.
 
-The following assumes that your filter source code lives in `/filter_src` and will make it available in your container at `/docker_filter_src`
+The following assumes that your filter source code lives in `~/filter_src` and will make it available in your container at `/docker_filter_src`
 
 ```
-$ docker run -it -v /filter_src:/docker_filter_src marconiprotocol/build_env_packet_filter /bin/bash
+$ docker run -it -v ~/filter_src:/docker_filter_src marconiprotocol/build_env_packet_filter /bin/bash
 ```
 
 ## Step 4 - Compilation
@@ -88,18 +88,18 @@ Once your filter has compiled successfully you can exit the container and deploy
 ```
 $ exit
 $ mkdir /opt/marconi/bin/filters
-$ cp /filter_src/unicode_filter.so /opt/marconi/bin/filters/
+$ cp ~/filter_src/unicode_filter.so /opt/marconi/bin/filters/
 ```
 
 ## Step 5 - Enabling the filter
 
-Follow the [instructions for using a network filter](https://github.com/MarconiProtocol/wiki/wiki/Filters#using-a-marconi-filter) to enable it. 
+Follow the [instructions for using a network filter](https://github.com/MarconiProtocol/wiki/wiki/Filters#using-a-marconi-filter) to enable it.
 
 ## Step 6 - Verifying the Filter
 
 To validate that the filter is working let's create a two node network where one node (aka **NodePull**) is getting all of it's internet traffic through the other node (aka **NodeProvide**). **NodePull** is the one where the filter is running.
 
-1. Create a Network  
+1. Create a Network
     Use the [Setup](https://github.com/MarconiProtocol/wiki/wiki/Setup-Instructions) and [Network Creation](https://github.com/MarconiProtocol/wiki/wiki/Create-A-Network) to create a network using **NodePull**. Then add **NodeProvide** as another node on the network.
 
     The following steps assume that no other nodes are part of the network.
@@ -115,7 +115,7 @@ To validate that the filter is working let's create a two node network where one
         3. Run `sudo route -v add -net 128.0.0.0 netmask 128.0.0.0 gw 10.27.16.11`
         4. Run `echo "nameserver 8.8.8.8" | sudo tee -a /etc/resolv.conf`
     3. On **NodeProvide**
-        1. Run `ifconfig` to determine the interface providing internet access. Call this ${net_int} 
+        1. Run `ifconfig` to determine the interface providing internet access. Call this ${net_int}
         2. Run `sudo iptables -v -I FORWARD -i mb42 -o ${net_int} -j ACCEPT`
         3. Run `sudo iptables -v -t nat -I POSTROUTING -o ${net_int} -j MASQUERADE`
         4. Run `sudo sysctl -w net.ipv4.ip_forward=1`
@@ -132,7 +132,7 @@ To validate that the filter is working let's create a two node network where one
 
 #### Definition
 The filter interface is defined by a single function `Execute` and has two arguments:
- 1. `gopacket.Packet` ([gopacket godocs](https://godoc.org/github.com/google/gopacket)): the packet received from the net codec. 
+ 1. `gopacket.Packet` ([gopacket godocs](https://godoc.org/github.com/google/gopacket)): the packet received from the net codec.
  2. `m_packet_filter.FilterResponse`: used to return information back to the net codec.
 
 The packet will be dropped or accepted depending on the `Status` set by the filter.
@@ -141,7 +141,7 @@ The packet will be dropped or accepted depending on the `Status` set by the filt
 type Filter interface {
   Execute(gopacket.Packet, *FilterResponse)
 }
- 
+
 //  Response that the filter can use to pass information back to the filter manager
 type FilterResponse struct {
   Msg     string
@@ -192,7 +192,7 @@ func (t icmpFilter) Execute(p gopacket.Packet, response *m_packet_filter.FilterR
 
 The following filter secures a blockchain network by blocking all non-Bitcoin traffic.
 
-The bitcoin protocol uses TCP port 8333 by default for communication between nodes on the mainnet.   
+The bitcoin protocol uses TCP port 8333 by default for communication between nodes on the mainnet.
 Thus creating a filter to allow only packets using the Transmision Control Protocol (TCP) with source or destination port 8333 will ensure only bitcoin traffic is allowed to your node.
 
 ```
@@ -206,7 +206,7 @@ func (t btcFilter) Execute(p gopacket.Packet, response *m_packet_filter.FilterRe
             response.Status = m_packet_filter.ACCEPT
             return
         }
-    } 
+    }
     // Drop everything else
     response.Msg = "Dropping non-bitcoin traffic"
     response.Status = m_packet_filter.DROP
