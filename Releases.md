@@ -15,7 +15,8 @@ Refer to this wiki on [using network filters](https://github.com/MarconiProtocol
 
 ### Bitcoin Filter
 * http://filters.marconi.download/btc_filter.so
-* Download Command: `$ curl http://filters.marconi.download/btc_filter.so > btc_filter.so`
+* Download Command:  
+`$ curl http://filters.marconi.download/btc_filter.so > btc_filter.so`
 * 6.4MB
 * SHA1: eff2c5ccac28faffefdf9b09475a91004a58b46a
 * MD5: 99f659f83acadba6311ee8829fd0e6d3
