@@ -118,6 +118,32 @@ One of the components may have crashed due to insufficient memory. Please ensure
 ### What do the Marconi version numbers mean?
 [Marconi Versioning Scheme](https://github.com/MarconiProtocol/wiki/wiki/Marconi-Versioning-Scheme)
 
+### How do I make this work with a firewall/router so my traffic isn't blocked?
+
+mPipes use dynamic ports which will need to be forwarded on your firewall/router to the machine where Marconi is running. To identify which port needs to be forwarded run:
+
+```
+$ netstat -tulpn | grep marconid
+tcp6 0 0 :::24802 :::* LISTEN 1979/marconid
+udp 0 0 144.31.41.195:27429 0.0.0.0:* 1979/marconid //mPipe connection - requires forwarding
+udp 0 0 144.31.41.195:27412 0.0.0.0:* 1979/marconid //mPipe connection - requires forwarding
+udp 0 0 144.31.41.195:24800 0.0.0.0:* 1979/marconid //DHT port - no forwarding required
+udp 0 0 144.31.41.195:24801 0.0.0.0:* 1979/marconid //DHT port - no forwarding required
+```
+
+The mPipe is determistic and tied to the NodeID so it will only change when the NodeID's in a network change.
+
+Please refer to the documentation for your firewall/router for steps on how to configure port forwarding.
+
+### Why are my packets being dropped?
+
+If the systemtime for each node is more than 10 seconds out of sync the packets will be dropped. To resync the systemtime run:
+
+```
+# timedatectl set-timezone UTC
+# ntpdate 1.ro.pool.ntp.org
+```
+
 # Network Filters
 
 ### How can I create my own filters?
