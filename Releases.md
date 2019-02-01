@@ -38,7 +38,7 @@ Refer to this wiki on [using network filters](https://github.com/MarconiProtocol
 * SHA1: 0c3a20b4a2ccf56da2ed460af66515158ae16060
 * MD5: b2d4c56410a42f01dc9f99f2e720217f
 
-# PGP Verification
+# GPG Verification
 You can use gpg to verify each of the binaries that make up Marconi.
 
 1) Download the asc file for each binary
