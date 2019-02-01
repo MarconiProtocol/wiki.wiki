@@ -1,17 +1,24 @@
+# Overview
+Here are a few sample use cases that can be solved using Marconi Protocol:
+* [Connecting Hybrid Clouds](https://github.com/MarconiProtocol/wiki/wiki/Sample-Use-Cases#connecting-hybrid-clouds)
+* [Securing Blockchain Networks](https://github.com/MarconiProtocol/wiki/wiki/Sample-Use-Cases#securing-blockchain-deployments)
+* [Connecting Branch Offices](https://github.com/MarconiProtocol/wiki/wiki/Sample-Use-Cases#connecting-branch-offices)
+* [Load Balancing](https://github.com/MarconiProtocol/wiki/wiki/Sample-Use-Cases#load-balancing)
+
 # Connecting Hybrid Clouds
 
 ### The Problem
-If your organization is using cloud hosted services today, there's a good chance that you're using more than one provider. Sometimes this is because a single cloud provider is missing important products or services so some mixing and matching is required. In other cases, the motivation is cost driven because not all providers have the same pricing. Other organizations may bring another cloud provider into the fold to reduce their dependence on a single provider. 
+If your organization is using cloud hosted services today, there's a good chance that you're using more than one provider. Sometimes this is because a single cloud provider is missing important products or services so some mixing and matching is required. In other cases, the motivation is cost driven because not all providers have the same pricing. Other organizations may bring another cloud provider into the fold to reduce their dependence on a single provider.
 
-No matter the reason that necessitates a multi-cloud or hybrid setup, the networking challenges that are associated with it are almost always the same. Instances in each cloud provider are typically in their own private network and can't see each other (let alone communicate) without significant routing or firewall configurations. Each instance essentially lives in a silo without any interconnection. If the instances do get bridged, it's an entirely different challenge to make sure that communication is secure and safe from attacks such as eavesdropping or man in the middle. 
+No matter the reason that necessitates a multi-cloud or hybrid setup, the networking challenges that are associated with it are almost always the same. Instances in each cloud provider are typically in their own private network and can't see each other (let alone communicate) without significant routing or firewall configurations. Each instance essentially lives in a silo without any interconnection. If the instances do get bridged, it's an entirely different challenge to make sure that communication is secure and safe from attacks such as eavesdropping or man in the middle.
 
 ### How is this solved today?
 Multi-Cloud setups are increasingly popular so people have certainly tried to tackle some of these issues. If there are sufficient resources, some teams spin up NAT's or VPNs to try and bridge each network, but that means there's one more service to configure and maintain and yet another point of failure. VPNs, created for the age of static data centers, rather than the elastic topologies that cloud hosting enables, don't always scale well depending on how many different sites are being bridged. Additionally, if your VPN setup funnels all traffic through a single corporate headquarters as many do today, then there could also be extra latency involved as traffic is forced through an extra hop. All of these solutions typically require additional hardware or complex configuration changes. Some cloud providers like AWS offer their own solutions like DirectConnect, but these all come at an additional cost.
 
-Kubernetes was developed to abstract away some of the challenges of working with multiple cloud providers, but still suffers from networking challenges. Istio, a Kubernetes service mesh designed to streamline inter-service communication, was developed at higher layers of the networking stack and is only now adding support for things like UDP traffic. 
+Kubernetes was developed to abstract away some of the challenges of working with multiple cloud providers, but still suffers from networking challenges. Istio, a Kubernetes service mesh designed to streamline inter-service communication, was developed at higher layers of the networking stack and is only now adding support for things like UDP traffic.
 
 ### Connecting with the Marconi Protocol
-The Marconi Protocol offers a much simpler software based solution for bridging cloud providers into a flat network where each node can securely peer with every other node in the network, regardless of geographic location, cloud provider, or even whether it's a shared/dedicated/container instance. It's now possible possible to create and manage an overlay network that is completely agnostic of the underlying network architecture. Additionally, each Marconi Network has a built in DHCP server which creates a private IP address for each node in the network to peer as if they are sitting right next to each other in the same data center. Marconi's support for mesh networking enables peer to peer connections to minimize latency and all communication is secured end to end which eliminates the need for a separate VPN. 
+The Marconi Protocol offers a much simpler software based solution for bridging cloud providers into a flat network where each node can securely peer with every other node in the network, regardless of geographic location, cloud provider, or even whether it's a shared/dedicated/container instance. It's now possible possible to create and manage an overlay network that is completely agnostic of the underlying network architecture. Additionally, each Marconi Network has a built in DHCP server which creates a private IP address for each node in the network to peer as if they are sitting right next to each other in the same data center. Marconi's support for mesh networking enables peer to peer connections to minimize latency and all communication is secured end to end which eliminates the need for a separate VPN.
 
 ### Steps for Bridging Cloud Providers
 Only OpenStack cloud providers are supported for this use case right now. If you're using AWS additional documentation will be released shortly for bridging AWS and other cloud providers.
@@ -42,7 +49,7 @@ Previously, businesses connected their branch offices with fiber connections, bu
 
 ### Connecting with the Marconi Protocol
 
-The Marconi Protocol offers a simple solution for connecting any number of branch offices. With the Marconi Protocol, each connection is secured with mutating AES keys for extra security and can be configured as a mesh network for greater resiliency in case a hub goes down. All endpoints are secured with asymmetric key identities  keys instead of usernames & passwords which can be easily cracked. 
+The Marconi Protocol offers a simple solution for connecting any number of branch offices. With the Marconi Protocol, each connection is secured with mutating AES keys for extra security and can be configured as a mesh network for greater resiliency in case a hub goes down. All endpoints are secured with asymmetric key identities  keys instead of usernames & passwords which can be easily cracked.
 
 ### Steps for Connecting Nodes
 
@@ -63,13 +70,13 @@ The Marconi Protocol offers a simple solution for connecting any number of branc
 
 ### The Problem
 
-There are multiple ways to contribute to your favorite blockchain project whether it's mining, staking or operating nodes (masternodes, full nodes or lightweight nodes). Regardless of what you're doing, these private deployments require an investment of time, money and effort to set up so the last thing you want is to fall victim to hackers. Unfortunately, if you haven't also invested in securing your blockchain deployment then that risk is very possible. Various attacks have already been seen on [mining software](https://medium.com/@s3yfullah/hacking-cryptocurrency-miners-with-osint-techniques-677bbb3e0157) and the tokens in staking wallets make very attractive targets. You may not even realize you have been hacked since savvy hackers are careful to cover their tracks and siphon only a portion of your tokens without you noticing. 
+There are multiple ways to contribute to your favorite blockchain project whether it's mining, staking or operating nodes (masternodes, full nodes or lightweight nodes). Regardless of what you're doing, these private deployments require an investment of time, money and effort to set up so the last thing you want is to fall victim to hackers. Unfortunately, if you haven't also invested in securing your blockchain deployment then that risk is very possible. Various attacks have already been seen on [mining software](https://medium.com/@s3yfullah/hacking-cryptocurrency-miners-with-osint-techniques-677bbb3e0157) and the tokens in staking wallets make very attractive targets. You may not even realize you have been hacked since savvy hackers are careful to cover their tracks and siphon only a portion of your tokens without you noticing.
 
 Another emerging theme in the crypto community is the potential for sensitive metadata to be exposed through common actions like checking balances, initiating transactions or just receiving block updates. This was [recently called out](https://www.coindesk.com/the-little-known-ways-ethereum-reveals-user-location-data) by Ethereum Core Developer Peter Szilagyi. While metadata may seem harmless, it could be used to expose the physical location of a blockchain deployment which is something most would prefer to avoid.
 
 ### How is this solved today?
 
-A quick check on [BitcoinTalk forums](https://bitcointalk.org/index.php?topic=3184091.0) reveals sage advice (sometimes learned the hard way) about using VPNs and Firewalls to secure your deployments. Unfortunately, those are often light on details about which VPN or Firewalls to use or how to configure. This leads to more threads about which ports need to be opened for each blockchain and which should be locked down. Blockchain networks can be protected, but it's messy. One misstep could also result in a false sense of security covering a gaping hole. 
+A quick check on [BitcoinTalk forums](https://bitcointalk.org/index.php?topic=3184091.0) reveals sage advice (sometimes learned the hard way) about using VPNs and Firewalls to secure your deployments. Unfortunately, those are often light on details about which VPN or Firewalls to use or how to configure. This leads to more threads about which ports need to be opened for each blockchain and which should be locked down. Blockchain networks can be protected, but it's messy. One misstep could also result in a false sense of security covering a gaping hole.
 
 ### Secure Mining with the Marconi Protocol
 
@@ -96,7 +103,7 @@ The Marconi Protocol establishes secure connections between all nodes in a netwo
 # Load Balancing
 
 ### The Problem
-As businesses scale today it’s not uncommon for high traffic websites to serve hundreds of thousands, or sometimes millions, of simultaneous requests. To meet this demand organizations spin up new servers to provide bandwidth, redundancy and fault tolerance, but which server should respond when a client makes a request? 
+As businesses scale today it’s not uncommon for high traffic websites to serve hundreds of thousands, or sometimes millions, of simultaneous requests. To meet this demand organizations spin up new servers to provide bandwidth, redundancy and fault tolerance, but which server should respond when a client makes a request?
 
 The industry standard solution to this challenge is to use load balancers that can listen for client requests and then route them to a pool of servers  where the request can be served quickly and reliably. Unfortunately, the industry standard solution has also been to use hardware load balancers which are expensive and inflexible. If more servers are needed or if an environment changes (a common scenario in today’s fast paced environments) then new hardware usually needs to be purchased.
 
@@ -127,7 +134,7 @@ With the Marconi Protocol organizations can gain many of the benefits of softwar
     * upstream servers are listening on port 1234
     * upstream servers have IP addresses 10.27.16.11 and 10.27.16.12
 
-    Run the following commands on the load balancer. 
+    Run the following commands on the load balancer.
     ```
     # iptables -A PREROUTING -t nat -p tcp --dport 27017 -j DNAT --to-destination 10.27.16.11:1234 -m statistic --mode nth --every 2 --packet 0
     # iptables -A PREROUTING -t nat -p tcp --dport 27017 -j DNAT --to-destination 10.27.16.12:1234
