@@ -43,12 +43,16 @@ You can use gpg to verify each of the binaries that make up Marconi.
 
 1) Download the asc file for each binary
     * [mcli](https://s3.us-east-2.amazonaws.com/marconi.binary.signatures/gmeth.asc)
+
         `curl -L https://s3.us-east-2.amazonaws.com/marconi.binary.signatures/gmeth.asc > gmeth.asc`
     * [gmeth](https://s3.us-east-2.amazonaws.com/marconi.binary.signatures/middleware.asc)
+
         `curl -L https://s3.us-east-2.amazonaws.com/marconi.binary.signatures/middleware.asc > middleware.asc`
     * [mcli](https://s3.us-east-2.amazonaws.com/marconi.binary.signatures/mcli.asc)
+
         `curl -L https://s3.us-east-2.amazonaws.com/marconi.binary.signatures/mcli.asc > mcli.asc`
     * [marconid](https://s3.us-east-2.amazonaws.com/marconi.binary.signatures/marconid_linux_amd64.asc)
+
         `curl -L https://s3.us-east-2.amazonaws.com/marconi.binary.signatures/marconid_linux_amd64.asc > marconid_linux_amd64.asc`
 2) The following script will verify each of the four marconi binaries against their asc files. Run the following script from the directory where you have downloaded each asc file.
     ```
