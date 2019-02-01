@@ -12,7 +12,7 @@ Backup this file to a safe location.
 
 ## Restoring an account
 
-1. Install mcli
+1. Install `mcli`
 
     Follow Step 1 of the [Setup Instructions](https://github.com/MarconiProtocol/wiki/wiki/Setup-Instructions) to install mcli on a machine.
 2. Create the accounts directory where your existing account will be restored to
