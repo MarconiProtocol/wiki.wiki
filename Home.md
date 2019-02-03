@@ -16,10 +16,10 @@ Here are several primers to get you going:
 * [Upcoming Releases](https://github.com/MarconiProtocol/wiki/wiki/Introduction#upcoming-releases)
 
 ### Installation
-* [Setup Instructions](https://github.com/MarconiProtocol/wiki/wiki/Setup-Instructions)
+* [**Setup Instructions**](https://github.com/MarconiProtocol/wiki/wiki/Setup-Instructions)
 * [Command Line Modes](https://github.com/MarconiProtocol/wiki/wiki/Command-Line-Modes)
 * [Background Mode](https://github.com/MarconiProtocol/wiki/wiki/Background-Mode)
-* [Releases](https://github.com/MarconiProtocol/wiki/wiki/Releases)
+* [**Releases**](https://github.com/MarconiProtocol/wiki/wiki/Releases)
 
 ### Credential Management
 * [Create Account](https://github.com/MarconiProtocol/wiki/wiki/Credential-Management#creating-a-new-account)
