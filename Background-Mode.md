@@ -10,14 +10,14 @@ $ ./mcli -mode=daemon -start middleware
 $ ./mcli -mode=daemon -start gmeth
 ```
 
-$## Stop
+### Stop
 ```
 $ ./mcli -mode=daemon -stop marconid
 $ ./mcli -mode=daemon -stop middleware
 $ ./mcli -mode=daemon -stop gmeth
 ```
 
-$## Restart
+### Restart
 ```
 $ ./mcli -mode=daemon -restart marconid
 $ ./mcli -mode=daemon -restart middleware
