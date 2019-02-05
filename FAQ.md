@@ -74,9 +74,13 @@ One of the components may have crashed due to insufficient memory. Please ensure
 
 ### How do I upgrade or re-install Marconi?
 
-Follow the [Setup Instructions](https://github.com/MarconiProtocol/wiki/wiki/Setup-Instructions) to upgrade to the latest version of Marconi or re-install as needed.
+Before upgrading or re-installing Marconi please [backup account data](https://github.com/MarconiProtocol/wiki/wiki/Account-Backup-and-Restore) because Account, NodeKey and Network Configuration will need to be reset.
 
-_This will reset all Account, NodeKey and Network configuration_. Please [backup account data](https://github.com/MarconiProtocol/wiki/wiki/Account-Backup-and-Restore) before upgrading/re-installing Marconi. Once the upgrade/re-install is complete you'll need to [`use` a NodeKey](https://github.com/MarconiProtocol/wiki/wiki/Credential-Management#use-nodekeys) and [`join` a network](https://github.com/MarconiProtocol/wiki/wiki/Network-Management#join-a-network) again.
+After the backup is complete:
+1. Follow the [Setup Instructions](https://github.com/MarconiProtocol/wiki/wiki/Setup-Instructions) to upgrade to the latest version of Marconi or re-install as needed.
+2. [Restore the previously backed up account](https://github.com/MarconiProtocol/wiki/wiki/Account-Backup-and-Restore#restoring-an-account)
+3. Reconfigure any previously used NodeKeys via  [`key use`](https://github.com/MarconiProtocol/wiki/wiki/Credential-Management#use-nodekeys)
+4. Reconfigure any previously joined networks via [`join`](https://github.com/MarconiProtocol/wiki/wiki/Network-Management#join-a-network)
 
 # Protocol
 
