@@ -69,7 +69,7 @@ If the systemtime for each node is more than 10 seconds out of sync the packets 
 ### Why is MarconiD using higher privilege?
 MarconiD makes use of setuid for higher privileges that is required for networking related tasks. This is similar to other networking applications, such as the ping command
 
-### I'm seeing weird behavior and errors saying `Invalid JSON RPC Response: ""`. What do I do?
+### I'm seeing weird behavior and errors saying "Invalid JSON RPC Response". What do I do?
 One of the components may have crashed due to insufficient memory. Please ensure that your systems are meeting the [minimum system requirements](https://github.com/MarconiProtocol/wiki/wiki/Setup-Instructions#minimum-requirements).
 
 ### How do I upgrade or re-install Marconi?
