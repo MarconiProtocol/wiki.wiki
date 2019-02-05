@@ -44,7 +44,7 @@ Many people like using AWS because of the extensive suite of products & services
 
 ### How to create a AWS instance
 1. Navigate to the AWS EC2 Console
-2. Create a new EC2 Instace
+2. Create a new EC2 Instance
     1. Choose AMI: "Ubuntu Server 16.04" with 64bit-x86 selected
     2. Choose Instance Type: t2.mirco or larger
     3. Click "Review and Launch"
