@@ -18,6 +18,89 @@ We have no plans to offer an ICO.
 We are currently hiring for a number of positions; send your resume and cover letter to careers@marconi.org
 
 
+# Platform
+
+### What platforms are currently supported?
+If you are managing your own nodes, they should be running Ubuntu 16.04. (Support for Cent OS 7 and Debian 9 will be coming in the near future). If you don't have any local machines that you'd like to connect, you can always provision machines via your favorite cloud provider.
+
+### When will additional platforms be supported?
+Additional platforms will be supported in 2019.
+
+# Setup & Configuration
+
+### What do I do if the gmeth, middleware or marconid processes won't start?
+
+If `mcli` crashes then gmeth, middlware or marconid may get in an unexpected state. To reset this you can use `mcli` to reset residual state:
+
+```
+$ mcli -console
+> j process
+> restart gmeth
+> restart middleware
+> restart marconid
+```
+
+### How do I make this work with a firewall/router so my traffic isn't blocked?
+
+mPipes use dynamic ports which will need to be forwarded on your firewall/router to the machine where Marconi is running. To identify which port needs to be forwarded run:
+
+```
+$ netstat -tulpn | grep marconid
+tcp6 0 0 :::24802 :::* LISTEN 1979/marconid
+udp 0 0 144.31.41.195:27429 0.0.0.0:* 1979/marconid //mPipe connection - requires forwarding
+udp 0 0 144.31.41.195:27412 0.0.0.0:* 1979/marconid //mPipe connection - requires forwarding
+udp 0 0 144.31.41.195:24800 0.0.0.0:* 1979/marconid //DHT port - no forwarding required
+udp 0 0 144.31.41.195:24801 0.0.0.0:* 1979/marconid //DHT port - no forwarding required
+```
+
+The mPipe is determistic and tied to the NodeID so it will only change when the NodeID's in a network change.
+
+Please refer to the documentation for your firewall/router for steps on how to configure port forwarding.
+
+### Why are my packets being dropped?
+
+If the systemtime for each node is more than 10 seconds out of sync the packets will be dropped. To resync the systemtime run:
+
+```
+# timedatectl set-timezone UTC
+# ntpdate 1.ro.pool.ntp.org
+```
+
+### Why is MarconiD using higher privilege?
+MarconiD makes use of setuid for higher privileges that is required for networking related tasks. This is similar to other networking applications, such as the ping command
+
+### I'm seeing weird behavior and errors saying `Invalid JSON RPC Response: ""`. What do I do?
+One of the components may have crashed due to insufficient memory. Please ensure that your systems are meeting the [minimum system requirements](https://github.com/MarconiProtocol/wiki/wiki/Setup-Instructions#minimum-requirements).
+
+### How do I upgrade or re-install Marconi?
+
+Follow the [Setup Instructions](https://github.com/MarconiProtocol/wiki/wiki/Setup-Instructions) to upgrade to the latest version of Marconi or re-install as needed.
+
+_This will reset all Account, NodeKey and Network configuration_. Please [backup account data](https://github.com/MarconiProtocol/wiki/wiki/Account-Backup-and-Restore) before upgrading/re-installing Marconi. Once the upgrade/re-install is complete you'll need to [`use` a NodeKey](https://github.com/MarconiProtocol/wiki/wiki/Credential-Management#use-nodekeys) and [`join` a network](https://github.com/MarconiProtocol/wiki/wiki/Network-Management#join-a-network) again.
+
+# Protocol
+
+### When will branch chains become available?
+Branch chains will be available in 2019.
+
+### How can I start mining tokens?
+Mining for Marcos (the Marconi token) will be available in 2019.  Details will be posted on Github but sign up for our email to stay updated.
+
+Mining is currently disabled in the Testnet binaries.
+
+Please sign up for the [mailing list](https://marconi.org/?loadJoinModal=true) for updates on when mining is available.
+
+
+### What IP addresses do you use?
+Marconi nodes use the `10.27.16.XXX` range for IP addresses. Please update your network as needed if you use a similar IP range.
+
+### What is the bandwidth for a Marconi Pipe (mPipe)?
+mPipe performance should be sufficient for most applications, but is currently maxing out at approximately 40 Mbps on bi-directional communication since it is single threaded and utilizes UDP. This will be improved in a future update when multiplexer/mux support for TCP, KCP and QUIC are added.
+
+### What do the Marconi version numbers mean?
+[Marconi Versioning Scheme](https://github.com/MarconiProtocol/wiki/wiki/Marconi-Versioning-Scheme)
+
+
 # Account
 ### I need to reset my account password
 Unfortunately we do not store any passwords so there’s no way to reset your password. You can create another account and a new password.
@@ -35,8 +118,6 @@ If you idle for more than 5 minutes, you will automatically be logged out of you
 
 ### What should I set for the gas price & gas limit when sending a transaction?
 Go to the [Testnet Block Explorer](https://explorer.testnet.marconi.org/home) to view the gas price & limit for the latest block and calculate your settings accordingly.
-
-
 
 # Getting Marcos
 ### How do I get Marcos?
@@ -68,81 +149,6 @@ $ admin.peers
 ```
 
 If eth.blockNumber is zero or admin.peers is empty then no blocks have synced. Sometimes it can take 10-15 minutes after initiating the "run gmeth" command in mcli before your node connects to peers and syncs blocks.
-
-
-# Platform
-
-### What platforms are currently supported?
-If you are managing your own nodes, they should be running Ubuntu 16.04. (Support for Cent OS 7 and Debian 9 will be coming in the near future). If you don't have any local machines that you'd like to connect, you can always provision machines via your favorite cloud provider.
-
-### When will additional platforms be supported?
-Additional platforms will be supported in 2019.
-
-
-# Protocol
-
-### When will branch chains become available?
-Branch chains will be available in 2019.
-
-### How can I start mining tokens?
-Mining for Marcos (the Marconi token) will be available in 2019.  Details will be posted on Github but sign up for our email to stay updated.
-
-Mining is currently disabled in the Testnet binaries.
-
-Please sign up for the [mailing list](https://marconi.org/?loadJoinModal=true) for updates on when mining is available.
-
-### Why is MarconiD using higher privilege?
-MarconiD makes use of setuid for higher privileges that is required for networking related tasks. This is similar to other networking applications, such as the ping command
-
-### What IP addresses do you use?
-Marconi nodes use the `10.27.16.XXX` range for IP addresses. Please update your network as needed if you use a similar IP range.
-
-### What is the bandwidth for a Marconi Pipe (mPipe)?
-mPipe performance should be sufficient for most applications, but is currently maxing out at approximately 40 Mbps on bi-directional communication since it is single threaded and utilizes UDP. This will be improved in a future update when multiplexer/mux support for TCP, KCP and QUIC are added.
-
-### What do I do if the gmeth, middleware or marconid processes won't start?
-
-If `mcli` crashes then gmeth, middlware or marconid may get in an unexpected state. To reset this you can use `mcli` to reset residual state:
-
-```
-$ mcli -console
-> j process
-> restart gmeth
-> restart middleware
-> restart marconid
-```
-
-### I'm seeing weird behavior and errors saying `Invalid JSON RPC Response: ""`. What do I do?
-One of the components may have crashed due to insufficient memory. Please ensure that your systems are meeting the [minimum system requirements](https://github.com/MarconiProtocol/wiki/wiki/Setup-Instructions#minimum-requirements).
-
-### What do the Marconi version numbers mean?
-[Marconi Versioning Scheme](https://github.com/MarconiProtocol/wiki/wiki/Marconi-Versioning-Scheme)
-
-### How do I make this work with a firewall/router so my traffic isn't blocked?
-
-mPipes use dynamic ports which will need to be forwarded on your firewall/router to the machine where Marconi is running. To identify which port needs to be forwarded run:
-
-```
-$ netstat -tulpn | grep marconid
-tcp6 0 0 :::24802 :::* LISTEN 1979/marconid
-udp 0 0 144.31.41.195:27429 0.0.0.0:* 1979/marconid //mPipe connection - requires forwarding
-udp 0 0 144.31.41.195:27412 0.0.0.0:* 1979/marconid //mPipe connection - requires forwarding
-udp 0 0 144.31.41.195:24800 0.0.0.0:* 1979/marconid //DHT port - no forwarding required
-udp 0 0 144.31.41.195:24801 0.0.0.0:* 1979/marconid //DHT port - no forwarding required
-```
-
-The mPipe is determistic and tied to the NodeID so it will only change when the NodeID's in a network change.
-
-Please refer to the documentation for your firewall/router for steps on how to configure port forwarding.
-
-### Why are my packets being dropped?
-
-If the systemtime for each node is more than 10 seconds out of sync the packets will be dropped. To resync the systemtime run:
-
-```
-# timedatectl set-timezone UTC
-# ntpdate 1.ro.pool.ntp.org
-```
 
 # Network Filters
 
