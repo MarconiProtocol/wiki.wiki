@@ -150,12 +150,12 @@ With the Marconi Protocol organizations can gain many of the benefits of softwar
     To test your loadbalancer you can create a lightweight server on each of the upstream servers:
 
     ```
-    while true; do { echo -e "HTTP/1.1 200 OK\r\n$(date)\r\n\r\n<h1>hello world from $(hostname) - TCP</h1>\r\n\r\n$(date)" |  nc -vl 1234; } done
+    $ while true; do { echo -e "HTTP/1.1 200 OK\r\n$(date)\r\n\r\n<h1>hello world from $(hostname) - TCP</h1>\r\n\r\n$(date)" |  nc -vl 1234; } done
     ```
 
     Now, when you send a request to the loadbalancer you’ll receive alternating responses from each of the upstream servers:
 
     ```
-    echo "hi" | nc <LOAD BALANCER IP> 27017
+    $ echo "hi" | nc <LOAD BALANCER IP> 27017
     ```
 
