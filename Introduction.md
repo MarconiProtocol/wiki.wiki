@@ -1,5 +1,5 @@
 ## What is Marconi?
-Blockchain technology has often been proposed as a solution to the problems inherent with centralized systems. Blockchain projects are being developed to provide decentralized computing, storage, and a suite of applications to realize a decentralized future. However, these projects all continue to build atop the same underlying network infrastructure consisting of switches and routers connected by Ethernet, a foundation which remains fragile due to being insecure, difficult to manage, and centrally controlled. 
+Blockchain technology has often been proposed as a solution to the problems inherent with centralized systems. Blockchain projects are being developed to provide decentralized computing, storage, and a suite of applications to realize a decentralized future. However, these projects all continue to build atop the same underlying network infrastructure consisting of switches and routers connected by Ethernet, a foundation which remains fragile due to being insecure, difficult to manage, and centrally controlled.
 
 Marconi is a networking and blockchain protocol that allows smart contracts for network packets and is designed to meet these challenges. The protocol has been designed down to layer 2 of the OSI model and works with wired and wireless standards. You can read the [white paper](https://docsend.com/view/5zragmb) to learn more about systems and methods for processing network packets using smart contracts, forming secure mesh networks with decentralized traffic auditing and metering, virtualizing and binding OSI layer 2 connections, ranking peer nodes, and performing decentralized distributed network routing.
 
@@ -20,7 +20,7 @@ _**Global Chain**_. The global blockchain serves as a distributed database ledge
 These components are the building blocks that underpin the Marconi Network. Additional details can be found in the [white paper](https://docsend.com/view/5zragmb).
 
 ## Architecture
-Marconi is composed of four key components. 
+Marconi is composed of four key components.
 
 ![Marconi Product Architecture](https://s3.us-east-2.amazonaws.com/marconi-files/github-assets/marconi_binary_architecture.png)
 
@@ -28,7 +28,7 @@ _**Marconi Command-line Interface (mcli)**_
 The mcli provides a simple interface to all of the Marconi components. It allows the user to run commands and interact with the Marconi Network. It is also responsible for ensuring all of the required packages are downloaded/updated and any configurations are executed as needed.
 
 **_Middleware_**
-The middleware bridges go-marconi and marconid. It does this by exposing a JSON RPC API which allows other processes to interact with go-marconi and marconid. 
+The middleware bridges go-marconi and marconid. It does this by exposing a JSON RPC API which allows other processes to interact with go-marconi and marconid.
 
 The middleware component is composed of three main pieces:
 
@@ -59,16 +59,14 @@ Gauss is small denomination of marco.
 
 ## Testnet
 
-The Developer Testnet was released in December 2018.  The Developer Testnet Network includes a complete blockchain release with the Marconi Client (mcli), MarconiD, Middleware, and Go-Marconi. The test net provides developers the tools to solve numerous use cases and we are excited see how the community will use this technology. To help understand how the tech can be used, we have documented a few example scenarios with step by step deployment details including:
+The Developer Testnet was released in December 2018.  The Developer Testnet Network includes a complete blockchain release with the Marconi Client (mcli), MarconiD, Middleware, and Go-Marconi. The testnet provides developers the tools to solve numerous use cases and we are excited see how the community will use this technology. To help understand how the tech can be used, we have documented a few example scenarios with step by step deployment details including:
 
 * [Securing Blockchain Networks](https://github.com/MarconiProtocol/wiki/wiki/Sample-Use-Cases#securing-blockchain-deployments)
 * [Connecting Branch Offices](https://github.com/MarconiProtocol/wiki/wiki/Sample-Use-Cases#connecting-branch-offices)
 * [Connecting Hybrid Clouds](https://github.com/MarconiProtocol/wiki/wiki/Sample-Use-Cases#network-access-control)
+* [Load Balancing](https://github.com/MarconiProtocol/wiki/wiki/Sample-Use-Cases#load-balancing)
 
-Additional use cases will be documented and added in an upcoming release including:
-
-* Cross Cloud Migration
-* TCP and UDP Load Balancer
+Additional use cases will be documented and added in upcoming releases.
 
 Suggest a use case by emailing testnet@marconi.org
 
