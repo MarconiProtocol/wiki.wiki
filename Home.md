@@ -52,6 +52,8 @@ Coming Soon...
 * [Website](https://marconi.org/)
 * [Block Explorer](https://explorer.testnet.marconi.org/)
 * [White Paper](https://docsend.com/view/5zragmb)
+* [Telegram](https://t.me/marconiprotocol)
+   * [AMA](https://github.com/MarconiProtocol/wiki/wiki/Telegram-AMA)
 * [Blog](https://medium.com/marconiprotocol)
 * [Mailing List](https://marconi.org/?loadJoinModal=true)
 * [FAQ](https://github.com/MarconiProtocol/wiki/wiki/FAQ)
