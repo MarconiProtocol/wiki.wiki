@@ -104,7 +104,8 @@ $ ./marconi-stak
 ```
 
 _AMD_
-sudo is required
+
+sudo is required, otherwise a segmentation fault may occur
 ```
 $ sudo ./marconi-stak
 ```
