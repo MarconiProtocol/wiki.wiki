@@ -1,6 +1,6 @@
 # Intro
 
-The following are pre-compiled mining binaries. If you'd prefer to build our your binaries from source please refer to the [marconi-stak repo](marconi.org)
+The following are pre-compiled mining binaries. If you'd prefer to build our your binaries from source please refer to the marconi-stak repo when it becomes available in April.
 
 For instructions on how to use these binaries refer to the following guides:
 
