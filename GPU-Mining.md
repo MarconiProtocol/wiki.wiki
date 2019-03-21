@@ -96,6 +96,8 @@ Open the pools.txt config file with your favorite editor and:
 
     It's important to choose the appropriate port for your hardware. Using higher hashing power hardware on lower difficulty ports may result share submissions being throttled.
 
+    If you are submitting shares successfully then suddenly receiving `Result rejected by the pool.` messages, this is a symptom of shares being backlogged. Consider using a higher difficulty.
+
 ## Step 6 - Start Miner
 
 _NVIDIA_
