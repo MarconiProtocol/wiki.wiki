@@ -46,7 +46,12 @@ Here are several primers to get you going:
 * [How to Contribute](https://github.com/MarconiProtocol/wiki/wiki/How-to-Contribute)
 
 # Mining
-Coming Soon...
+* [Overview](https://github.com/MarconiProtocol/wiki/wiki/Mining-Overview)
+* [GPU Mining](https://github.com/MarconiProtocol/wiki/wiki/GPU-Mining)
+* [CPU Mining](https://github.com/MarconiProtocol/wiki/wiki/CPU-Mining)
+* [FAQ](https://github.com/MarconiProtocol/wiki/wiki/Mining-FAQ)
+* [Releases](https://github.com/MarconiProtocol/wiki/wiki/Mining-Releases)
+
 
 # Resources
 * [Website](https://marconi.org/)
@@ -58,4 +63,3 @@ Coming Soon...
 * [Mailing List](https://marconi.org/?loadJoinModal=true)
 * [FAQ](https://github.com/MarconiProtocol/wiki/wiki/FAQ)
 * [Technical Support](https://github.com/MarconiProtocol/wiki/wiki/Technical-Support)
-
