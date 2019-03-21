@@ -55,7 +55,7 @@ Open the pools.txt file with your favorite editor and:
 
 ## Step 5 - Start Miner
 ```
-$ ./marconi-stack
+$ ./marconi-stak
 ```
 When prompted you can setup a web-based mining UI if desired.
 
