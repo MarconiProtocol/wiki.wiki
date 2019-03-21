@@ -100,13 +100,13 @@ Open the pools.txt config file with your favorite editor and:
 
 _NVIDIA_
 ```
-$ ./marconi-stack
+$ ./marconi-stak
 ```
 
 _AMD_
 sudo is required
 ```
-$ sudo ./marconi-stack
+$ sudo ./marconi-stak
 ```
 
 When prompted you can setup a web-based mining UI if desired.
