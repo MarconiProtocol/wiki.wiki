@@ -2,7 +2,7 @@ This guide will help you get started mining for Marconi Coins using your CPU and
 
 Note that this guide refers to the official mining binaries. The source code will be available shortly if you'd prefer to compile your own binary.
 
-For general information about Marconi mining please refer to the [Mining Overview](https://github.com/MarconiProtocol/wiki/wiki/Overview).
+For general information about Marconi mining please refer to the [Mining Overview](https://github.com/MarconiProtocol/wiki/wiki/Mining-Overview).
 
 # Prerequisites
 * Ubuntu 16.04
