@@ -73,6 +73,15 @@ The code will be available in April.
 
 # Troubleshooting
 
+### Why can't I see my mined tokens on the explorer?
+There is a special Testnet dedicated to mining. Please ensure you're using the following URLs:
+
+https://pool.testnet2.marconi.org
+
+https://explorer.testnet2.marconi.org
+
+We've created a separate Testnet to ensure changes in hash rate from people who are exploring mining does not impact the main Testnet which others are using for development.
+
 ### How do I configure the miner to work with my firewall?
 
 Depending on your firewall settings you may need to open the ports which are used by the Marconi Miner:
