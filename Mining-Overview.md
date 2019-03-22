@@ -36,16 +36,6 @@ For roughly the first three months after the main net launch mining rewards 1 ma
 
 * This is the expected quarter when the starting block is mined which may trigger the block rewards to change
 
-# Token Distribution
-500M marcos total
-
-| Allocation | Recipient |
-| ---- | ---- |
-| 55% | Mining |
-| 20% | Investors |
-| 20% | Team |
-| 5% | Foundation |
-
 # Specifications
 
 * Algorithm: CryptoNight v8

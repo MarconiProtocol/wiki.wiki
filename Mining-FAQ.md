@@ -4,9 +4,6 @@ For general information about Marconi mining please refer to the [Mining Overvie
 ### What are the mining rewards?
 See https://github.com/MarconiProtocol/wiki/wiki/Mining-Overview#block-rewards
 
-### What is the token distribution?
-See https://github.com/MarconiProtocol/wiki/wiki/Mining-Overview#token-distribution
-
 ### What Payout system do you use?
 Marconi Pool charges zero fees and uses Proportional payouts. When block is found, the reward is distributed among all workers proportionally to how many shares were submitted.
 
