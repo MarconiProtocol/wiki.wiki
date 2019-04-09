@@ -42,5 +42,4 @@ For roughly the first three months after the main net launch mining rewards 1 ma
 * Block Time: 30s
 * Block Reward: Up to 20 marcos per block initially, but [adjusts over time](https://github.com/MarconiProtocol/wiki/wiki/Mining-Overview#block-rewards).
 * Block Reward halving schedule: none
-* Total Coin Supply: 500M Marcos
 * Masternodes: No
