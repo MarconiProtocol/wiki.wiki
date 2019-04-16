@@ -1,7 +1,7 @@
 # Overview
 Below you can find sample use cases that can be solved using Marconi Protocol:
 * [Connecting Hybrid Clouds](https://github.com/MarconiProtocol/wiki/wiki/Sample-Use-Cases#connecting-hybrid-clouds)
-* [Protect Online Activity](https://github.com/MarconiProtocol/wiki/wiki/Sample-Use-Cases#protect-online-activity)
+* [Protecting Online Activity](https://github.com/MarconiProtocol/wiki/wiki/Sample-Use-Cases#protecting-online-activity)
 * [Securing Blockchain Networks](https://github.com/MarconiProtocol/wiki/wiki/Sample-Use-Cases#securing-blockchain-deployments)
 * [Connecting Branch Offices](https://github.com/MarconiProtocol/wiki/wiki/Sample-Use-Cases#connecting-branch-offices)
 * [Load Balancing](https://github.com/MarconiProtocol/wiki/wiki/Sample-Use-Cases#load-balancing)
@@ -40,7 +40,7 @@ Only OpenStack cloud providers are supported for this use case right now. If you
     1. Create a network using [this guide](https://github.com/MarconiProtocol/wiki/wiki/Create-A-Network).  Reference the **nodeID** from Step 2 when adding nodes to your new network.
 
 
-# Protect Online Activity
+# Protecting Online Activity
 
 ### The Problem
 

@@ -38,7 +38,7 @@ Here are several primers to get you going:
 
 ### Sample Use Cases
 * [Connecting Hybrid Clouds](https://github.com/MarconiProtocol/wiki/wiki/Sample-Use-Cases#connecting-hybrid-clouds)
-* [Protect Online Activity](https://github.com/MarconiProtocol/wiki/wiki/Sample-Use-Cases#protect-online-activity)
+* [Protecting Online Activity](https://github.com/MarconiProtocol/wiki/wiki/Sample-Use-Cases#protecting-online-activity)
 * [Securing Blockchain Networks](https://github.com/MarconiProtocol/wiki/wiki/Sample-Use-Cases#securing-blockchain-deployments)
 * [Connecting Branch Offices](https://github.com/MarconiProtocol/wiki/wiki/Sample-Use-Cases#connecting-branch-offices)
 * [Load Balancing](https://github.com/MarconiProtocol/wiki/wiki/Sample-Use-Cases#load-balancing)
