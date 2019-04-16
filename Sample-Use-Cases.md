@@ -33,10 +33,40 @@ Only OpenStack cloud providers are supported for this use case right now. If you
 
 2. Node Setup
     1. Follow the [setup instructions](https://github.com/MarconiProtocol/wiki/wiki/Setup-Instructions) to install Marconi on each cloud instance.
-    2. Make note of the **pubKeyHash** that is created for each node so you can add that to the network in the following steps.
+    2. Make note of the **nodeID** that is created for each node so you can add that to the network in the following steps.
 
 3. Network Setup
-    1. Create a network using [this guide](https://github.com/MarconiProtocol/wiki/wiki/Create-A-Network).  Reference the **pubKeyHashes** from Step 2 when adding nodes to your new network.
+    1. Create a network using [this guide](https://github.com/MarconiProtocol/wiki/wiki/Create-A-Network).  Reference the **nodeID** from Step 2 when adding nodes to your new network.
+
+
+# Secure Gateways
+
+### The Problem
+
+Protecting online activity is becoming more essential every day. This is particularly true for journalists in hostile countries, but it's even true for your typical user just trying to live their life. [Public Wifi is notoriously dangerous](https://www.csoonline.com/article/3246984/why-you-should-never-ever-connect-to-public-wifi.html) and with the repeal of net neutrality ISPs are now free to [collect and sell data](https://www.usatoday.com/story/tech/news/2017/04/04/isps-can-now-collect-and-sell-your-data-what-know-internet-privacy/100015356/) about your browsing activity. It's also a very sensitive topic for anyone operating blockchain nodes. Recently an Ethereum core developer called out how the light clients that many people use to connect to the network depend on a discovery protocol which can [reveal IP addresses](https://www.coindesk.com/the-little-known-ways-ethereum-reveals-user-location-data) to anyone who's looking. As worrisome as this is there is (some) hope.
+
+### How is this solved today?
+
+Today, most people are familiar with VPNs and how they can help protect your anonymity online. These services, which can be paid or free, route user traffic through an encrypted connection to the VPN provider's servers so that the users actual IP address is never revealed.  But while they are often touted as a solution to user privacy, they aren't without their own issues. A [recent study](https://thenextweb.com/security/2018/03/27/26-popular-115-vpns-keeping-tabs-saying-theyre-not/) by TheBestVPN showed that of the top 115 VPNs, 26 of them collect personally identifiable information like your IP address, location, bandwidth data, and connection timestamps. In other cases, VPNs (especially the free ones) [sell user data](https://thenextweb.com/contributors/2018/05/28/be-cautious-free-vpns-are-selling-your-data-to-3rd-parties/) and in some of the more appalling cases, VPNs have been shown to sell their customers bandwidth to 3rd parties like hacking groups which turn [unsuspecting users into botnets](https://www.csoonline.com/article/2928346/users-of-free-vpn-hola-vulnerable-to-hacking-researchers-warn.html).
+
+### Marconi Gateways
+
+The Marconi Protocol enables anyone to quickly and easily spin up their own secure gateway which essentially acts like a VPN. Since the user is managing everything there's no need to place any trust in a 3rd party VPN provider who may be logging data or worse behind the users' back. Like a VPN, all user traffic is routed over a secure connection (in this case a Marconi Pipe protected with 256-bit mutating encryption) to a separate exit node which protects the user's original IP address. As an added bonus, this exit node can be hosted inside of a datacenter which may actually result in a performance increase since all user traffic can now traverse the high speed connections employed by most datacenters.
+
+### Steps for creating a Marconi Gateway
+1. Set up an offsite server which will act as the exit node for user traffic. [Cloud instances](https://github.com/MarconiProtocol/wiki/wiki/Creating-Cloud-Instances#aws) can be set up quickly, but a server within a datacenter may provide greater performance.
+2. Set up a local machine (e.g. laptop, desktop, etc.) who's traffic you want to protect.
+3. Firewall Setup
+    1. Ensure that the following ports are open on the local machine and exit node
+        * TCP: 24802, 28902, 10004, 23200, 24000-31919, 22
+        * UDP: 24000-31919
+            * Depending on which cloud provider you're using this may not be necessary. Refer to this [guide](https://github.com/MarconiProtocol/wiki/wiki/Creating-Cloud-Instances#ovh) to lookup the cloud provider that you're using today.
+4. Node Setup
+    1. Follow the [setup instructions](https://github.com/MarconiProtocol/wiki/wiki/Setup-Instructions) to install Marconi on the local machine and exit node.
+    2. Make note of the **nodeID** that is created for each node so you can add that to the network in the following steps.
+
+4. Network Setup
+    1. Create a network using [this guide](https://github.com/MarconiProtocol/wiki/wiki/Create-A-Network).  Reference the **nodeID** from Step 3 when adding nodes to your new network.
 
 
 # Connecting Branch Offices
@@ -62,10 +92,10 @@ The Marconi Protocol offers a simple solution for connecting any number of branc
 
 2. Node Setup
     1. Follow the [setup instructions](https://github.com/MarconiProtocol/wiki/wiki/Setup-Instructions) to install Marconi on each node.
-    2. Make note of the **pubKeyHash** that is created for each node so you can add that to the network in the following steps.
+    2. Make note of the **nodeID** that is created for each node so you can add that to the network in the following steps.
 
 3. Network Setup
-    1. Create a network using [this guide](https://github.com/MarconiProtocol/wiki/wiki/Create-A-Network). Reference the **pubKeyHashes** from Step 2 when adding nodes to your new network.
+    1. Create a network using [this guide](https://github.com/MarconiProtocol/wiki/wiki/Create-A-Network). Reference the **nodeID** from Step 2 when adding nodes to your new network.
 
 
 # Securing Blockchain Deployments
@@ -93,10 +123,10 @@ The Marconi Protocol establishes secure connections between all nodes in a netwo
 
 2. Node Setup
     1. Follow the [setup instructions](https://github.com/MarconiProtocol/wiki/wiki/Setup-Instructions) to install Marconi on each node in your blockchain network.
-    2. Make note of the **pubKeyHash** that is created for each node so you can add that to the network in the following steps.
+    2. Make note of the **nodeID** that is created for each node so you can add that to the network in the following steps.
 
 3. Network Setup
-    1. Create a network using [this guide](https://github.com/MarconiProtocol/wiki/wiki/Create-A-Network). Reference the **pubKeyHashes** from Step 2 when adding nodes to your new network.
+    1. Create a network using [this guide](https://github.com/MarconiProtocol/wiki/wiki/Create-A-Network). Reference the **nodeID** from Step 2 when adding nodes to your new network.
 
 4. Network Filter Setup
     1. Copy the BTC Filter to the `/opt/marconid/bin directory` on every node.
@@ -124,10 +154,10 @@ With the Marconi Protocol organizations can gain many of the benefits of softwar
 
 2. Node Setup
     1. Follow the [setup instructions](https://github.com/MarconiProtocol/wiki/wiki/Setup-Instructions) to install Marconi on each node.
-    2. Make note of the **pubKeyHash** that is created for each node so you can add that to the network in the following steps.
+    2. Make note of the **nodeID** that is created for each node so you can add that to the network in the following steps.
 
 3. Network Setup
-    1. Create a network using [this guide](https://github.com/MarconiProtocol/wiki/wiki/Create-A-Network). Reference the **pubKeyHashes** from Step 2 when adding nodes to your new network.
+    1. Create a network using [this guide](https://github.com/MarconiProtocol/wiki/wiki/Create-A-Network). Reference the **nodeID** from Step 2 when adding nodes to your new network.
 
 4. Load Balancer Setup
 
@@ -158,4 +188,3 @@ With the Marconi Protocol organizations can gain many of the benefits of softwar
     ```
     $ echo "hi" | nc <LOAD BALANCER IP> 27017
     ```
-
