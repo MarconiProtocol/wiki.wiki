@@ -12,7 +12,7 @@ Marconi Protocol facilitates secure network communication, flexible network infr
 Marconi Pipes provide a secure communication channel for transporting network
 traffic between peers. The pipes are established all the way down to layer 2 of the OSI model and provide encryption, routing, and processing capabilities. Marconi Pipe works with wired standards to allow the Marconi Protocol to be used as an overlay on existing internet infrastructure. There is also an extension called Marconi Link which is being design to work with wireless standards such as Bluetooth, Wi-Fi, and the U-NII radio band to power scalable mesh networks, both public and private.
 
-### Smart Packet Contracts
+### Programmable Packets
 Network packets can be routed and processed using smart contracts.
 This technology unlocks numerous use cases for smart decentralized networking applications such as anti-phishing and anti-malware protection, intrusion detection and prevention systems, and distributed virtual private networks.
 

@@ -31,7 +31,7 @@ Here are several primers to get you going:
 * [Create a Network](https://github.com/MarconiProtocol/wiki/wiki/Create-A-Network)
 * [Other Helpful Commands](https://github.com/MarconiProtocol/wiki/wiki/Network-Management)
 
-### Smart Packet Contracts
+### Programmable Packets
 * [Using Network Filters](https://github.com/MarconiProtocol/wiki/wiki/Filters)
 * [Create a Network Filter](https://github.com/MarconiProtocol/wiki/wiki/Create-A-Filter)
 * [Deep Packet Inspection](https://github.com/MarconiProtocol/wiki/wiki/Deep-Packet-Inspection)

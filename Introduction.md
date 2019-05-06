@@ -12,7 +12,7 @@ three major components which we’ll summarize here but cover in greater detail 
 _**Marconi Pipe**_. Marconi Pipes provide a secure communication channel for transporting network
 traffic between peers. The pipes are established all the way down to layer 2 of the OSI model and provide encryption, routing, and processing capabilities. Marconi Pipe works with wired standards to allow the Marconi Protocol to be used as an overlay on existing internet infrastructure. There is also an extension called Marconi Link which is being designed to work with wireless standards such as Bluetooth, Wi-Fi, and the U-NII radio band to power scalable mesh networks, both public and private.
 
-_**Smart Packet Contracts**_. Network packets can be routed and processed using smart contracts.
+_**Programmable Packets**_. Network packets can be routed and processed using smart contracts.
 This technology unlocks numerous use cases for smart decentralized networking applications such as anti-phishing and anti-malware protection, intrusion detection and prevention systems, and distributed virtual private networks.
 
 _**Global Chain**_. The global blockchain serves as a distributed database ledger which is shared by all nodes in a network. This global chain facilities the creation of new networks and the management of nodes on that network. It also houses protocol components such as smart contracts for facilitating network functionality like DHCP.
@@ -41,10 +41,10 @@ _**Go-Marconi**_
 This is the Marconi fork of go-ethereum. go-marconi finds peers through the go-marconi bootnodes and connects itself to others on the network to sync blocks from the Global Chain. Changes have been made to support the CryptoNight Variant 2 (aka CryptoNight v8) hashing algorithm.
 
 **_Marconid_**
-The Marconi Daemon creates and manages mPipe connections between nodes. This includes interfacing with the operating system’s networking functionality, establishing peer connections, and handling packet authentication, encryption and decryption. Marconid also contains a processor that executes smart packet contracts.
+The Marconi Daemon creates and manages mPipe connections between nodes. This includes interfacing with the operating system’s networking functionality, establishing peer connections, and handling packet authentication, encryption and decryption. Marconid also contains a processor that executes programmable packets.
 
 ## Marconi Networks
-With all of the above mentioned components each node in a Marconi network can handle all of the routing necessary to connect to all of its peers without any additional hardware or software. The Smart Packet Contracts provide a platform for developers and network admins to configure and deploy rule sets across the network for how traffic should be routed and processed. This facilitates the the creation of simple, yet robust networks that can do things like [connecting multiple cloud providers](https://github.com/MarconiProtocol/wiki/wiki/Sample-Use-Cases#connecting-hybrid-clouds) and [securing blockchain deployments](https://github.com/MarconiProtocol/wiki/wiki/Sample-Use-Cases#securing-blockchain-deployments). These are just a few of the sample use cases and the Marconi Team looks forward to the different ways the Marconi Platform will be used and built upon by the development community.
+With all of the above mentioned components each node in a Marconi network can handle all of the routing necessary to connect to all of its peers without any additional hardware or software. The programmable packets provide a platform for developers and network admins to configure and deploy rule sets across the network for how traffic should be routed and processed. This facilitates the the creation of simple, yet robust networks that can do things like [connecting multiple cloud providers](https://github.com/MarconiProtocol/wiki/wiki/Sample-Use-Cases#connecting-hybrid-clouds) and [securing blockchain deployments](https://github.com/MarconiProtocol/wiki/wiki/Sample-Use-Cases#securing-blockchain-deployments). These are just a few of the sample use cases and the Marconi Team looks forward to the different ways the Marconi Platform will be used and built upon by the development community.
 
 
 ## Marcos (Marconi Tokens)
@@ -73,5 +73,3 @@ Suggest a use case by emailing testnet@marconi.org
 
 ## Upcoming Releases
 The next major release will be the Marconi Mainnet, which we anticipate in 2019. The mainnet will be a further refined version of the features introduced in the developer testnet including additional automation steps to simplify deployment, increased support for additional use cases such as Cross Cloud Migration and Load Balancers and the roll out of global chain mining. After the Mainnet launch, we'll continue to integrate additional modules that we have outlined before and are under development, such as branch chains.
-
-

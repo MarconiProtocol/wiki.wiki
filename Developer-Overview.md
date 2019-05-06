@@ -7,9 +7,9 @@ Marconi is a networking and blockchain protocol that allows smart contracts for 
 
 # Overview
 
-Network packets can be routed and processed using smart packet contracts. This technology unlocks numerous use cases for smart decentralized networking applications such as anti-phishing and anti-malware protection, intrusion detection and prevention systems, and distributed virtual private networks.
+Network packets can be routed and processed using programmable packets. This technology unlocks numerous use cases for smart decentralized networking applications such as anti-phishing and anti-malware protection, intrusion detection and prevention systems, and distributed virtual private networks.
 
-Smart Packet Contract data will be stored in mesh chains as described in the [white paper](https://docsend.com/view/5zragmb) to help offload data from the global chain. While mesh chains are under development, a preview of Smart Packet Contracts is being made available now so developers can start experimenting with networking applications. In this preview version the smart packet contracts are stored locally off-chain as stand-alone goloang plugins to avoid polluting the global chain. These smart packet contracts still provide powerful networking features like support for packet filters that can intelligently block or allow individual network packets. These filters enable developers to create applications such as intelligent Firewalls for securing network traffic.
+Programmable packet data will be stored in branch chains as described in the [white paper](https://docsend.com/view/5zragmb) to help offload data from the global chain. While branch chains are under development, a preview of programmable packets is being made available now so developers can start experimenting with networking applications. These programmable packets still provide powerful networking features like support for packet filters that can intelligently block or allow individual network packets. These filters enable developers to create applications such as intelligent Firewalls for securing network traffic.
 
 In the future, additional APIs will be released for increased functionality like packet inspection which can enable other applications like intrusion detection and prevention systems (IDS/IPS).
 
@@ -20,4 +20,3 @@ To create a Marconi Network Filter, developers simply need to define an object w
 _Additional Resources:_
 * [Create a Network Filter](https://github.com/MarconiProtocol/wiki/wiki/Create-A-Filter)
 * [Deep Packet Inspection](https://github.com/MarconiProtocol/wiki/wiki/Deep-Packet-Inspection)
-
