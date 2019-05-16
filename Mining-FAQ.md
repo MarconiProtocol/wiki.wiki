@@ -33,11 +33,11 @@ Host your own Mining Pool
 
 1. Check Progress
 
-    Visit https://pool.marconi.org and search for your account address
+    Visit https://pool1.marconi.org and search for your account address
 
 2. Check Payouts
 
-    After ~10 minutes of mining visit https://pool.marconi.org or https://explorer.marconi.org and search for your account address to view payouts
+    After ~10 minutes of mining visit https://pool1.marconi.org or https://explorer.marconi.org and search for your account address to view payouts
 
 ### Will you set a difficulty Bomb for mining?
 No.

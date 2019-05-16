@@ -1,9 +1,9 @@
 # How To Mine
-The easiest way to mine marcos is to run Marconi Miner. This is a fork of XMR-Stak which we've tweaked to work with Marconi Protocol. The miner supports CPUs as well as AMD and NVIDIA GPUs, and works with all major operating systems (Linux, Windows, macOS). Just point the miner at Marconi’s zero-fee [mining pool](https://pool.marconi.org) and you’re done!
+The easiest way to mine marcos is to run Marconi Miner. This is a fork of XMR-Stak which we've tweaked to work with Marconi Protocol. The miner supports CPUs as well as AMD and NVIDIA GPUs, and works with all major operating systems (Linux, Windows, macOS). Just point the miner at Marconi’s zero-fee [mining pool](https://pool1.marconi.org) and you’re done!
 
 To protect the network while it grows there will be only two ways to mine initially:
 
-1) Join the [Official Marconi Pool](https://pool.marconi.org) which charges 0% fees
+1) Join the [Official Marconi Pool](https://pool1.marconi.org) which charges 0% fees
 2) [Host your own Mining Pool](https://register.marconi.org/s3/miningpool)
 
 The rationale is explained in greater detail in a previous [blog post](https://medium.com/marconiprotocol/how-were-bootstrapping-marconi-50fb2edaad6e).

@@ -64,10 +64,10 @@ When prompted you can setup a web-based mining UI if desired.
 
 1. Check Progress
 
-    Visit https://pool.marconi.org and search for your account address
+    Visit https://pool1.marconi.org and search for your account address
 
 2. Check Payouts
 
-    After ~10 minutes visit https://pool.marconi.org or https://explorer.marconi.org and search for your account address to view payouts
+    After ~10 minutes visit https://pool1.marconi.org or https://explorer.marconi.org and search for your account address to view payouts
 
 _If you're mining on the Testnet refer to the [Testnet Resources](https://github.com/MarconiProtocol/wiki/wiki/Mainnet-Testnet-Resources) wiki for the appropriate URLs_
