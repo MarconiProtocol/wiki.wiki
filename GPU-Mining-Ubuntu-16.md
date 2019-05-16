@@ -55,10 +55,10 @@ Download CUDA Toolkit.
 Note that the following steps can take several minutes to complete.
 
 ```
-$ curl -L https://developer.nvidia.com/compute/cuda/10.0/Prod/local_installers/cuda-repo-ubuntu1604-10-0-local-10.0.130-410.48_1.0-1_amd64 > cuda-repo-ubuntu1604-10-0-local-10.0.130-410.48_1.0-1_amd64
-$ mv cuda-repo-ubuntu1604-10-0-local-10.0.130-410.48_1.0-1_amd64 cuda-repo-ubuntu1604-10-0-local-10.0.130-410.48_1.0-1_amd64.deb
+$ curl -L https://developer.nvidia.com/compute/cuda/10.1/Prod/local_installers/cuda-repo-ubuntu1604-10-1-local-10.1.105-418.39_1.0-1_amd64.deb > cuda-repo-ubuntu1604-10-1-local-10.1.105-418.39_1.0-1_amd64
+$ mv cuda-repo-ubuntu1604-10-1-local-10.1.105-418.39_1.0-1_amd64 cuda-repo-ubuntu1604-10-1-local-10.1.105-418.39_1.0-1_amd64.deb
 $ sudo dpkg -i cuda-repo-ubuntu1604-10-0-local-10.0.130-410.48_1.0-1_amd64.deb
-$ sudo apt-key add /var/cuda-repo-10-0-local-10.0.130-410.48/7fa2af80.pub
+$ sudo apt-key add /var/cuda-repo-10-1-local-10.1.105-418.39/7fa2af80.pub
 $ sudo apt-get update
 $ sudo apt-get install cuda -y
 // reboot the machine
