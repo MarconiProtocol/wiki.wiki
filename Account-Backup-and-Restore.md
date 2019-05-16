@@ -14,7 +14,7 @@ Backup this file to a safe location.
 
 1. Install `mcli`
 
-    Follow Step 1 of the [Setup Instructions](https://github.com/MarconiProtocol/wiki/wiki/Setup-Instructions) to install mcli on a machine.
+    Follow Step 1 of the [Setup Instructions](https://github.com/MarconiProtocol/wiki/wiki/Setup-Instructions-Mainnet) to install mcli on a machine.
 2. Create the accounts directory where your existing account will be restored to
 
     `$ mkdir -p /opt/marconi/accounts`

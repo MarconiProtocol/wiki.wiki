@@ -21,10 +21,15 @@ We are currently hiring for a number of positions; send your resume and cover le
 # Platform
 
 ### What platforms are currently supported?
-If you are managing your own nodes, they should be running Ubuntu 16.04. (Support for Cent OS 7 and Debian 9 will be coming in the near future). If you don't have any local machines that you'd like to connect, you can always provision machines via your favorite cloud provider.
+If you are managing your own nodes, they should be running:
+* Ubuntu 16.04
+* Ubuntu 18.04
+* CentOS 7
+
+If you don't have any local machines that you'd like to connect, you can always [provision machines](https://github.com/MarconiProtocol/wiki/wiki/Creating-Cloud-Instances) via your favorite cloud provider.
 
 ### When will additional platforms be supported?
-Additional platforms will be supported in 2019.
+Additional platforms will be added throughout 2019.
 
 # Setup & Configuration
 
@@ -77,7 +82,7 @@ One of the components may have crashed due to insufficient memory. Please ensure
 Before upgrading or re-installing Marconi please [backup account data](https://github.com/MarconiProtocol/wiki/wiki/Account-Backup-and-Restore) because Account, NodeKey and Network Configuration will need to be reset.
 
 After the backup is complete:
-1. Follow the [Setup Instructions](https://github.com/MarconiProtocol/wiki/wiki/Setup-Instructions) to upgrade to the latest version of Marconi or re-install as needed.
+1. Follow the [Setup Instructions](https://github.com/MarconiProtocol/wiki/wiki/setup-instructions-Mainnet) to upgrade to the latest version of Marconi or re-install as needed.
 2. [Restore the previously backed up account](https://github.com/MarconiProtocol/wiki/wiki/Account-Backup-and-Restore#restoring-an-account)
 3. Reconfigure any previously used NodeKeys via  [`key use`](https://github.com/MarconiProtocol/wiki/wiki/Credential-Management#use-nodekeys)
 4. Reconfigure any previously joined networks via [`join`](https://github.com/MarconiProtocol/wiki/wiki/Network-Management#join-a-network)
@@ -92,7 +97,7 @@ Mining for Marcos (the Marconi token) will be available in 2019.  Details will b
 
 Mining is currently disabled in the Testnet binaries.
 
-Please sign up for the [mailing list](https://marconi.org/?loadJoinModal=true) for updates on when mining is available.
+Please sign up for the [mailing list](https://marconi.org/?mailinglist=true) for updates on when mining is available.
 
 
 ### What IP addresses do you use?
@@ -132,12 +137,12 @@ If you've received a confirmation from testnet@marconi.org that you have marcos 
 ```
 $ mcli -console
 > j process
-> run gmeth
+> start gmeth
 > j credential
 > account balance <0x_ACCOUNT_ADDRESS>
 ```
 
-If you still don't have any marcos please wait a few minutes and try again. It can sometimes take 10-15 minutes after initiating "run gmeth" before you connect to Marconi peers and start syncing blocks.
+If you still don't have any marcos please wait a few minutes and try again. It can sometimes take 10-15 minutes after initiating "start gmeth" before you connect to Marconi peers and start syncing blocks.
 If you've waited 15 minutes and still don't have any marcos, you can see if geth has connected to any marconi peers and is properly syncing blocks.
 
 In _a different console window_ from where mcli and gmeth are running launch the geth console
@@ -182,8 +187,8 @@ Restart mcli
 ```
 $ mcli -console
 > j process
-> run gmeth
-> run middleware
-> run marconid
+> start gmeth
+> start middleware
+> start marconid
 ```
 The Network Filters should now be enabled/disabled based on the what's deployed in the "filters" directory and the flag in `/opt/marconi/etc/marconid/config.yml`.

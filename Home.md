@@ -16,14 +16,17 @@ Here are several primers to get you going:
 * [Upcoming Releases](https://github.com/MarconiProtocol/wiki/wiki/Introduction#upcoming-releases)
 
 ### Installation
-* [**Setup Instructions**](https://github.com/MarconiProtocol/wiki/wiki/Setup-Instructions)
+* [**Setup Instructions**](https://github.com/MarconiProtocol/wiki/wiki/Setup-Instructions-Mainnet)
 * [Command Line Modes](https://github.com/MarconiProtocol/wiki/wiki/Command-Line-Modes)
 * [Background Mode](https://github.com/MarconiProtocol/wiki/wiki/Background-Mode)
-* [**Releases**](https://github.com/MarconiProtocol/wiki/wiki/Releases)
+* Releases
+    * [Mainnet](https://github.com/MarconiProtocol/wiki/wiki/Releases-Mainnet)
+    * [Testnet-1](https://github.com/MarconiProtocol/wiki/wiki/Releases-Testnet-1)
+* [Mainnet & Testnet Resources](https://github.com/MarconiProtocol/wiki/wiki/Mainnet-Testnet-Resources)
 
 ### Credential Management
 * [Create Account](https://github.com/MarconiProtocol/wiki/wiki/Credential-Management#creating-a-new-account)
-* [Fund Account](https://github.com/MarconiProtocol/wiki/wiki/Credential-Management#fund-account)
+* [Fund Testnet Account](https://github.com/MarconiProtocol/wiki/wiki/Credential-Management#fund-account)
 * [Backup & Restore Account](https://github.com/MarconiProtocol/wiki/wiki/Account-Backup-and-Restore)
 * [Other Helpful Commands](https://github.com/MarconiProtocol/wiki/wiki/Credential-Management#unlocking-a-new-account)
 
@@ -48,19 +51,17 @@ Here are several primers to get you going:
 
 # Mining
 * [Overview](https://github.com/MarconiProtocol/wiki/wiki/Mining-Overview)
-* [GPU Mining](https://github.com/MarconiProtocol/wiki/wiki/GPU-Mining)
-* [CPU Mining](https://github.com/MarconiProtocol/wiki/wiki/CPU-Mining)
 * [FAQ](https://github.com/MarconiProtocol/wiki/wiki/Mining-FAQ)
 * [Releases](https://github.com/MarconiProtocol/wiki/wiki/Mining-Releases)
 
 
 # Resources
 * [Website](https://marconi.org/)
-* [Block Explorer](https://explorer.testnet.marconi.org/)
+* [Block Explorer](https://explorer.marconi.org/)
 * [White Paper](https://docsend.com/view/5zragmb)
 * [Telegram](https://t.me/marconiprotocol)
    * [AMA](https://github.com/MarconiProtocol/wiki/wiki/Telegram-AMA)
 * [Blog](https://medium.com/marconiprotocol)
-* [Mailing List](https://marconi.org/?loadJoinModal=true)
+* [Mailing List](https://marconi.org/?mailinglist=true)
 * [FAQ](https://github.com/MarconiProtocol/wiki/wiki/FAQ)
 * [Technical Support](https://github.com/MarconiProtocol/wiki/wiki/Technical-Support)

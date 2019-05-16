@@ -1,6 +1,6 @@
 It's possible run all of the Marconi components in background mode. This enables a Marconi network to persist without open console sessions on each node.
 
-Once a node has been [setup](https://github.com/MarconiProtocol/wiki/wiki/Setup-Instructions) and [has joined a Marconi network](https://github.com/MarconiProtocol/wiki/wiki/Create-A-Network) via `mcli -console` just run the following commands:
+Once a node has been [setup](https://github.com/MarconiProtocol/wiki/wiki/setup-instructions-Mainnet) and [has joined a Marconi network](https://github.com/MarconiProtocol/wiki/wiki/Create-A-Network) via `mcli -console` just run the following commands:
 
 ### Start
 

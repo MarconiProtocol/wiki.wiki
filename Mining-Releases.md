@@ -4,20 +4,50 @@ The following are pre-compiled mining binaries. If you'd prefer to build our you
 
 For instructions on how to use these binaries refer to the following guides:
 
-* [GPU Mining](https://github.com/MarconiProtocol/wiki/wiki/GPU-Mining)
-* [CPU Mining](https://github.com/MarconiProtocol/wiki/wiki/CPU-Mining)
+| Miner | Platform | Setup Guide |
+| ------------- | ------------- | ------------- |
+| GPU | Ubuntu 16.04 | [Setup Guide](https://github.com/MarconiProtocol/wiki/wiki/GPU-Mining-Ubuntu-16) |
+| GPU | Ubuntu 18.04 | [Setup Guide](https://github.com/MarconiProtocol/wiki/wiki/GPU-Mining-Ubuntu-18) |
+| GPU | CentOS 7 | [Setup Guide](https://github.com/MarconiProtocol/wiki/wiki/GPU-Mining-CentOS) |
+| CPU | Ubuntu 16.04 | [Setup Guide](https://github.com/MarconiProtocol/wiki/wiki/CPU-Mining-Ubuntu-16) |
+| CPU | Ubuntu 18.04 | [Setup Guide](https://github.com/MarconiProtocol/wiki/wiki/CPU-Mining-Ubuntu-18) |
+| CPU | CentOS 7 | [Setup Guide](https://github.com/MarconiProtocol/wiki/wiki/CPU-Mining-CentOS) |
 
-# Released Binaries
+# Mainnet
 
-## marconi-stak-v0.1
+## marconi-stak-v0.1.1
 
-| Binary Download | Miner | Platform | Size | SHA1 Checksum | MD5 Checksum |
-| ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |
-| [Download](https://mine.marconi.download/marconi-stak-v0.1-U16.04-generic-nvidia.tar) | GPU - NVIDIA | Ubuntu 16.04 | 43.2 MB | 720b6ffd60db71f126b3e7fddc718ebcc0668a40 | 073b3e6f974b2d7203df732b47174245 |
-| [Download](https://mine.marconi.download/marconi-stak-v0.1-U16.04-generic-amd.tar) | GPU - AMD | Ubuntu 16.04 | 5.6 MB | 29c859cde8fd9b349415f3621803985bb8f28e49 | 70b669e0c66aa63e15aef252fb0959a5 |
-| [Download](https://mine.marconi.download/marconi-stak-v0.1-U16.04-generic-cpu.tar) | CPU | Ubuntu 16.04 | 2.4 MB | 57ad22686b7efb5b94d476197b13fb19e9592088 | 39cc6653a859a1ce6e981befe2fde2d8 |
+| Miner | Platform | Binary Download | Size | SHA1 Checksum |
+| ------------- | ------------- | ------------- | ------------- | ------------- |
+| GPU - NVIDIA | Ubuntu 16.04 | [Download](https://marconi.download/marconi-stak/0.1.1/marconi-stak-v0.1.1-ubuntu.16.04-generic-nvidia.tar) | 43.2 MB | xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx |
+| GPU - NVIDIA | Ubuntu 18.04 | [Download](https://marconi.download/marconi-stak/0.1.1/marconi-stak-v0.1.1-ubuntu.18.04-generic-nvidia.tar) | 43.2 MB | xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx |
+| GPU - NVIDIA | CentOS 7 | [Download](https://marconi.download/marconi-stak/0.1.1/marconi-stak-v0.1.1-centos.7.0-generic-nvidia.tar) | 43.2 MB | xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx |
+| GPU - AMD | Ubuntu 16.04 | [Download](https://marconi.download/marconi-stak/0.1.1/marconi-stak-v0.1.1-ubuntu.16.04-generic-amd.tar) | 5.6 MB | xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx |
+| GPU - AMD | Ubuntu 18.04 | [Download](https://marconi.download/marconi-stak/0.1.1/marconi-stak-v0.1.1-ubuntu.18.04-generic-amd.tar) | 5.6 MB | xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx |
+| GPU - AMD | CentOS 7 | [Download](https://marconi.download/marconi-stak/0.1.1/marconi-stak-v0.1.1-centos.7.0-generic-amd.tar) | 5.6 MB | xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx |
+| CPU | Ubuntu 16.04 | [Download](https://marconi.download/marconi-stak/0.1.1/marconi-stak-v0.1.1-ubuntu.16.04-generic-cpu.tar) | 2.4 MB | xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx |
+| CPU | Ubuntu 18.04 | [Download](https://marconi.download/marconi-stak/0.1.1/marconi-stak-v0.1.1-ubuntu.18.04-generic-cpu.tar) | 2.4 MB | xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx |
+| CPU | CentOS 7 | [Download](https://marconi.download/marconi-stak/0.1.1/marconi-stak-v0.1.1-centos.7.0-generic-cpu.tar) | 2.4 MB | xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx |
+
+**Release Date**: 5/16/19
+
+**Release Notes**
+* Initial release of the Marconi Mainnet miner with CPU and GPU support on Ubuntu 16.04, Ubuntu 18.04 and Cent OS 7
+
+# Testnet-2
+
+## marconi-stak-v0.1.0
+
+| Miner | Platform | Binary Download | Size | SHA1 Checksum |
+| ------------- | ------------- | ------------- | ------------- | ------------- |
+| GPU - NVIDIA | Ubuntu 16.04 | [Download](https://marconi.download/marconi-stak/0.1.0/marconi-stak-v0.1.0-ubuntu.16.04-generic-nvidia.tar) | 43.2 MB | xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx |
+| GPU - NVIDIA | CentOS 7 | [Download](https://marconi.download/marconi-stak/0.1.0/marconi-stak-v0.1.0-centos.7.0-generic-nvidia.tar) | 43.2 MB | xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx |
+| GPU - AMD | Ubuntu 16.04 | [Download](https://marconi.download/marconi-stak/0.1.0/marconi-stak-v0.1.0-ubuntu.16.04-generic-amd.tar) | 5.6 MB | xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx |
+| GPU - AMD | CentOS 7 | [Download](https://marconi.download/marconi-stak/0.1.0/marconi-stak-v0.1.0-centos.7.0-generic-amd.tar) | 5.6 MB | xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx |
+| CPU | Ubuntu 16.04 | [Download](https://marconi.download/marconi-stak/0.1.0/marconi-stak-v0.1.0-ubuntu.16.04-generic-cpu.tar) | 2.4 MB | xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx |
+| CPU | CentOS 7 | [Download](https://marconi.download/marconi-stak/0.1.0/marconi-stak-v0.1.0-centos.7.0-generic-cpu.tar) | 2.4 MB | xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx |
 
 **Release Date**: 3/20/19
 
 **Release Notes**
-* Initial release of the Marconi miner with CPU and GPU support on Ubuntu 16.04
+* Initial release of the Marconi Testnet miner with CPU and GPU support on Ubuntu 16.04 and Cent OS 7

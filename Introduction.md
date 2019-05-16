@@ -38,7 +38,7 @@ The middleware component is composed of three main pieces:
 
 
 _**Go-Marconi**_
-This is the Marconi fork of go-ethereum. go-marconi finds peers through the go-marconi bootnodes and connects itself to others on the network to sync blocks from the Global Chain. Changes have been made to support the CryptoNight Variant 2 (aka CryptoNight v8) hashing algorithm.
+This is the Marconi fork of go-ethereum. go-marconi finds peers through the go-marconi bootnodes and connects itself to others on the network to sync blocks from the Global Chain. Changes have been made to support the CryptoNight Variant 4 (aka CryptoNightR) hashing algorithm.
 
 **_Marconid_**
 The Marconi Daemon creates and manages mPipe connections between nodes. This includes interfacing with the operating system’s networking functionality, establishing peer connections, and handling packet authentication, encryption and decryption. Marconid also contains a processor that executes programmable packets.
@@ -54,7 +54,7 @@ Marco is the primary denomination.
 
 Gauss is small denomination of marco.
 
-1 Marco =  10^18 Gauss
+1 marco =  10^18 Gauss
 
 
 ## Testnet
@@ -72,4 +72,9 @@ Suggest a use case by emailing testnet@marconi.org
 
 
 ## Upcoming Releases
-The next major release will be the Marconi Mainnet, which we anticipate in 2019. The mainnet will be a further refined version of the features introduced in the developer testnet including additional automation steps to simplify deployment, increased support for additional use cases such as Cross Cloud Migration and Load Balancers and the roll out of global chain mining. After the Mainnet launch, we'll continue to integrate additional modules that we have outlined before and are under development, such as branch chains.
+* **October 2019** — Subnet Staking
+  * A staking process where individuals can stake their coins and earn rewards over time while securing the network.
+* **2020** — Marconi Link
+  * An extension to Marconi Pipe called Marconi Link that is designed to work with wireless standards to power scalable mesh networks, both public and private.
+* **2021** — Proof of Network Element
+  * A decentralized metering protocol that captures network node availability and bandwidth over time, and incentivizes network bootstrapping and continued network participation.

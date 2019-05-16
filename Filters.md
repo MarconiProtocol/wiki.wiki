@@ -13,32 +13,24 @@ As part of the preview several different network filters are available now to ru
 ### Blockchain Traffic Filter
 Anyone who operates a network of blockchain nodes needs robust security to [ensure that their network isn't compromised](https://github.com/MarconiProtocol/wiki/wiki/Sample-Use-Cases#securing-blockchain-deployments). The Marconi Network Filters stop attacks by ensuring that only blockchain traffic is flowing across a blockchain network.
 
-[Download the Bitcoin Network Filter](https://github.com/MarconiProtocol/wiki/wiki/Releases#bitcoin-filter)
-
-[Download the Ethereum Network Filter](https://github.com/MarconiProtocol/wiki/wiki/Releases#ethereum-filter)
-
 ### ICMP Filter
 One of the most common ways that attackers discover potential targets on the internet is to ping IP address after IP address until they get a response. When a machine responds that paints them as a target since if they're responding to ping then other ports may be open as well. The Marconi Network Filter can block all ICMP (ping) requests so that a node is hidden.
 
-[Download the ICMP Network Filter](https://github.com/MarconiProtocol/wiki/wiki/Releases#icmp-filter)
+_All filters can be downloaded from the [Releases](https://github.com/MarconiProtocol/wiki/wiki/Releases-Mainnet) page_
 
 # Using a Marconi Filter
 
 1. Create a Marconi Network
-    Use the [Setup](https://github.com/MarconiProtocol/wiki/wiki/Setup-Instructions) and [Network Creation](https://github.com/MarconiProtocol/wiki/wiki/Create-A-Network) to create a network.
+    Use the [Setup](https://github.com/MarconiProtocol/wiki/wiki/setup-instructions-Mainnet) and [Network Creation](https://github.com/MarconiProtocol/wiki/wiki/Create-A-Network) to create a network.
 
 2. Create a filters directory
 
     ```
     $ mkdir /opt/marconi/bin/filters
-    ```
-
-3. Download the network filter from the [releases page](https://github.com/MarconiProtocol/wiki/wiki/Releases#network-filters) to the filters directory
-
-    ```
     $ cd /opt/marconi/bin/filters
-    $ curl -L http://filters.marconi.download/icmp_filter.so > icmp_filter.so
     ```
+
+3. Download the network filters from the [releases page](https://github.com/MarconiProtocol/wiki/wiki/Releases-Mainnet) to the filters directory. Move any filters you don't want to use out of the filters directory.
 
 4. Toggle the filters flag
 
@@ -56,9 +48,9 @@ One of the most common ways that attackers discover potential targets on the int
     > exit
     $ mcli -console
     > j process
-    > run gmeth
-    > run middleware
-    > run marconid
+    > start gmeth
+    > start middleware
+    > start marconid
     ```
 
     If you run into any issues enabling or disabling the filters please see the [FAQ](https://github.com/MarconiProtocol/wiki/wiki/FAQ#network-filters)

@@ -33,7 +33,7 @@ Only OpenStack cloud providers are supported for this use case right now. If you
             * Depending on which cloud provider you're using this may not be necessary. Refer to this [guide](https://github.com/MarconiProtocol/wiki/wiki/Creating-Cloud-Instances#ovh) to lookup the cloud provider that you're using today.
 
 2. Node Setup
-    1. Follow the [setup instructions](https://github.com/MarconiProtocol/wiki/wiki/Setup-Instructions) to install Marconi on each cloud instance.
+    1. Follow the [setup instructions](https://github.com/MarconiProtocol/wiki/wiki/setup-instructions-Mainnet) to install Marconi on each cloud instance.
     2. Make note of the **nodeID** that is created for each node so you can add that to the network in the following steps.
 
 3. Network Setup
@@ -63,7 +63,7 @@ The Marconi Protocol enables anyone to quickly and easily spin up their own secu
         * UDP: 24000-31919
             * Depending on which cloud provider you're using this may not be necessary. Refer to this [guide](https://github.com/MarconiProtocol/wiki/wiki/Creating-Cloud-Instances#ovh) to lookup the cloud provider that you're using today.
 4. Node Setup
-    1. Follow the [setup instructions](https://github.com/MarconiProtocol/wiki/wiki/Setup-Instructions) to install Marconi on the local machine and exit node.
+    1. Follow the [setup instructions](https://github.com/MarconiProtocol/wiki/wiki/setup-instructions-Mainnet) to install Marconi on the local machine and exit node.
     2. Make note of the **nodeID** that is created for each node so you can add that to the network in the following steps.
 
 4. Network Setup
@@ -92,7 +92,7 @@ The Marconi Protocol offers a simple solution for connecting any number of branc
         * UDP: 24000-31919
 
 2. Node Setup
-    1. Follow the [setup instructions](https://github.com/MarconiProtocol/wiki/wiki/Setup-Instructions) to install Marconi on each node.
+    1. Follow the [setup instructions](https://github.com/MarconiProtocol/wiki/wiki/setup-instructions-Mainnet) to install Marconi on each node.
     2. Make note of the **nodeID** that is created for each node so you can add that to the network in the following steps.
 
 3. Network Setup
@@ -123,7 +123,7 @@ The Marconi Protocol establishes secure connections between all nodes in a netwo
         * UDP: 24000-31919
 
 2. Node Setup
-    1. Follow the [setup instructions](https://github.com/MarconiProtocol/wiki/wiki/Setup-Instructions) to install Marconi on each node in your blockchain network.
+    1. Follow the [setup instructions](https://github.com/MarconiProtocol/wiki/wiki/setup-instructions-Mainnet) to install Marconi on each node in your blockchain network.
     2. Make note of the **nodeID** that is created for each node so you can add that to the network in the following steps.
 
 3. Network Setup
@@ -154,7 +154,7 @@ With the Marconi Protocol organizations can gain many of the benefits of softwar
         * UDP: 24000-31919
 
 2. Node Setup
-    1. Follow the [setup instructions](https://github.com/MarconiProtocol/wiki/wiki/Setup-Instructions) to install Marconi on each node.
+    1. Follow the [setup instructions](https://github.com/MarconiProtocol/wiki/wiki/setup-instructions-Mainnet) to install Marconi on each node.
     2. Make note of the **nodeID** that is created for each node so you can add that to the network in the following steps.
 
 3. Network Setup

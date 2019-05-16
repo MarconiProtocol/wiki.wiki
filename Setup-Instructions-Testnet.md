@@ -1,10 +1,13 @@
-You can use the following steps to setup Marconi on a machine you'd like to connect to a Marconi Network.
+You can use the following steps to setup Marconi on a machine you'd like to connect to the Marconi **Testnet**.
+
+If you'd like you explore the Marconi **Mainnet** [please refer to these instructions](https://github.com/MarconiProtocol/temp-wiki/wiki/Setup-Instructions-Mainnet).
 
 ## Minimum Requirements
 
 **Operating System**
 
-Ubuntu 16.04; Cent OS 7 support will be coming in the near future.
+* Ubuntu 16.04
+* Ubuntu 18.04 and Cent OS 7 support coming soon
 
 **Memory**
 * 2GB of memory
@@ -34,10 +37,10 @@ _We recommend using a non-root user for the following steps. However, if you cho
 $ sudo mkdir -p /opt/marconi && sudo chown $USER:$USER /opt/marconi
 ```
 
-Downloaded the binaries and untar them. (The URL is also available on the [releases page](https://github.com/MarconiProtocol/wiki/wiki/Releases).)
+Downloaded the binaries and untar them. The specific download link for each Testnet and for your specific platform is available on the releases wiki for [Testnet-1](https://github.com/MarconiProtocol/wiki/wiki/Releases-Testnet-1) and [Testnet-2](https://github.com/MarconiProtocol/wiki/wiki/Releases-Testnet-2).
 
 ```console
-$ cd /opt/marconi && curl -L https://marconi.download | tar -xz
+$ cd /opt/marconi && curl -L [download_link] | tar -xz
 ```
 
 Run mcli in download mode to get all of the required components.

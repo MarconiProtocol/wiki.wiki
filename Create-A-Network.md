@@ -18,7 +18,7 @@ To start you'll need a few nodes to connect. Each of these should be running Ubu
 ## Step 1 - Setup Marconi
 For this guide let's assume you have **Node A**, **Node B** and **Node C** and wish to connect them using Marconi.
 
-Run through the **[setup instructions](https://github.com/MarconiProtocol/wiki/wiki/Setup-Instructions)** on each node. (You'll only need Marcos on **Node A** which we will use to manage the network.)
+Run through the **[setup instructions](https://github.com/MarconiProtocol/wiki/wiki/setup-instructions-Mainnet)** on each node. (You'll only need Marcos on **Node A** which we will use to manage the network.)
 
 Make note of the NodeID for each node since you'll be referencing that later.
 
@@ -75,9 +75,9 @@ Launch all Marconi components on **Node A**, **Node B** and **Node C** if they a
 ```
 $ mcli -console
 > j process
-> run gmeth
-> run middleware
-> run marconid
+> start gmeth
+> start middleware
+> start marconid
 ```
 
 It can take up to a minute or two for all of the mPipes to be established across the nodes.

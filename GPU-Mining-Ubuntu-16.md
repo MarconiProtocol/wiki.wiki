@@ -1,6 +1,6 @@
 This guide will help you get started mining for Marconi Coins using your GPU and Marconi Pool.
 
-Note that this guide refers to the official mining binaries. The source code will be available shortly if you'd prefer to compile your own binary.
+Official mining binaries have been provided, but you can also compile from source using the [marconi-stak repo](https://git.marconi.org/marconiprotocol/marconi-stak).
 
 For general information about Marconi mining please refer to the [Mining Overview](https://github.com/MarconiProtocol/wiki/wiki/Mining-Overview).
 
@@ -14,7 +14,7 @@ For general information about Marconi mining please refer to the [Mining Overvie
 
 ## Step 1 - Create Marconi Account
 
-Follow the [setup guide](https://github.com/MarconiProtocol/wiki/wiki/Setup-Instructions) to create an account for your mined coins
+Depending on where you are mining, follow the [Mainnet setup guide](https://github.com/MarconiProtocol/wiki/wiki/Setup-Instructions-Mainnet) or [Testnet setup guide](https://github.com/MarconiProtocol/wiki/wiki/Setup-Instructions-Testnet) to create an account for your mined coins
 
 ## Step 2 - Install Dependencies
 
@@ -29,13 +29,16 @@ $ sudo apt update && sudo apt install libmicrohttpd-dev libssl-dev libhwloc-dev
     _NVIDIA_
 
     ```
-    $ curl -L https://mine.marconi.download/marconi-stak-v0.1-U16.04-generic-nvidia.tar > marconi-stak.tar
+    $ curl -L https://marconi.download/marconi-stak/0.1.1/marconi-stak-v0.1.1-ubuntu.16.04-generic-nvidia.tar > marconi-stak.tar
     ```
 
     _AMD_
+
     ```
-    $ curl -L https://mine.marconi.download/marconi-stak-v0.1-U16.04-generic-amd.tar > marconi-stak.tar
+    $ curl -L https://marconi.download/marconi-stak/0.1.1/marconi-stak-v0.1.1-ubuntu.16.04-generic-amd.tar > marconi-stak.tar
     ```
+
+    _If you'd like to mine on the Testnet please refer to the [Mining Releases](https://github.com/MarconiProtocol/wiki/wiki/Mining-Releases) for the appropriate download URL_
 
 2. Untar
 
@@ -118,8 +121,10 @@ When prompted you can setup a web-based mining UI if desired.
 
 1. Check Progress
 
-    Visit https://pool.testnet2.marconi.org and search for your account address
+    Visit https://pool.marconi.org and search for your account address
 
 2. Check Payouts
 
-    After ~10 minutes visit https://pool.testnet2.marconi.org or https://explorer.testnet2.marconi.org and search for your account address to view payouts
+    After ~10 minutes visit https://pool.marconi.org or https://explorer.marconi.org and search for your account address to view payouts
+
+_If you're mining on the Testnet refer to the [Testnet Resources](https://github.com/MarconiProtocol/wiki/wiki/Mainnet-Testnet-Resources) wiki for the appropriate URLs_

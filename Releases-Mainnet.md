@@ -1,0 +1,29 @@
+Refer to this wiki for [Setup Instructions](https://github.com/MarconiProtocol/wiki/wiki/Setup-Instructions-Mainnet)
+
+## mcli v1.0.0
+| Platform | Download Link | Size | SHA1 Checksum |
+| ------------- | ------------- | ------------- | ------------- |
+| Ubuntu 16.04 | [marconi-mcli-mainnet-v1.0.0-ubuntu.16.04.tar.gz](https://marconi.download/mainnet/1.0.0/marconi-mcli-mainnet-v1.0.0-ubuntu.16.04.tar.gz) | 3.4M | e02d23262bf78ee4fad6e9b6204b83744a8d95d1 |
+| Ubuntu 18.04 | [marconi-mcli-mainnet-1.0.0-ubuntu.18.04.tar.gz](https://marconi.download/mainnet/1.0.0/marconi-mcli-mainnet-v1.0.0-ubuntu.18.04.tar.gz) | 3.4M | 132afe5c63f4c5d66d9ebc9a8e018f78a1e795fd |
+| CentOS 7 | [marconi-mcli-mainnet-v1.0.0-centos.7.6.tar.gz](https://marconi.download/mainnet/1.0.0/marconi-mcli-mainnet-v1.0.0-centos.7.6.tar.gz ) | 3.4M | 317acf3f2567f314bf73d33bcbfdfdc956fd08eb |
+
+ASC's for [PGP/GPG Verification](https://github.com/MarconiProtocol/wiki/wiki/PGP-GPG-Verification) of Marconi Components:
+
+| Platform | mcli | gmeth | middleware | marconid |
+| ------------- | ------------- | ------------- | ------------- | ------------- |
+| Ubuntu 16.04 | [mcli](https://marconi.download/mainnet/1.0.0/marconi-mcli-mainnet-v1.0.0-ubuntu.16.04.asc) | [gmeth](https://marconi.download/mainnet/1.0.0/marconi-gmeth-mainnet-v1.0.0-ubuntu.16.04.asc) | [middleware](https://marconi.download/mainnet/1.0.0/marconi-middleware-mainnet-v1.0.0-ubuntu.16.04.asc) | [marconid](https://marconi.download/mainnet/1.0.0/marconi-marconid-mainnet-v1.0.0-ubuntu.16.04.asc) |
+| Ubuntu 18.04 | [mcli](https://marconi.download/mainnet/1.0.0/marconi-mcli-mainnet-v1.0.0-ubuntu.18.04.asc) | [gmeth](https://marconi.download/mainnet/1.0.0/marconi-gmeth-mainnet-v1.0.0-ubuntu.18.04.asc) | [middleware](https://marconi.download/mainnet/1.0.0/marconi-middleware-mainnet-v1.0.0-ubuntu.18.04.asc) | [marconid](https://marconi.download/mainnet/1.0.0/marconi-marconid-mainnet-v1.0.0-ubuntu.18.04.asc) |
+| CentOS 7 | [mcli](https://marconi.download/mainnet/1.0.0/marconi-mcli-mainnet-v1.0.0-centos.7.6.asc) | [gmeth](https://marconi.download/mainnet/1.0.0/marconi-gmeth-mainnet-v1.0.0-centos.7.6.asc) | [middleware](https://marconi.download/mainnet/1.0.0/marconi-middleware-mainnet-v1.0.0-centos.7.6.asc) | [marconid](https://marconi.download/mainnet/1.0.0/marconi-marconid-mainnet-v1.0.0-centos.7.6.asc) |
+
+**Release Notes**
+* Initial release of the Marconi Mainnet includes a complete blockchain with the Marconi Client (mcli), MarconiD, Middleware, and Go-Marconi.
+
+## Sample Network Filters
+
+Refer to this wiki for [Network Filter Instructions](https://github.com/MarconiProtocol/wiki/wiki/Filters#using-a-marconi-filter)
+
+| Platform | Download Link | Size | SHA1 Checksum |
+| ------------- | ------------- | ------------- | ------------- |
+| Ubuntu 16.04 | [marconi-filters-mainnet-v1.0.0-ubuntu.16.04.tar.gz](https://marconi.download/mainnet/1.0.0/marconi-filters-mainnet-v1.0.0-ubuntu.16.04.tar.gz) | 9.3M | f2db5d5d6f0a216e549ea0ee0cdc5c5497cc39c7 |
+| Ubuntu 18.04 | [marconi-filters-mainnet-v1.0.0-ubuntu.18.04.tar.gz](https://marconi.download/mainnet/1.0.0/marconi-filters-mainnet-v1.0.0-ubuntu.18.04.tar.gz) | 9.3M | 9c3f77fb5416756ae65edfb1ba8f1f58ce6f36d4 |
+| CentOS 7 | [marconi-filters-mainnet-v1.0.0-centos.7.6.tar.gz](https://marconi.download/mainnet/1.0.0/marconi-filters-mainnet-v1.0.0-centos.7.6.tar.gz ) | 9.3M | 47da5b74b2b617a293eb6f3f6b80881f5bff85ba |
