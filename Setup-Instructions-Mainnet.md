@@ -75,7 +75,7 @@ $ sudo chown root:root bin/marconid_linux_amd64
 $ sudo chmod 4755 bin/marconid_linux_amd64
 ```
 
-## Step 2 - Create Account & Node ID
+## Step 2 - Create Account
 
 Launch mcli
 
@@ -93,6 +93,10 @@ This will display your account address. Make a note of this as it will be needed
 
 **_WARNING: Remember the password used to create your account since it cannot be recovered if forgotten. It's good practice to [create a backup](https://github.com/MarconiProtocol/wiki/wiki/Account-Backup-and-Restore) if this isn't a test account._**
 
+_FYI: If you are only interested in mining you can stop here and skip the Steps 3 & 4_
+
+## Step 3 - Create Node ID
+
 Generate a set of public and private keys for a node.
 
 ```
@@ -101,7 +105,7 @@ Generate a set of public and private keys for a node.
 
 This will also output the **nodeID**. Note that NodeId's always start with "Nx" to help differentiate them from account addresses and network addresses. Make note of this as it will be used for tasks like adding a node to a network.
 
-## Step 3 - Run Components
+## Step 4 - Run Components
 
 Jump to the `process` mode to start all of the required components.
 
