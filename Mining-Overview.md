@@ -20,7 +20,7 @@ The rationale is explained in greater detail in a previous [blog post](https://m
 | CPU | CentOS 7 | [Setup Guide](https://github.com/MarconiProtocol/wiki/wiki/CPU-Mining-CentOS) |
 
 ## Mining Pool Details
-* Pays out every 10 minutes based on proportional shares contributed
+* Pays out multiple times every day based on proportional shares contributed
 
 # Hashing Algorithm
 Proofs of work on Marconi’s global chain make use of the standard CryptoNight variant 4 hash function, sometimes also referred to as CryptoNightR. We use CryptoNight for its strong ASIC resistance and to put CPUs and GPUs on more equal footing. However, while the hash function hasn't been changed, there's one related thing which has: the blob of bytes that gets passed as input to the hash function. We construct this blob slightly differently than, for example, the way Monero constructs the hash blob. This change was for compatibility with the block header format of Marconi's global chain, which is much closer to Ethereum than to Monero. Hash rates are not affected. But it means that existing mining software is not immediately compatible with Marconi, even if the software supports CryptoNight hashing. However, if you have any existing mining hardware which works well for CryptoNight-based currencies--whether CPUs or GPUs--then this same hardware will be just as efficient when mining marcos. You can put your rig to work via the Marconi Miner software.

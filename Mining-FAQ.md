@@ -37,7 +37,7 @@ Host your own Mining Pool
 
 2. Check Payouts
 
-    After ~10 minutes of mining visit https://pool1.marconi.org or https://explorer.marconi.org and search for your account address to view payouts
+    Payouts occur multiple times every day. Visit https://pool1.marconi.org or https://explorer.marconi.org and search for your account address to view payouts
 
 ### Will you set a difficulty Bomb for mining?
 No.
