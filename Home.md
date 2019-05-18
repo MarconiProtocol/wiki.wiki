@@ -19,7 +19,7 @@ Here are several primers to get you going:
 * [**Setup Instructions**](https://github.com/MarconiProtocol/wiki/wiki/Setup-Instructions-Mainnet)
 * [Command Line Modes](https://github.com/MarconiProtocol/wiki/wiki/Command-Line-Modes)
 * [Background Mode](https://github.com/MarconiProtocol/wiki/wiki/Background-Mode)
-* Releases
+* **Releases**
     * [Mainnet](https://github.com/MarconiProtocol/wiki/wiki/Releases-Mainnet)
     * [Testnet-1](https://github.com/MarconiProtocol/wiki/wiki/Releases-Testnet-1)
 * [Mainnet & Testnet Resources](https://github.com/MarconiProtocol/wiki/wiki/Mainnet-Testnet-Resources)
