@@ -62,7 +62,7 @@ It's coming soon. Stay tuned.
 Right now all network and account access is through the the Marconi CLI. Stay tuned for future updates.
 
 ### Where is the source code for the miner?
-The code will be available in April.
+[marconi-stak repo](https://git.marconi.org/marconiprotocol/marconi-stak)
 
 
 
