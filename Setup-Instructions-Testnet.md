@@ -40,7 +40,7 @@ $ sudo mkdir -p /opt/marconi && sudo chown $USER:$USER /opt/marconi
 Downloaded the binaries and untar them. The specific download link for each Testnet and for your specific platform is available on the releases wiki for [Testnet-1](https://github.com/MarconiProtocol/wiki/wiki/Releases-Testnet-1) and [Testnet-2](https://github.com/MarconiProtocol/wiki/wiki/Releases-Testnet-2).
 
 ```console
-$ cd /opt/marconi && curl -L [download_link] | tar -xz
+$ cd /opt/marconi && curl -L https://marconi.download/testnet1/0.1.0/marconi-mcli-testnet1-v0.1.0-ubuntu.16.04.tar.gz | tar -xz
 ```
 
 Run mcli in download mode to get all of the required components.
