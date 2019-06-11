@@ -12,6 +12,7 @@ Here are several primers to get you going:
 * [Architecture](https://github.com/MarconiProtocol/wiki/wiki/Introduction#architecture)
 * [Marconi Networks](https://github.com/MarconiProtocol/wiki/wiki/Introduction#marconi-networks)
 * [Marcos (Marconi tokens)](https://github.com/MarconiProtocol/wiki/wiki/Introduction#marcos-marconi-tokens)
+* [What is gas?](https://github.com/MarconiProtocol/wiki/wiki/What-Is-Gas)
 * [Testnet](https://github.com/MarconiProtocol/wiki/wiki/Introduction#testnet)
 * [Upcoming Releases](https://github.com/MarconiProtocol/wiki/wiki/Introduction#upcoming-releases)
 

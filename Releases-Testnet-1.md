@@ -3,7 +3,7 @@ Refer to this wiki for [Setup Instructions](https://github.com/MarconiProtocol/w
 ## mcli v0.1.0
 | Platform | Download Link | Size | SHA1 Checksum |
 | ------------- | ------------- | ------------- | ------------- |
-| Ubuntu 16.04 | [marconi-mcli-testnet1-v0.1.0-ubuntu.16.04.tar.gz](https://marconi.download/testnet1/0.1.0/marconi-mcli-testnet1-v0.1.0-ubuntu.16.04.tar.gz) | 8M | b5812b764836d7f56b8a22e0c915a4880ee3d6e6 |
+| Ubuntu 16.04 | [marconi-mcli-testnet1-v0.1.0-ubuntu.16.04.tar.gz](https://marconi.download/testnet1/0.1.0/marconi-mcli-testnet1-v0.1.0-ubuntu.16.04.tar.gz) | 8M | 48a028ab173c80223060264865cfc8570b255db1 |
 
 ASC's for [PGP/GPG Verification](https://github.com/MarconiProtocol/wiki/wiki/PGP-GPG-Verification) of Marconi Components:
 
