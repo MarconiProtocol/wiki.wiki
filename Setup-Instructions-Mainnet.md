@@ -1,6 +1,6 @@
 You can use the following steps to setup Marconi on a machine you'd like to connect to the Marconi **Mainnet**.
 
-If you'd like you explore the Marconi **Testnet** [please refer to these instructions](https://github.com/MarconiProtocol/temp-wiki/wiki/Setup-Instructions-Testnet).
+If you'd like you explore the Marconi **Testnet** [please refer to these instructions](https://github.com/MarconiProtocol/wiki/wiki/Setup-Instructions-Testnet).
 
 ## Minimum Requirements
 
