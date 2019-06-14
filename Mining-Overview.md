@@ -1,5 +1,5 @@
 # How To Mine
-The easiest way to mine marcos is to run Marconi Miner. This is a fork of XMR-Stak which we've tweaked to work with Marconi Protocol. The miner supports CPUs as well as AMD and NVIDIA GPUs, and works on Linux. Mac OS and Windows are coming soon. Just point the miner at Marconi’s zero-fee [mining pool](https://pool1.marconi.org) and you’re done!
+The easiest way to mine marcos is to run Marconi Miner. This is a fork of XMR-Stak which we've tweaked to work with Marconi Protocol. The miner supports CPUs as well as AMD and NVIDIA GPUs, and works on Linux and Windows. Mac OS is coming soon. Just point the miner at Marconi’s zero-fee [mining pool](https://pool1.marconi.org) and you’re done!
 
 To protect the network while it grows there will be only two ways to mine initially:
 
@@ -15,9 +15,11 @@ The rationale is explained in greater detail in a previous [blog post](https://m
 | GPU | Ubuntu 16.04 | [Setup Guide](https://github.com/MarconiProtocol/wiki/wiki/GPU-Mining-Ubuntu-16) |
 | GPU | Ubuntu 18.04 | [Setup Guide](https://github.com/MarconiProtocol/wiki/wiki/GPU-Mining-Ubuntu-18) |
 | GPU | CentOS 7 | [Setup Guide](https://github.com/MarconiProtocol/wiki/wiki/GPU-Mining-CentOS) |
+| GPU | Windows 7 & 10 | [Setup Guide](https://github.com/MarconiProtocol/wiki/wiki/GPU-Mining-Windows) |
 | CPU | Ubuntu 16.04 | [Setup Guide](https://github.com/MarconiProtocol/wiki/wiki/CPU-Mining-Ubuntu-16) |
 | CPU | Ubuntu 18.04 | [Setup Guide](https://github.com/MarconiProtocol/wiki/wiki/CPU-Mining-Ubuntu-18) |
 | CPU | CentOS 7 | [Setup Guide](https://github.com/MarconiProtocol/wiki/wiki/CPU-Mining-CentOS) |
+| CPU | Windows 7 & 10 | [Setup Guide](https://github.com/MarconiProtocol/wiki/wiki/CPU-Mining-Windows) |
 
 ## Mining Pool Details
 * Pays out multiple times every day based on proportional shares contributed

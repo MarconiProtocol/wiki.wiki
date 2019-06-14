@@ -55,7 +55,7 @@ The CryptoNight hash function is designed to be ASIC resistant.
 The Marconi Protocol uses its own blockchain and has not been integrated with any 3rd party wallets at this time. Any marcos stored in an unsupported 3rd party wallet may be lost forever.
 
 ### When will Windows support be released?
-It's coming soon. Stay tuned.
+It's been released! Check out the [Mining Overview](https://github.com/MarconiProtocol/wiki/wiki/Mining-Overview) page for details
 
 ### What kind of interface will you provide?
 
