@@ -9,9 +9,11 @@ For instructions on how to use these binaries refer to the following guides:
 | GPU | Ubuntu 16.04 | [Setup Guide](https://github.com/MarconiProtocol/wiki/wiki/GPU-Mining-Ubuntu-16) |
 | GPU | Ubuntu 18.04 | [Setup Guide](https://github.com/MarconiProtocol/wiki/wiki/GPU-Mining-Ubuntu-18) |
 | GPU | CentOS 7 | [Setup Guide](https://github.com/MarconiProtocol/wiki/wiki/GPU-Mining-CentOS) |
+| GPU | Windows 7 & 10 | [Setup Guide](https://github.com/MarconiProtocol/wiki/wiki/GPU-Mining-Windows) |
 | CPU | Ubuntu 16.04 | [Setup Guide](https://github.com/MarconiProtocol/wiki/wiki/CPU-Mining-Ubuntu-16) |
 | CPU | Ubuntu 18.04 | [Setup Guide](https://github.com/MarconiProtocol/wiki/wiki/CPU-Mining-Ubuntu-18) |
 | CPU | CentOS 7 | [Setup Guide](https://github.com/MarconiProtocol/wiki/wiki/CPU-Mining-CentOS) |
+| CPU | Windows 7 & 10 | [Setup Guide](https://github.com/MarconiProtocol/wiki/wiki/CPU-Mining-Windows) |
 
 # Mainnet
 
