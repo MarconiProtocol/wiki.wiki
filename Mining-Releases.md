@@ -15,6 +15,19 @@ For instructions on how to use these binaries refer to the following guides:
 
 # Mainnet
 
+## marconi-stak-v1.0.0
+
+| Miner | Platform | Binary Download | Size | SHA1 Checksum |
+| ------------- | ------------- | ------------- | ------------- | ------------- |
+| GPU - NVIDIA | Windows 7 & 10 | [Download](https://marconi.download/marconi-stak/1.0.0/marconi-stak-v1.0.0-windows-cuda.zip) | 20.9 MB | ca8cf5375b7d944e05a1a4aad666b666 |
+| GPU - AMD | Windows 7 & 10 | [Download](https://marconi.download/marconi-stak/1.0.0/marconi-stak-v1.0.0-windows-amd.zip) | 707 Kb | 32aee59d6ae6271d6557d452e8685235 |
+| CPU | Windows 7 & 10 | [Download](https://marconi.download/marconi-stak/1.0.0/marconi-stak-v1.0.0-windows-generic-cpu.zip) | 441 Kb | 5180a003e457bb0dee62cc02a307e687 |
+
+**Release Date**: 6/14/19
+
+**Release Notes**
+* Initial release of the Marconi Mainnet miner with CPU and GPU support on Windows 7 & 10
+
 ## marconi-stak-v0.1.1
 
 | Miner | Platform | Binary Download | Size | SHA1 Checksum |
