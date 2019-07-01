@@ -40,7 +40,7 @@ Example
 $ mcli -console
 > j credential
 > account unlock 0x3c5358ebE9c7751fBaedDa74DB47199B3E0D0318
-Please enter your account password: 
+Please enter your account password:
 ************
 Account unlocked: true
 ```
@@ -88,7 +88,7 @@ Recommended Gas Limit: 30000
 
 For the Testnet you can [request Marcos](https://github.com/MarconiProtocol/wiki/wiki/Credential-Management#fund-account) to explore the Marconi Protocol. More details about how to mine Marcos will be available closer to the Mainnet launch.
 
-If you're unsure how much to set for the gas price or limit go to the [Testnet Block Explorer](https://explorer.testnet.marconi.org/home) to view the gas price & limit for the latest block and calculate your settings accordingly.
+If you're unsure how much to set for the gas price or limit go to the [Testnet Block Explorer](https://explorer.testnet1.marconi.org/home) or [Mainnet Block Explorer](https://explorer.marconi.org/home) to view the gas price & limit for the latest block and calculate your settings accordingly.
 
 ## Transaction Receipts
 
@@ -196,5 +196,3 @@ Please enter your account password: ****
 Exported 2 keys to:
 /opt/marconi/accounts/Account_Key-0x7c3031e6f4e28d3ceef5b4a452499cdd0e71a803_mpkeys
 ```
-
- 

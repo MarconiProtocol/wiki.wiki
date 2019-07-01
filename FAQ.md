@@ -126,7 +126,7 @@ $ mcli -console
 If you idle for more than 5 minutes, you will automatically be logged out of your account and will need to log back in.
 
 ### What should I set for the gas price & gas limit when sending a transaction?
-Go to the [Testnet Block Explorer](https://explorer.testnet.marconi.org/home) to view the gas price & limit for the latest block and calculate your settings accordingly.
+Go to the [Mainnet Block Explorer](https://explorer.marconi.org/home) or [Testnet Block Explorer](https://explorer.testnet1.marconi.org/home) to view the gas price & limit for the latest block and calculate your settings accordingly.
 
 # Getting Marcos
 ### How do I get Marcos?
