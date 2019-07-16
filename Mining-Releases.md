@@ -21,9 +21,9 @@ For instructions on how to use these binaries refer to the following guides:
 
 | Miner | Platform | Binary Download | Size | SHA1 Checksum |
 | ------------- | ------------- | ------------- | ------------- | ------------- |
-| GPU - NVIDIA | Windows 7 & 10 | [Download](https://marconi.download/marconi-stak/1.0.1/marconi-stak-v1.0.1-windows-cuda.tar.gz) | 20.9 MB | 556294c744cb7db1dd1d81a1c662a51359e25fdd |
-| GPU - AMD | Windows 7 & 10 | [Download](https://marconi.download/marconi-stak/1.0.1/marconi-stak-v1.0.1-windows-amd.tar.gz) | 707 Kb | b6a445379fc41bf95c9ee426246a8b0f38a45e3b |
-| CPU | Windows 7 & 10 | [Download](https://marconi.download/marconi-stak/1.0.1/marconi-stak-v1.0.1-windows-generic-cpu.tar.gz) | 440 Kb | 09e3c940069aa4de3c9a43362dad2c727fabb103 |
+| GPU - NVIDIA | Windows 7 & 10 | [Download](https://marconi.download/marconi-stak/1.0.1/marconi-stak-v1.0.1-windows-cuda.zip) | 20.9 MB | c27c305191f64cd410835a7e3251e896ad0a29f7 |
+| GPU - AMD | Windows 7 & 10 | [Download](https://marconi.download/marconi-stak/1.0.1/marconi-stak-v1.0.1-windows-amd.zip) | 707 Kb | 662a514131bb38ddb5e422efbf1f36f274725a23 |
+| CPU | Windows 7 & 10 | [Download](https://marconi.download/marconi-stak/1.0.1/marconi-stak-v1.0.1-windows-generic-cpu.zip) | 441 Kb | 31c700e51ff5d0753ac1fe25ae960a0982e6b0e9 |
 
 **Release Date**: 7/16/19
 
