@@ -28,7 +28,7 @@ Install OpenSSL if it's not already available on the machine.
 1. Download and un-zip
 
     ```
-    https://marconi.download/marconi-stak/1.0.0/marconi-stak-v1.0.0-windows-generic-cpu.zip
+    https://marconi.download/marconi-stak/1.0.1/marconi-stak-v1.0.1-windows-generic-cpu.tar.gz
     ```
 
     _If you'd like to mine on the Testnet please refer to the [Mining Releases](https://github.com/MarconiProtocol/wiki/wiki/Mining-Releases) for the appropriate download URL_

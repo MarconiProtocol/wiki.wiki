@@ -17,6 +17,19 @@ For instructions on how to use these binaries refer to the following guides:
 
 # Mainnet
 
+## marconi-stak-v1.0.1
+
+| Miner | Platform | Binary Download | Size | SHA1 Checksum |
+| ------------- | ------------- | ------------- | ------------- | ------------- |
+| GPU - NVIDIA | Windows 7 & 10 | [Download](https://marconi.download/marconi-stak/1.0.1/marconi-stak-v1.0.1-windows-cuda.tar.gz) | 20.9 MB | 556294c744cb7db1dd1d81a1c662a51359e25fdd |
+| GPU - AMD | Windows 7 & 10 | [Download](https://marconi.download/marconi-stak/1.0.1/marconi-stak-v1.0.1-windows-amd.tar.gz) | 707 Kb | b6a445379fc41bf95c9ee426246a8b0f38a45e3b |
+| CPU | Windows 7 & 10 | [Download](https://marconi.download/marconi-stak/1.0.1/marconi-stak-v1.0.1-windows-generic-cpu.tar.gz) | 440 Kb | 09e3c940069aa4de3c9a43362dad2c727fabb103 |
+
+**Release Date**: 7/16/19
+
+**Release Notes**
+* Resolved an issue where miners sometimes disconnected due to duplicate shares
+
 ## marconi-stak-v1.0.0
 
 | Miner | Platform | Binary Download | Size | SHA1 Checksum |
