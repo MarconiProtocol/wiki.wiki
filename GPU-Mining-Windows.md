@@ -26,7 +26,7 @@ Install OpenSSL if it's not already available on the machine.
 
 ## Step 3 - Download Miner
 
-1. Download and un-zip
+1. Download
 
     _NVIDIA_
 

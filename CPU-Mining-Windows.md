@@ -25,7 +25,7 @@ Install OpenSSL if it's not already available on the machine.
 
 ## Step 3 - Download Miner
 
-1. Download and un-zip
+1. Download
 
     ```
     https://marconi.download/marconi-stak/1.0.1/marconi-stak-v1.0.1-windows-generic-cpu.tar.gz
