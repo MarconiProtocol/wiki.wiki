@@ -28,7 +28,7 @@ On **Node A**:
 
 Get the account address
 ```
-$ mcli -console
+$ mcli
 > j credential
 > account list
 ```
@@ -65,7 +65,7 @@ On **Node A**, **Node B** and **Node C**:
 Join the new network using the network address from Step 2
 
 ```
-$ mcli -console
+$ mcli
 > j net
 > join <0x_NETWORK_ADDRESS>
 ```
@@ -73,7 +73,7 @@ $ mcli -console
 Launch all Marconi components on **Node A**, **Node B** and **Node C** if they aren't already running from before.
 
 ```
-$ mcli -console
+$ mcli
 > j process
 > start gmeth
 > start middleware
