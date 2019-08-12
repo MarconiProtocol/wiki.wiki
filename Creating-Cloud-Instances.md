@@ -54,7 +54,7 @@ Many people like using AWS because of the extensive suite of products & services
         2. Name the group "marconi-testnet"
         3. Set the firewall rules to open the following ports:
 
-            * TCP: 10004, 23200, 24802, 28902, 24000-31919, 22
+            * TCP: 10004, 13200, 24802, 28902, 24000-31919, 22
             * UDP: 24000-31919
             * See [security group screenshot](https://s3.us-east-2.amazonaws.com/marconi-files/github-assets/cloud-instance-setup/aws_firewall_rules.png)
     4. Click "Review and Launch" - You can leave everything else as default
@@ -87,7 +87,7 @@ Please note Amazon has it's own NAT system for assigning public IP address. This
         * Change "Targets" to "All instances in the network"
         * Set "Source IP ranges" to "0.0.0.0/0". _The "/0" at the end is important._
         * Under "Protocols and ports" set:
-            * TCP: 10004, 23200, 24802, 28902, 24000-31919, 22
+            * TCP: 10004, 13200, 24802, 28902, 24000-31919, 22
             * UDP: 24000-31919
     3. Confirm the firewall rules are applied to your instance
         * Goto the "VM instances" page
@@ -110,7 +110,7 @@ Please note Amazon has it's own NAT system for assigning public IP address. This
 7. Click "Review + Create"
 8. Once the instance is created and deployed, go to the Network Security Group for the new instance.
     * Add a new security rule which allow the following ports (inbound and outbound):
-        * TCP: 10004, 23200, 24802, 28902, 24000-31919, 22
+        * TCP: 10004, 13200, 24802, 28902, 24000-31919, 22
         * UDP: 24000-31919
         * See the [security group screenshot](https://s3.us-east-2.amazonaws.com/marconi-files/github-assets/cloud-instance-setup/azure_firewall_rules.png) to confirm your settings.
 9. Repeat steps 2-9 for any new instances you want to create
@@ -145,7 +145,7 @@ Please note Amazon has it's own NAT system for assigning public IP address. This
     6. Configure ports to open once the instance is created.
       1. Click on the newly created instance, and go to its "networking" tab
       2. Add the following firewall rules to open the required ports and save
-          * TCP: 10004, 23200, 24802, 28902, 24000-31919, 22
+          * TCP: 10004, 13200, 24802, 28902, 24000-31919, 22
           * UDP: 24000-31919
 3. Repeat Step 2 for all Lightsail instances you want as part of the network.
 4. SSH into the instances using the SSH key specified for the instances with user "ubuntu". You can now follow steps on the wiki for [creating a network](https://github.com/MarconiProtocol/wiki/wiki/Create-A-Network)
@@ -167,7 +167,7 @@ Please note Amazon has it's own NAT system for assigning public IP address. This
     1. On the new page click on "Create Security Group"
     2. Name your security group "Marconi Testnet" and then click "Create"
     3. Click on "Create Rules Now" and to open ingress traffic for the following ports:
-      * TCP: 10004, 23200, 24802, 28902, 24000-31919, 22
+      * TCP: 10004, 13200, 24802, 28902, 24000-31919, 22
       * UDP: 24000-31919
 4. Back on the "Elastic Compute Service" page click on "Select Security Group" and select the newly created group
 5. Click on "Next: System Configuration"
