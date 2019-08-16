@@ -59,6 +59,7 @@ Here are several primers to get you going:
 # Resources
 * [Website](https://marconi.org/)
 * [Block Explorer](https://explorer.marconi.org/)
+* [Network Status](https://status.marconi.org/)
 * [Mining Pool](https://pool1.marconi.org/)
 * [White Paper](https://docsend.com/view/5zragmb)
 * [Telegram](https://t.me/marconiprotocol)
