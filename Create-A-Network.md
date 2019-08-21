@@ -28,7 +28,7 @@ On **Node A**:
 
 Get the account address
 ```
-$ mcli
+$ mcli -console
 > j credential
 > account list
 ```
