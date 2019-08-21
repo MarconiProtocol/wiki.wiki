@@ -53,9 +53,9 @@ On **Node A**:
 Use the NodeID's to create a relationship between all nodes in the network. _Reminder: NodeID's always start with "Nx"._
 
 ```
-> peer add_relation <Nx_NODEID_A> <Nx_NODEID_B>
-> peer add_relation <Nx_NODEID_B> <Nx_NODEID_C>
-> peer add_relation <Nx_NODEID_C> <Nx_NODEID_A>
+net> peer add_relation <Nx_NODEID_A> <Nx_NODEID_B>
+net> peer add_relation <Nx_NODEID_B> <Nx_NODEID_C>
+net> peer add_relation <Nx_NODEID_C> <Nx_NODEID_A>
 ```
 
 ## Step 4 - Join Network (Node A, Node B & Node C)
