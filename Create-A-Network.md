@@ -30,7 +30,7 @@ Get the account address
 ```
 $ mcli -console
 > j credential
-> account list
+credential> account list
 ```
 
 This will display a list of all the available accounts.
