@@ -40,7 +40,7 @@ Unlock that account and then create a network. _The account will automatically r
 ```
 > account unlock <0x_ACCOUNT_ADDRESS>
 > j net
-> create use
+net> create use
 ```
 _Creating a network requires a block confirmation and can sometimes take over a minute._
 
@@ -67,7 +67,7 @@ Join the new network using the network address from Step 2
 ```
 $ mcli
 > j net
-> join <0x_NETWORK_ADDRESS>
+net> join <0x_NETWORK_ADDRESS>
 ```
 
 Launch all Marconi components on **Node A**, **Node B** and **Node C** if they aren't already running from before.
@@ -75,9 +75,9 @@ Launch all Marconi components on **Node A**, **Node B** and **Node C** if they a
 ```
 $ mcli
 > j process
-> start gmeth
-> start middleware
-> start marconid
+process> start gmeth
+process> start middleware
+process> start marconid
 ```
 
 It can take up to a minute or two for all of the mPipes to be established across the nodes.
