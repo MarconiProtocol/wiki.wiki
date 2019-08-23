@@ -31,6 +31,13 @@ Refer to this wiki for [Network Filter Instructions](https://github.com/MarconiP
 
 # Previous Releases
 
+## mcli v1.0.1
+| Platform | Download Link | Size | SHA1 Checksum |
+| ------------- | ------------- | ------------- | ------------- |
+| Ubuntu 16.04 | [marconi-mcli-mainnet-v1.0.1-ubuntu.16.04.tar.gz](https://marconi.download/mainnet/1.0.1/marconi-mcli-mainnet-v1.0.1-ubuntu.16.04.tar.gz) | 3.4M | fe7476f9c88c94954febeec831ea58e6 |
+| Ubuntu 18.04 | [marconi-mcli-mainnet-1.0.1-ubuntu.18.04.tar.gz](https://marconi.download/mainnet/1.0.1/marconi-mcli-mainnet-v1.0.1-ubuntu.18.04.tar.gz) | 3.4M | d25bb31624a3c8a9812cf405c0dbdbef |
+| CentOS 7 | [marconi-mcli-mainnet-v1.0.1-centos.7.6.tar.gz](https://marconi.download/mainnet/1.0.1/marconi-mcli-mainnet-v1.0.1-centos.7.6.tar.gz) | 3.4M | d280e412ffe0204e4c8834708190df28 |
+
 ## mcli v1.0.0
 | Platform | Download Link | Size | SHA1 Checksum |
 | ------------- | ------------- | ------------- | ------------- |
