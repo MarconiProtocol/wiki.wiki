@@ -3,17 +3,17 @@ Refer to this wiki for [Setup Instructions](https://github.com/MarconiProtocol/w
 ## mcli v1.0.1
 | Platform | Download Link | Size | SHA1 Checksum |
 | ------------- | ------------- | ------------- | ------------- |
-| Ubuntu 16.04 | [marconi-mcli-mainnet-v1.0.1-ubuntu.16.04.tar.gz](https://marconi.download/mainnet/1.0.1/marconi-mcli-mainnet-v1.0.1-ubuntu.16.04.tar.gz) | 3.4M | fe7345fb4b8bc95ff2d48fd7014ac4f4 |
-| Ubuntu 18.04 | [marconi-mcli-mainnet-1.0.1-ubuntu.18.04.tar.gz](https://marconi.download/mainnet/1.0.1/marconi-mcli-mainnet-v1.0.1-ubuntu.18.04.tar.gz) | 3.4M | 82e304bb927fc613222f12a210a1f5df |
-| CentOS 7 | [marconi-mcli-mainnet-v1.0.1-centos.7.6.tar.gz](https://marconi.download/mainnet/1.0.1/marconi-mcli-mainnet-v1.0.1-centos.7.6.tar.gz) | 3.4M | 17fcaf0b0e6ef80c9966d3474fa56a34 |
+| Ubuntu 16.04 | [marconi-mcli-mainnet-v1.0.1-ubuntu.16.04.tar.gz](https://marconi.download/mainnet/1.0.2/marconi-mcli-mainnet-v1.0.2-ubuntu.16.04.tar.gz) | 3.4M | fe7345fb4b8bc95ff2d48fd7014ac4f4 |
+| Ubuntu 18.04 | [marconi-mcli-mainnet-1.0.1-ubuntu.18.04.tar.gz](https://marconi.download/mainnet/1.0.2/marconi-mcli-mainnet-v1.0.2-ubuntu.18.04.tar.gz) | 3.4M | 82e304bb927fc613222f12a210a1f5df |
+| CentOS 7 | [marconi-mcli-mainnet-v1.0.1-centos.7.6.tar.gz](https://marconi.download/mainnet/1.0.2/marconi-mcli-mainnet-v1.0.2-centos.7.6.tar.gz) | 3.4M | 17fcaf0b0e6ef80c9966d3474fa56a34 |
 
 ASC's for [PGP/GPG Verification](https://github.com/MarconiProtocol/wiki/wiki/PGP-GPG-Verification) of Marconi Components:
 
 | Platform | mcli | gmeth | middleware | marconid |
 | ------------- | ------------- | ------------- | ------------- | ------------- |
-| Ubuntu 16.04 | [mcli](https://marconi.download/mainnet/1.0.1/marconi-mcli-mainnet-v1.0.1-ubuntu.16.04.asc) | [gmeth](https://marconi.download/mainnet/1.0.1/marconi-gmeth-mainnet-v1.0.1-ubuntu.16.04.asc) | [middleware](https://marconi.download/mainnet/1.0.1/marconi-middleware-mainnet-v1.0.1-ubuntu.16.04.asc) | [marconid](https://marconi.download/mainnet/1.0.1/marconi-marconid-mainnet-v1.0.1-ubuntu.16.04.asc) |
-| Ubuntu 18.04 | [mcli](https://marconi.download/mainnet/1.0.1/marconi-mcli-mainnet-v1.0.1-ubuntu.18.04.asc) | [gmeth](https://marconi.download/mainnet/1.0.1/marconi-gmeth-mainnet-v1.0.1-ubuntu.18.04.asc) | [middleware](https://marconi.download/mainnet/1.0.1/marconi-middleware-mainnet-v1.0.1-ubuntu.18.04.asc) | [marconid](https://marconi.download/mainnet/1.0.1/marconi-marconid-mainnet-v1.0.1-ubuntu.18.04.asc) |
-| CentOS 7 | [mcli](https://marconi.download/mainnet/1.0.1/marconi-mcli-mainnet-v1.0.1-centos.7.6.asc) | [gmeth](https://marconi.download/mainnet/1.0.1/marconi-gmeth-mainnet-v1.0.1-centos.7.6.asc) | [middleware](https://marconi.download/mainnet/1.0.1/marconi-middleware-mainnet-v1.0.1-centos.7.6.asc) | [marconid](https://marconi.download/mainnet/1.0.1/marconi-marconid-mainnet-v1.0.1-centos.7.6.asc) |
+| Ubuntu 16.04 | [mcli](https://marconi.download/mainnet/1.0.2/marconi-mcli-mainnet-v1.0.2-ubuntu.16.04.asc) | [gmeth](https://marconi.download/mainnet/1.0.2/marconi-gmeth-mainnet-v1.0.2-ubuntu.16.04.asc) | [middleware](https://marconi.download/mainnet/1.0.2/marconi-middleware-mainnet-v1.0.2-ubuntu.16.04.asc) | [marconid](https://marconi.download/mainnet/1.0.2/marconi-marconid-mainnet-v1.0.2-ubuntu.16.04.asc) |
+| Ubuntu 18.04 | [mcli](https://marconi.download/mainnet/1.0.2/marconi-mcli-mainnet-v1.0.2-ubuntu.18.04.asc) | [gmeth](https://marconi.download/mainnet/1.0.2/marconi-gmeth-mainnet-v1.0.2-ubuntu.18.04.asc) | [middleware](https://marconi.download/mainnet/1.0.2/marconi-middleware-mainnet-v1.0.2-ubuntu.18.04.asc) | [marconid](https://marconi.download/mainnet/1.0.2/marconi-marconid-mainnet-v1.0.2-ubuntu.18.04.asc) |
+| CentOS 7 | [mcli](https://marconi.download/mainnet/1.0.2/marconi-mcli-mainnet-v1.0.2-centos.7.6.asc) | [gmeth](https://marconi.download/mainnet/1.0.2/marconi-gmeth-mainnet-v1.0.2-centos.7.6.asc) | [middleware](https://marconi.download/mainnet/1.0.2/marconi-middleware-mainnet-v1.0.2-centos.7.6.asc) | [marconid](https://marconi.download/mainnet/1.0.2/marconi-marconid-mainnet-v1.0.2-centos.7.6.asc) |
 
 **Release Notes**
 * Adjusted the mining rewards schedule based on feedback from exchanges and the community to have a more gradual ramp up and ramp down.
