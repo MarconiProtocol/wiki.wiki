@@ -61,7 +61,7 @@ _CentOS 7_
   $ cd /opt/marconi && curl -L https://marconi.download/mainnet/1.0.2/marconi-mcli-mainnet-v1.0.2-centos.7.6.tar.gz | tar -xz
   ```
 
-Run mcli in download mode to get all of the required components.
+Run mcli in upgrade mode to get all of the required components.
 
 ```console
 $ export PATH=$PATH:/opt/marconi/bin
