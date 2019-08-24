@@ -65,7 +65,7 @@ Run mcli in download mode to get all of the required components.
 
 ```console
 $ export PATH=$PATH:/opt/marconi/bin
-$ mcli --mode=download
+$ mcli --mode=upgrade
 ```
 
 Configure the setuid bit. See [here](https://github.com/MarconiProtocol/wiki/wiki/FAQ#why-is-marconid-using-higher-privilege) for more information on why this is needed.
