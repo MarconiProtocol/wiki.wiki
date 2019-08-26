@@ -25,9 +25,9 @@ Refer to this wiki for [Network Filter Instructions](https://github.com/MarconiP
 
 | Platform | Download Link | Size | SHA1 Checksum |
 | ------------- | ------------- | ------------- | ------------- |
-| Ubuntu 16.04 | [marconi-filters-mainnet-v1.0.1-ubuntu.16.04.tar.gz](https://marconi.download/mainnet/1.0.1/marconi-filters-mainnet-v1.0.1-ubuntu.16.04.tar.gz) | 9.3M | 351c168bc09656ded76f18695135358b |
-| Ubuntu 18.04 | [marconi-filters-mainnet-v1.0.1-ubuntu.18.04.tar.gz](https://marconi.download/mainnet/1.0.1/marconi-filters-mainnet-v1.0.1-ubuntu.18.04.tar.gz) | 9.3M | 4e901fad4ea02b25f6a203f50baf49bd |
-| CentOS 7 | [marconi-filters-mainnet-v1.0.1-centos.7.6.tar.gz](https://marconi.download/mainnet/1.0.1/marconi-filters-mainnet-v1.0.1-centos.7.6.tar.gz ) | 9.3M | 499ff6b9d74d6e2c341765dcb4b3aa5d |
+| Ubuntu 16.04 | [marconi-filters-mainnet-v1.0.2-ubuntu.16.04.tar.gz](https://marconi.download/mainnet/1.0.2/marconi-filters-mainnet-v1.0.2-ubuntu.16.04.tar.gz ) | 9.3M | 8973e298e62b8796bd62385985ba199b |
+| Ubuntu 18.04 | [marconi-filters-mainnet-v1.0.2-ubuntu.18.04.tar.gz](https://marconi.download/mainnet/1.0.2/marconi-filters-mainnet-v1.0.2-ubuntu.18.04.tar.gz) | 9.3M | 0b4499ef6b23b7b2013229b1545c1982 |
+| CentOS 7 | [marconi-filters-mainnet-v1.0.2-centos.7.6.tar.gz](https://marconi.download/mainnet/1.0.2/marconi-mcli-mainnet-v1.0.2-centos.7.6.tar.gz ) | 9.3M | 266e7ba181cd218a28086e7849aef9ab|
 
 
 # Previous Releases
