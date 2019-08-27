@@ -15,9 +15,11 @@ If you'd like you explore the Marconi **Testnet** [please refer to these instruc
 * It's possible to run Marconi with 1GB of memory, but a swapfile will be needed. Follow [this guide](https://support.rackspace.com/how-to/create-a-linux-swap-file/) to create a swapfile.
 
 **Set the firewall rules to open the following ports**
+
 | TCP | 10004 | 13200 | 24802 | 28902 |24000-31919| 22|
 | ------------- | ------------- | ------------- | ------------- | ------------- |------------- | ------------- |
 |UDP| 24000-31919|
+
 * See [security group screenshot](https://s3.us-east-2.amazonaws.com/marconi-files/github-assets/cloud-instance-setup/aws_firewall_rules.png)
 
 **Procuring Machines**
