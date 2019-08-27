@@ -19,7 +19,7 @@ If you'd like you explore the Marconi **Testnet** [please refer to these instruc
 | Protocols | Ports |
 | ------------- | ------------- |
 |TCP| 24802| 
-|UDP| 24802, 24801, 40000-47919|
+|UDP| 24800, 24801, 40000-47919|
 
 * See [security group screenshot](https://s3.us-east-2.amazonaws.com/marconi-files/github-assets/cloud-instance-setup/aws_firewall_rules.png)
 
