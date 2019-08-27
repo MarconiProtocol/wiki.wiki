@@ -15,9 +15,10 @@ If you'd like you explore the Marconi **Mainnet** [please refer to these instruc
 
 **Set the firewall rules to open the following ports**
 
-| TCP | 10004 | 13200 | 24802 | 28902 |24000-31919| 22|
-| ------------- | ------------- | ------------- | ------------- | ------------- |------------- | ------------- |
-|UDP| 24000-31919|
+| Protocols | Ports |
+| ------------- | ------------- |
+|TCP| 24802| 
+|UDP| 24800, 24801, 40000-47919|
 
 * See [security group screenshot](https://s3.us-east-2.amazonaws.com/marconi-files/github-assets/cloud-instance-setup/aws_firewall_rules.png)
 
@@ -242,20 +243,20 @@ Once a node has been [setup](https://github.com/MarconiProtocol/wiki/wiki/setup-
 ### Start
 
 ```
-$ ./mcli -mode=daemon -start marconid
-$ ./mcli -mode=daemon -start middleware
-$ ./mcli -mode=daemon -start gmeth
+$ ./bin/mcli -mode=daemon -start marconid
+$ ./bin/mcli -mode=daemon -start middleware
+$ ./bin/mcli -mode=daemon -start gmeth
 ```
 
 ### Stop
 ```
-$ ./mcli -mode=daemon -stop marconid
-$ ./mcli -mode=daemon -stop middleware
-$ ./mcli -mode=daemon -stop gmeth
+$ ./bin/mcli -mode=daemon -stop marconid
+$ ./bin/mcli -mode=daemon -stop middleware
+$ ./bin/mcli -mode=daemon -stop gmeth
 ```
 
 ### Restart
 ```
-$ ./mcli -mode=daemon -restart marconid
-$ ./mcli -mode=daemon -restart middleware
-$ ./mcli -mode=daemon -restart gmeth
+$ ./bin/mcli -mode=daemon -restart marconid
+$ ./bin/mcli -mode=daemon -restart middleware
+$ ./bin/mcli -mode=daemon -restart gmeth
