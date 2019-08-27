@@ -20,9 +20,9 @@ If you'd like you explore the Marconi **Mainnet** [please refer to these instruc
 |UDP| 24000-31919|
 
 * See [security group screenshot](https://s3.us-east-2.amazonaws.com/marconi-files/github-assets/cloud-instance-setup/aws_firewall_rules.png)
-**Procuring Machines**
 
 **Procuring Machines**
+
 If you don't have machines that you'd like to connect or if you want some additional test machines the following hosting providers have been tested with Marconi:
 
 * [AWS](https://github.com/MarconiProtocol/wiki/wiki/Creating-Cloud-Instances#aws)
