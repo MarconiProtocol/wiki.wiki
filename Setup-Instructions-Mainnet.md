@@ -16,9 +16,10 @@ If you'd like you explore the Marconi **Testnet** [please refer to these instruc
 
 **Set the firewall rules to open the following ports**
 
-| TCP | 10004 | 13200 | 24802 | 28902 |24000-31919| 22|
-| ------------- | ------------- | ------------- | ------------- | ------------- |------------- | ------------- |
-|UDP| 24000-31919|
+| Protocols | Ports |
+| ------------- | ------------- |
+|TCP| 24802| 
+|UDP| 24802, 24801, 40000-47919|
 
 * See [security group screenshot](https://s3.us-east-2.amazonaws.com/marconi-files/github-assets/cloud-instance-setup/aws_firewall_rules.png)
 
