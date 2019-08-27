@@ -122,7 +122,7 @@ With Marconi it's simple to create a flat network across your nodes without requ
 ## Step 0 - Setup Marconi
 For this guide let's assume you have **Node A**, **Node B** and **Node C** and wish to connect them using Marconi.
 
-Run through the **[setup instructions](https://github.com/MarconiFoundation/staging-wiki/wiki/setup-instructions-Mainnet)** on each node. (You'll only need Marcos on **Node A** which we will use to manage the network.)
+Run through the **[setup instructions](https://github.com/MarconiProtocol/wiki/wiki/setup-instructions-Mainnet)** on each node. (You'll only need Marcos on **Node A** which we will use to manage the network.)
 
 Make note of the NodeID for each node since you'll be referencing that later.
 
