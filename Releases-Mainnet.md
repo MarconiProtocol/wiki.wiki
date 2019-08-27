@@ -3,7 +3,7 @@ Refer to this wiki for [Setup Instructions](https://github.com/MarconiProtocol/w
 ## mcli v1.0.2
 | Platform | Download Link | Size | SHA1 Checksum |
 | ------------- | ------------- | ------------- | ------------- |
-| Ubuntu 16.04 | [marconi-mcli-mainnet-v1.0.2-ubuntu.16.04.tar.gz](https://marconi.download/mainnet/1.0.2/marconi-mcli-mainnet-v1.0.2-ubuntu.16.04.tar.gz) | 3.4M | 8973e298e62b8796bd62385985ba199b |
+| Ubuntu 16.04 | [marconi-mcli-mainnet-v1.0.2-ubuntu.16.04.tar.gz](https://marconi.download/mainnet/1.0.2/marconi-mcli-mainnet-v1.0.2-ubuntu.16.04.tar.gz) | 7.7M | 8973e298e62b8796bd62385985ba199b |
 | Ubuntu 18.04 | [marconi-mcli-mainnet-1.0.2-ubuntu.18.04.tar.gz](https://marconi.download/mainnet/1.0.2/marconi-mcli-mainnet-v1.0.2-ubuntu.18.04.tar.gz) | 3.4M | 0b4499ef6b23b7b2013229b1545c1982 |
 | CentOS 7 | [marconi-mcli-mainnet-v1.0.2-centos.7.6.tar.gz](https://marconi.download/mainnet/1.0.2/marconi-mcli-mainnet-v1.0.2-centos.7.6.tar.gz) | 3.4M | 266e7ba181cd218a28086e7849aef9ab |
 
