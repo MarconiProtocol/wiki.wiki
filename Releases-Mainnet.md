@@ -3,9 +3,9 @@ Refer to this wiki for [Setup Instructions](https://github.com/MarconiProtocol/w
 ## mcli v1.0.2
 | Platform | Download Link | Size | SHA1 Checksum |
 | ------------- | ------------- | ------------- | ------------- |
-| Ubuntu 16.04 | [marconi-mcli-mainnet-v1.0.2-ubuntu.16.04.tar.gz](https://marconi.download/mainnet/1.0.2/marconi-mcli-mainnet-v1.0.2-ubuntu.16.04.tar.gz) | 7.7M | e14faeb683c8a9c3711447894022fe1c15b77220  |
-| Ubuntu 18.04 | [marconi-mcli-mainnet-1.0.2-ubuntu.18.04.tar.gz](https://marconi.download/mainnet/1.0.2/marconi-mcli-mainnet-v1.0.2-ubuntu.18.04.tar.gz) | 7.7M | 114a2daf1d5e04bcfd3187b5f47d94dc8bfb0fd9 |
-| CentOS 7 | [marconi-mcli-mainnet-v1.0.2-centos.7.6.tar.gz](https://marconi.download/mainnet/1.0.2/marconi-mcli-mainnet-v1.0.2-centos.7.6.tar.gz) | 7.7M | 2e8aac7b51ca9dbe15aec71786c32c7081080e3b |
+| Ubuntu 16.04 | [marconi-mcli-mainnet-v1.0.2-ubuntu.16.04.tar.gz](https://marconi.download/mainnet/1.0.2/marconi-mcli-mainnet-v1.0.2-ubuntu.16.04.tar.gz) | 3.0M | e14faeb683c8a9c3711447894022fe1c15b77220  |
+| Ubuntu 18.04 | [marconi-mcli-mainnet-1.0.2-ubuntu.18.04.tar.gz](https://marconi.download/mainnet/1.0.2/marconi-mcli-mainnet-v1.0.2-ubuntu.18.04.tar.gz) | 3.0M | 114a2daf1d5e04bcfd3187b5f47d94dc8bfb0fd9 |
+| CentOS 7 | [marconi-mcli-mainnet-v1.0.2-centos.7.6.tar.gz](https://marconi.download/mainnet/1.0.2/marconi-mcli-mainnet-v1.0.2-centos.7.6.tar.gz) | 3.0M | 2e8aac7b51ca9dbe15aec71786c32c7081080e3b |
 
 ASC's for [PGP/GPG Verification](https://github.com/MarconiProtocol/wiki/wiki/PGP-GPG-Verification) of Marconi Components:
 
