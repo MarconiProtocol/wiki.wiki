@@ -3,10 +3,10 @@ Most questions can be answered by browsing through our wiki.  Below are a few fr
 
 # General
 ### When will you be releasing Main net?
-We will be launching our Main net in 2019 - sign up for our mailing list to stay up to date
+We will be launching our Main net in 2019 - sign up for our mailing list to stay up to date.
 
 ### How often will you be releasing updates for test net?
-Information about current and upcoming releases is available [here](https://github.com/MarconiProtocol/wiki/wiki/Introduction#upcoming-releases)
+Information about current and upcoming releases is available [here](https://github.com/MarconiProtocol/wiki/wiki/Introduction#upcoming-releases).
 
 ### Is Marconi Protocol an open source project?
 Source code will be made available in 2019.
@@ -15,7 +15,7 @@ Source code will be made available in 2019.
 We have no plans to offer an ICO.
 
 ### Are you hiring?
-We are currently hiring for a number of positions; send your resume and cover letter to careers@marconi.org
+We are currently hiring for a number of positions; send your resume and cover letter to careers@marconi.org. 
 
 
 # Platform
@@ -58,7 +58,7 @@ udp 0 0 144.31.41.195:24800 0.0.0.0:* 1979/marconid //DHT port - no forwarding r
 udp 0 0 144.31.41.195:24801 0.0.0.0:* 1979/marconid //DHT port - no forwarding required
 ```
 
-The mPipe is determistic and tied to the NodeID so it will only change when the NodeID's in a network change.
+The mPipe is deterministic and tied to the NodeID so it will only change when the NodeIDs in a network change.
 
 Please refer to the documentation for your firewall/router for steps on how to configure port forwarding.
 
@@ -72,7 +72,7 @@ If the systemtime for each node is more than 10 seconds out of sync the packets 
 ```
 
 ### Why is MarconiD using higher privilege?
-MarconiD makes use of setuid for higher privileges that is required for networking related tasks. This is similar to other networking applications, such as the ping command
+MarconiD makes use of setuid for higher privileges that is required for networking related tasks. This is similar to other networking applications, such as the ping command.
 
 ### I'm seeing weird behavior and errors saying "Invalid JSON RPC Response". What do I do?
 One of the components may have crashed due to insufficient memory. Please ensure that your systems are meeting the [minimum system requirements](https://github.com/MarconiProtocol/wiki/wiki/Setup-Instructions#minimum-requirements).
@@ -191,4 +191,4 @@ $ mcli -console
 > start middleware
 > start marconid
 ```
-The Network Filters should now be enabled/disabled based on the what's deployed in the "filters" directory and the flag in `/opt/marconi/etc/marconid/config.yml`.
+The Network Filters should now be enabled/disabled based on what's deployed in the "filters" directory and the flag in `/opt/marconi/etc/marconid/config.yml`.
