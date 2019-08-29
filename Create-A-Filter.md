@@ -4,7 +4,7 @@ There's also an [appendix](#appendix) which includes the [Filter Interface Defin
 
 ## The Challenge
 
-Many people get phished when they inadvertantly click on a URL which they think is legitimate. Attackers typically fool their targets by creating URLs with subtle unicode characters that make the URL resemble a legitimate URL. Let's create a simple filter that blocks any URL with unicode characters. Note that this filter is overly simplistic, but it still demonstrates the capabilites of Marconi Filters.
+Many people get phished when they inadvertently click on a URL which they think is legitimate. Attackers typically fool their targets by creating URLs with subtle unicode characters that make the URL resemble a legitimate URL. Let's create a simple filter that blocks any URL with unicode characters. Note that this filter is overly simplistic, but it still demonstrates the capabilities of Marconi Filters.
 
 ## Step 1 - Write the Filter
 
@@ -193,7 +193,7 @@ func (t icmpFilter) Execute(p gopacket.Packet, response *m_packet_filter.FilterR
 The following filter secures a blockchain network by blocking all non-Bitcoin traffic.
 
 The bitcoin protocol uses TCP port 8333 by default for communication between nodes on the mainnet.
-Thus creating a filter to allow only packets using the Transmision Control Protocol (TCP) with source or destination port 8333 will ensure only bitcoin traffic is allowed to your node.
+Thus creating a filter to allow only packets using the Transmission Control Protocol (TCP) with source or destination port 8333 will ensure only bitcoin traffic is allowed to your node.
 
 ```
 func (t btcFilter) Execute(p gopacket.Packet, response *m_packet_filter.FilterResponse) {
