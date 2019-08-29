@@ -2,8 +2,8 @@
 Most questions can be answered by browsing through our wiki.  Below are a few frequently asked questions; if you can’t find the information you need, please [contact us](mailto:testnet@marconi.org).
 
 # General
-### When will you be releasing Main net?
-We will be launching our Main net in 2019 - sign up for our mailing list to stay up to date.
+### When will you be releasing Mainnet?
+We will be launching our Mainnet in 2019 - sign up for our mailing list to stay up to date.
 
 ### How often will you be releasing updates for test net?
 Information about current and upcoming releases is available [here](https://github.com/MarconiProtocol/wiki/wiki/Introduction#upcoming-releases).
