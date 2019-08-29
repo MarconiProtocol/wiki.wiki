@@ -19,7 +19,7 @@ ASC's for [PGP/GPG Verification](https://github.com/MarconiProtocol/wiki/wiki/PG
 ## mcli v0.1.0
 | Platform | Download Link | Size | SHA1 Checksum |
 | ------------- | ------------- | ------------- | ------------- |
-| Ubuntu 16.04 | [marconi-mcli-testnet1-v0.1.0-ubuntu.16.04.tar.gz](https://marconi.download/testnet1/0.1.0/marconi-filters-testnet1-v0.1.0-ubuntu.16.04.tar.gz) | 6.1M | 601aade6e6586204d95dc2ceb82d5da42b940960 |
+| Ubuntu 16.04 | [marconi-mcli-testnet1-v0.1.0-ubuntu.16.04.tar.gz](https://marconi.download/testnet1/0.1.0/marconi-mcli-testnet1-v0.1.0-ubuntu.16.04.tar.gz ) | 6.1M | 601aade6e6586204d95dc2ceb82d5da42b940960 |
 
 ASC's for [PGP/GPG Verification](https://github.com/MarconiProtocol/wiki/wiki/PGP-GPG-Verification) of Marconi Components:
 
