@@ -2,10 +2,10 @@ For general information about Marconi mining please refer to the [Mining Overvie
 
 
 ### What are the mining rewards?
-See https://github.com/MarconiProtocol/wiki/wiki/Mining-Overview#block-rewards
+See https://github.com/MarconiProtocol/wiki/wiki/Mining-Overview#block-rewards.
 
 ### What Payout system do you use?
-Marconi Pool charges zero fees and uses Proportional payouts. When block is found, the reward is distributed among all workers proportionally to how many shares were submitted.
+Marconi Pool charges zero fees and uses proportional payouts. When block is found, the reward is distributed among all workers proportionally to how many shares were submitted.
 
 ### What Proof-of-Work does Marconi use?
 Marconi uses CryptoNight variant 4, sometimes also referred to as CryptoNightR.
@@ -26,7 +26,7 @@ Go-ethereum is a high quality open source implementation of the Ethereum protoco
 Yes, the rationale is explained in greater detail in a previous blog post.
 
 ### How do I start my own pool?
-Host your own Mining Pool
+Host your own Mining Pool.
 
 
 ### How do I track my miners, block rewards and payouts?
@@ -37,7 +37,7 @@ Host your own Mining Pool
 
 2. Check Payouts
 
-    Payouts occur multiple times every day. Visit https://pool1.marconi.org or https://explorer.marconi.org and search for your account address to view payouts
+    Payouts occur multiple times every day. Visit https://pool1.marconi.org or https://explorer.marconi.org and search for your account address to view payouts.
 
 ### Will you set a difficulty Bomb for mining?
 No.
