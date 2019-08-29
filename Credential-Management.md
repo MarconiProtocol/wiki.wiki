@@ -5,7 +5,7 @@ If you lose the password used to secure your account, you will not be able to ac
 ## Prerequisites
 Download the [latest release](https://github.com/MarconiProtocol/wiki/wiki/Releases-Mainnet) and [configure Marconi](https://github.com/MarconiProtocol/wiki/wiki/setup-instructions-Mainnet)
 
-All of the following commands are accessible from `credential` mode. [Learn more about command line modes](https://github.com/MarconiProtocol/wiki/wiki/Command-Line-Modes)
+All of the following commands are accessible from `credential` mode. [Learn more about command line modes](https://github.com/MarconiProtocol/wiki/wiki/Command-Line-Modes).
 
 # Account Commands
 
@@ -49,7 +49,7 @@ Account unlocked: true
 
 `Usage: account list`
 
-List all of the accounts that are on the current machine
+List all of the accounts that are on the current machine.
 
 Example
 ```
@@ -105,7 +105,7 @@ $ mcli -console
 # Fund Account
 Certain network actions such as creating a new network will require Marcos. Developers can request Marcos in a Testnet wallet by emailing their **account address** to testnet@marconi.org.
 
-If you don't know your account address, run the following
+If you don't know your account address, run the following:
 
 ```
 $ mcli -console
@@ -113,7 +113,7 @@ $ mcli -console
 > account list
 ```
 
-To verify the balance in your account, run the following
+To verify the balance in your account, run the following:
 
 ```
 > account balance <0x_ACCOUNT_ADDRESS>
