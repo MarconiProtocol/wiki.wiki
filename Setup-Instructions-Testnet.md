@@ -68,7 +68,7 @@ Run mcli in download mode to get all of the required components.
 
 ```console
 $ export PATH=$PATH:/opt/marconi/bin
-$ mcli --mode=download
+$ mcli --mode=upgrade
 ```
 
 Configure the setuid bit. See [here](https://github.com/MarconiProtocol/wiki/wiki/FAQ#why-is-marconid-using-higher-privilege) for more information on why this is needed.
@@ -115,9 +115,9 @@ Jump to the `process` mode to start all of the required components.
 Start the Marconi components using the new account and nodeID. Note that `run middleware` can take up to 15 seconds to run.
 
 ```
-> run gmeth
-> run middleware
-> run marconid
+> start gmeth
+> start middleware
+> start marconid
 ```
 
 ## Step 4 - Fund Account
