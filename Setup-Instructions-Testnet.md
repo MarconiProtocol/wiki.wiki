@@ -83,7 +83,7 @@ $ sudo chmod 4755 bin/marconid_linux_amd64
 Launch mcli
 
 ```
-$ mcli -console
+$ mcli 
 ```
 
 You're now in the `home` mode and will need to jump to the `credential` mode to create an account. [Learn more about command line modes](https://github.com/MarconiProtocol/wiki/wiki/Command-Line-Modes).
