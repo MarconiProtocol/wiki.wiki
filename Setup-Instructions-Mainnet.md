@@ -18,7 +18,7 @@ If you'd like you explore the Marconi **Testnet** [please refer to these instruc
 
 | Protocols | Ports |
 | ------------- | ------------- |
-|TCP| 24802| 
+|TCP| 24802|
 |UDP| 24800, 24801, 40000-47919|
 
 * See [security group screenshot](https://s3.us-east-2.amazonaws.com/marconi-files/github-assets/cloud-instance-setup/aws_firewall_rules.png)
@@ -61,16 +61,16 @@ Downloaded the binaries and untar them. (The URL is also available on the [relea
 
 _Ubuntu 16.04_
   ```console
-  $ cd /opt/marconi && curl -L https://marconi.download/mainnet/1.0.2/marconi-mcli-mainnet-v1.0.2-ubuntu.16.04.tar.gz | tar -xz
+  $ cd /opt/marconi && curl -L https://marconi.download/mainnet/1.0.2/marconi-mcli-mainnet-v1.0.3-ubuntu.16.04.tar.gz | tar -xz
   ```
 _Ubuntu 18.04_
   ```console
-  $ cd /opt/marconi && curl -L https://marconi.download/mainnet/1.0.2/marconi-mcli-mainnet-v1.0.2-ubuntu.18.04.tar.gz | tar -xz
+  $ cd /opt/marconi && curl -L https://marconi.download/mainnet/1.0.2/marconi-mcli-mainnet-v1.0.3-ubuntu.18.04.tar.gz | tar -xz
   ```
 
 _CentOS 7_
   ```console
-  $ cd /opt/marconi && curl -L https://marconi.download/mainnet/1.0.2/marconi-mcli-mainnet-v1.0.2-centos.7.6.tar.gz | tar -xz
+  $ cd /opt/marconi && curl -L https://marconi.download/mainnet/1.0.2/marconi-mcli-mainnet-v1.0.3-centos.7.6.tar.gz | tar -xz
   ```
 
 Run mcli in upgrade mode to get all of the required components.
