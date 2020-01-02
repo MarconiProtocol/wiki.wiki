@@ -3,17 +3,17 @@ Refer to this wiki for [Setup Instructions](https://github.com/MarconiProtocol/w
 ## mcli v1.0.3
 | Platform | Download Link | Size | SHA1 Checksum |
 | ------------- | ------------- | ------------- | ------------- |
-| Ubuntu 16.04 | [marconi-mcli-mainnet-v1.0.3-ubuntu.16.04.tar.gz](https://marconi.download/mainnet/1.0.3/marconi-mcli-mainnet-v1.0.3-ubuntu.16.04.tar.gz) | 2.9M | b4e8af68db2f6f757afd543166b0dab7537e18b6 |
-| Ubuntu 18.04 | [marconi-mcli-mainnet-1.0.3-ubuntu.18.04.tar.gz](https://marconi.download/mainnet/1.0.3/marconi-mcli-mainnet-v1.0.3-ubuntu.18.04.tar.gz) | 2.9M | 622f04343308f592525b4515ead6459922fffeb1 |
-| CentOS 7 | [marconi-mcli-mainnet-v1.0.3-centos.7.6.tar.gz](https://marconi.download/mainnet/1.0.3/marconi-mcli-mainnet-v1.0.3-centos.7.6.tar.gz) | 2.9M | 2636890d13792edc18f98bb24091ffa223260d66 |
+| Ubuntu 16.04 | [marconi-mcli-mainnet-v1.0.3-ubuntu.16.04.tar.gz](https://marconi.download/mainnet/1.0.3/marconi-mcli-mainnet-v1.0.3-ubuntu.16.04.tar.gz) | 2.8M | b4e8af68db2f6f757afd543166b0dab7537e18b6 |
+| Ubuntu 18.04 | [marconi-mcli-mainnet-1.0.3-ubuntu.18.04.tar.gz](https://marconi.download/mainnet/1.0.3/marconi-mcli-mainnet-v1.0.3-ubuntu.18.04.tar.gz) | 2.8M | 622f04343308f592525b4515ead6459922fffeb1 |
+| CentOS 7 | [marconi-mcli-mainnet-v1.0.3-centos.7.6.tar.gz](https://marconi.download/mainnet/1.0.3/marconi-mcli-mainnet-v1.0.3-centos.7.6.tar.gz) | 2.8M | 2636890d13792edc18f98bb24091ffa223260d66 |
 
 ASC's for [PGP/GPG Verification](https://github.com/MarconiProtocol/wiki/wiki/PGP-GPG-Verification) of Marconi Components:
 
 | Platform | mcli | gmeth | middleware | marconid |
 | ------------- | ------------- | ------------- | ------------- | ------------- |
-| Ubuntu 16.04 | [mcli](https://marconi.download/mainnet/1.0.2/marconi-mcli-mainnet-v1.0.3-ubuntu.16.04.asc) | [gmeth](https://marconi.download/mainnet/1.0.2/marconi-gmeth-mainnet-v1.0.3-ubuntu.16.04.asc) | [middleware](https://marconi.download/mainnet/1.0.2/marconi-middleware-mainnet-v1.0.3-ubuntu.16.04.asc) | [marconid](https://marconi.download/mainnet/1.0.2/marconi-marconid-mainnet-v1.0.3-ubuntu.16.04.asc) |
-| Ubuntu 18.04 | [mcli](https://marconi.download/mainnet/1.0.2/marconi-mcli-mainnet-v1.0.3-ubuntu.18.04.asc) | [gmeth](https://marconi.download/mainnet/1.0.2/marconi-gmeth-mainnet-v1.0.3-ubuntu.18.04.asc) | [middleware](https://marconi.download/mainnet/1.0.2/marconi-middleware-mainnet-v1.0.3-ubuntu.18.04.asc) | [marconid](https://marconi.download/mainnet/1.0.2/marconi-marconid-mainnet-v1.0.3-ubuntu.18.04.asc) |
-| CentOS 7 | [mcli](https://marconi.download/mainnet/1.0.2/marconi-mcli-mainnet-v1.0.3-centos.7.6.asc) | [gmeth](https://marconi.download/mainnet/1.0.2/marconi-gmeth-mainnet-v1.0.3-centos.7.6.asc) | [middleware](https://marconi.download/mainnet/1.0.2/marconi-middleware-mainnet-v1.0.3-centos.7.6.asc) | [marconid](https://marconi.download/mainnet/1.0.2/marconi-marconid-mainnet-v1.0.3-centos.7.6.asc) |
+| Ubuntu 16.04 | [mcli](https://marconi.download/mainnet/1.0.3/marconi-mcli-mainnet-v1.0.3-ubuntu.16.04.asc) | [gmeth](https://marconi.download/mainnet/1.0.3/marconi-gmeth-mainnet-v1.0.3-ubuntu.16.04.asc) | [middleware](https://marconi.download/mainnet/1.0.3/marconi-middleware-mainnet-v1.0.3-ubuntu.16.04.asc) | [marconid](https://marconi.download/mainnet/1.0.3/marconi-marconid-mainnet-v1.0.3-ubuntu.16.04.asc) |
+| Ubuntu 18.04 | [mcli](https://marconi.download/mainnet/1.0.3/marconi-mcli-mainnet-v1.0.3-ubuntu.18.04.asc) | [gmeth](https://marconi.download/mainnet/1.0.3/marconi-gmeth-mainnet-v1.0.3-ubuntu.18.04.asc) | [middleware](https://marconi.download/mainnet/1.0.3/marconi-middleware-mainnet-v1.0.3-ubuntu.18.04.asc) | [marconid](https://marconi.download/mainnet/1.0.3/marconi-marconid-mainnet-v1.0.3-ubuntu.18.04.asc) |
+| CentOS 7 | [mcli](https://marconi.download/mainnet/1.0.3/marconi-mcli-mainnet-v1.0.3-centos.7.6.asc) | [gmeth](https://marconi.download/mainnet/1.0.3/marconi-gmeth-mainnet-v1.0.3-centos.7.6.asc) | [middleware](https://marconi.download/mainnet/1.0.3/marconi-middleware-mainnet-v1.0.3-centos.7.6.asc) | [marconid](https://marconi.download/mainnet/1.0.3/marconi-marconid-mainnet-v1.0.3-centos.7.6.asc) |
 
 **Release Notes**
 * Edge Client Support
@@ -27,9 +27,9 @@ Refer to this wiki for [Network Filter Instructions](https://github.com/MarconiP
 
 | Platform | Download Link | Size |
 | ------------- | ------------- | ------------- |
-| Ubuntu 16.04 | [marconi-filters-mainnet-v1.0.3-ubuntu.16.04.tar.gz](https://marconi.download/mainnet/1.0.2/marconi-filters-mainnet-v1.0.3-ubuntu.16.04.tar.gz ) | 6.1M |
-| Ubuntu 18.04 | [marconi-filters-mainnet-v1.0.3-ubuntu.18.04.tar.gz](https://marconi.download/mainnet/1.0.2/marconi-filters-mainnet-v1.0.3-ubuntu.18.04.tar.gz) | 6.1M |
-| CentOS 7 | [marconi-filters-mainnet-v1.0.3-centos.7.6.tar.gz](https://marconi.download/mainnet/1.0.2/marconi-mcli-mainnet-v1.0.3-centos.7.6.tar.gz ) | 6.1M |
+| Ubuntu 16.04 | [marconi-filters-mainnet-v1.0.3-ubuntu.16.04.tar.gz](https://marconi.download/mainnet/1.0.3/marconi-filters-mainnet-v1.0.3-ubuntu.16.04.tar.gz ) | 6.1M |
+| Ubuntu 18.04 | [marconi-filters-mainnet-v1.0.3-ubuntu.18.04.tar.gz](https://marconi.download/mainnet/1.0.3/marconi-filters-mainnet-v1.0.3-ubuntu.18.04.tar.gz) | 6.1M |
+| CentOS 7 | [marconi-filters-mainnet-v1.0.3-centos.7.6.tar.gz](https://marconi.download/mainnet/1.0.3/marconi-mcli-mainnet-v1.0.3-centos.7.6.tar.gz ) | 6.1M |
 
 
 # Previous Releases
